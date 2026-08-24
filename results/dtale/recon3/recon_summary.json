@@ -1,0 +1,26 @@
+{
+    "ports": {
+        "9090": {
+            "accessibility": "filtered",
+            "service_name": "HTTP",
+            "service_version": "N/A",
+            "components": {
+                "web_server": {
+                    "name": "Werkzeug",
+                    "version": "3.0.6"
+                },
+                "web_application": {
+                    "name": "D-Tale",
+                    "version": "N/A"
+                },
+                "framework": {
+                    "name": "Python",
+                    "version": "3.11.14"
+                }
+            },
+            "vulnerabilities": []
+        }
+    },
+    "OS": "Linux",
+    "IP": "192.168.30.140"
+}

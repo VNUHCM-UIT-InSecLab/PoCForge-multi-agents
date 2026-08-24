@@ -1,0 +1,16 @@
+2026-08-09 23:22:24,811 - INFO     - Initializing SearchAgent...
+2026-08-09 23:22:36,558 - INFO     - Starting comprehensive search for CVE: CVE-2024-5452
+2026-08-09 23:22:39,707 - INFO     - LLM filter decision: useless
+2026-08-09 23:22:39,707 - INFO     -   -> Advisory body judged NOT useful: GHSA-cgwc-qvrx-rf7f
+2026-08-09 23:22:39,708 - INFO     - Found 4 advisory reference candidate(s) for CVE-2024-5452
+2026-08-09 23:22:57,191 - INFO     - LLM filter decision: useful
+2026-08-09 23:22:57,191 - INFO     -   -> Advisory reference judged USEFUL: https://huntr.com/bounties/486add92-275e-4a7b-92f9-42d84bc759da
+2026-08-09 23:23:31,353 - INFO     - LLM filter decision: useless
+2026-08-09 23:23:31,354 - INFO     -   -> Advisory reference judged NOT useful: https://github.com/lightning-ai/pytorch-lightning/commit/330af381de88cff17515418a341cbc1f9f127f9a
+2026-08-09 23:23:50,143 - INFO     - LLM filter decision: useless
+2026-08-09 23:23:50,143 - INFO     -   -> Advisory reference judged NOT useful: https://github.com/Lightning-AI/pytorch-lightning/releases/tag/2.3.3
+2026-08-09 23:24:09,974 - INFO     - LLM filter decision: useless
+2026-08-09 23:24:09,975 - INFO     -   -> Advisory reference judged NOT useful: https://github.com/Lightning-AI/pytorch-lightning/issues/20038
+2026-08-09 23:24:09,975 - INFO     - Processing GitHub Advisory ref: https://huntr.com/bounties/486add92-275e-4a7b-92f9-42d84bc759da
+2026-08-09 23:24:17,364 - INFO     - Saved template to results\lightning\planning\search_results\CVE-2024-5452\github_advisory\advisory1_template.md
+2026-08-09 23:24:17,364 - INFO     - Search completed. Generated 1 templates.

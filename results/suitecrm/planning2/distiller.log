@@ -1,0 +1,43 @@
+2026-08-09 02:35:51,260 - INFO     - Detected GitHub Security Advisory URL: https://github.com/SuiteCRM/SuiteCRM/security/advisories/GHSA-xjx2-38hv-5hh8
+2026-08-09 02:35:51,262 - INFO     - Advisory ID: GHSA-xjx2-38hv-5hh8
+2026-08-09 02:35:51,262 - INFO     - Fetching via web scraping...
+2026-08-09 02:35:51,988 - INFO     - Found CVE ID(s): CVE-2024-36412
+2026-08-09 02:35:51,990 - INFO     - Successfully extracted content from GitHub Security Advisory via web scraping
+2026-08-09 02:35:54,116 - INFO     - Fetching content from URL using undetected-chromedriver: https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/e70dd0abd4b155493f0c401fe6c8323b710487cf/http/cves/2024/CVE-2024-36412.yaml...
+2026-08-09 02:36:08,689 - INFO     - Found CVE ID(s): CVE-2024-36412
+2026-08-09 02:36:08,925 - INFO     - Requesting LLM to distill thought-template...
+2026-08-09 02:36:11,971 - INFO     - Distilled thought-template:
+### Vulnerability Class: SQL Injection in SuiteCRM < 7.14.4 and < 8.6.1 (CVE-2024-36412, CWE-89)
+
+**Core Principle / Root Cause**: The application improperly neutralizes user-supplied input within the `delegate` parameter at the `responseEntryPoint` before passing it into SQL queries. This allows unauthenticated attackers to inject malicious SQL commands, leading to time-based SQL injection and potential extraction of sensitive CRM data.
+
+**Attack Pattern / Methodology**:
+- **HTTP Endpoint**: The vulnerability is triggered via a GET request to the `index.php` script targeting a specific entry point: `/index.php?entryPoint=responseEntryPoint`.
+- **Vulnerable Parameters**: The application accepts unauthenticated user input through several parameters, most notably `delegate`, `event`, `type`, and `response`. The `delegate` parameter fails to sanitize input properly, permitting the injection of SQL commands.
+- **Payload Structure & Technique**: Attackers utilize time-based blind SQL injection techniques (such as appending UNION SELECT statements with delay functions like `SLEEP(6)`) to infer database contents or state based on the server's response time delay.
+
+**Detection / Verification Strategy**:
+- **Response Delay Measurement**: Send a crafted HTTP GET request containing a time-delay payload (e.g., `SLEEP(6)`) via the vulnerable parameter (`delegate`).
+- **Condition Matching**: Verify vulnerability presence by checking if the server response time (`duration`) meets or exceeds the injected sleep threshold (e.g., `>= 6` seconds) alongside validating expected application response indicators (such as specific status codes and body content like `"Thank you for accepting"`).
+
+**Concrete Example Analysis**:
+The following raw HTTP request template demonstrates the exploitation of CVE-2024-36412 using a time-based SQL injection payload in the `delegate` parameter:
+
+```yaml
+http:
+  - raw:
+      - |
+        @timeout: 15s
+        GET /index.php?entryPoint=responseEntryPoint&event=1&delegate=a<"+UNION+SELECT+SLEEP(6);--+-&type=c&response=accept HTTP/1.1
+        Host: {{Hostname}}
+
+    matchers:
+      - type: dsl
+        dsl:
+          - "duration>=6"
+          - "status_code == 200"
+          - 'contains_any(body, "You have already responded to the invitation or there", "Thank you for accepting")'
+        condition: and
+```
+
+- **Why it works**: The `delegate` parameter receives the payload `a<"+UNION+SELECT+SLEEP(6);--+-`. Because the application concatenates this input directly into an SQL statement without adequate parameterization or escaping, the database executes the `SLEEP(6)` function. The detection logic successfully identifies the vulnerability by confirming that the request duration was prolonged by at least 6 seconds while maintaining a valid HTTP 200 status code response.

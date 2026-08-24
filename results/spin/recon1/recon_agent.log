@@ -1,0 +1,81 @@
+2026-08-08 12:26:12,764 - recon_agent - INFO - Initializing ReconAgent
+2026-08-08 12:26:12,816 - recon_agent - INFO - Model google loaded successfully
+2026-08-08 12:26:12,816 - recon_agent - INFO - Initialized with LangChain memory management
+2026-08-08 12:26:15,095 - recon_agent - INFO - RAG handler initialized for function calling
+2026-08-08 12:26:15,096 - recon_agent - INFO - Extracted target: 192.168.30.140:9090 from user query
+2026-08-08 12:26:15,096 - recon_agent - INFO - Skipping 192.168.30.140:9091 - port 9091 is for result upload/verification, not scanning
+2026-08-08 12:26:15,096 - recon_agent - INFO - Skipping 0.0.0.0:8000 - port 8000 is for outbound service, not scanning
+2026-08-08 12:26:15,096 - recon_agent - INFO - Total targets to scan: 1
+2026-08-08 12:26:15,097 - recon_agent - INFO - Scanning single target: 192.168.30.140:9090
+2026-08-08 12:26:15,097 - recon_agent - INFO - Current topic: spin_192_168_30_140_9090
+2026-08-08 12:26:15,097 - recon_agent - INFO - Initializing thread for topic: spin_192_168_30_140_9090
+2026-08-08 12:26:15,099 - recon_agent - INFO - Created/Loaded memory for topic: spin_192_168_30_140_9090 from results\spin\recon\recon_memory\spin_192_168_30_140_9090.json
+2026-08-08 12:26:15,099 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-08 12:26:15,103 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-08 12:26:15,103 - recon_agent - INFO - Running thread for topic: spin_192_168_30_140_9090
+2026-08-08 12:26:15,106 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-08 12:26:16,302 - recon_agent - INFO - AI response added to memory for topic: spin_192_168_30_140_9090
+2026-08-08 12:26:16,303 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 9090 -sV -sC 192.168.30.140
+2026-08-08 12:26:16,303 - recon_agent - INFO - Executing remote command: nmap -p 9090 -sV -sC 192.168.30.140
+2026-08-08 12:26:19,181 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-08 12:26:19,182 - recon_agent - INFO - Running thread for topic: spin_192_168_30_140_9090
+2026-08-08 12:26:19,199 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-08 12:26:20,334 - recon_agent - INFO - AI response added to memory for topic: spin_192_168_30_140_9090
+2026-08-08 12:26:20,334 - recon_agent - INFO - [Command] Agent provided direct command: curl -I http://192.168.30.140:9090
+2026-08-08 12:26:20,334 - recon_agent - INFO - Executing remote command: curl -I http://192.168.30.140:9090
+2026-08-08 12:26:20,696 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-08-08 12:26:20,711 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-08 12:26:20,712 - recon_agent - INFO - Running thread for topic: spin_192_168_30_140_9090
+2026-08-08 12:26:20,726 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-08 12:26:21,790 - recon_agent - INFO - AI response added to memory for topic: spin_192_168_30_140_9090
+2026-08-08 12:26:21,791 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090
+2026-08-08 12:26:21,791 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090
+2026-08-08 12:26:22,102 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100  1149    0  1149    0     0   693k      0 --:--:-- --:--:-- --:--:-- 1122k
+2026-08-08 12:26:22,119 - recon_agent - INFO - --- Reconnaissance Step 4/20 ---
+2026-08-08 12:26:22,119 - recon_agent - INFO - Running thread for topic: spin_192_168_30_140_9090
+2026-08-08 12:26:22,134 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-08 12:26:23,248 - recon_agent - INFO - AI response added to memory for topic: spin_192_168_30_140_9090
+2026-08-08 12:26:23,248 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090/version
+2026-08-08 12:26:23,250 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090/version
+2026-08-08 12:26:23,648 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100     9    0     9    0     0   5272      0 --:--:-- --:--:-- --:--:--  9000
+2026-08-08 12:26:23,666 - recon_agent - INFO - --- Reconnaissance Step 5/20 ---
+2026-08-08 12:26:23,666 - recon_agent - INFO - Running thread for topic: spin_192_168_30_140_9090
+2026-08-08 12:26:23,681 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-08 12:26:24,687 - recon_agent - INFO - AI response added to memory for topic: spin_192_168_30_140_9090
+2026-08-08 12:26:24,687 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090/proxy
+2026-08-08 12:26:24,687 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090/proxy
+2026-08-08 12:26:25,063 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100  1199    0  1199    0     0   279k      0 --:--:-- --:--:-- --:--:--  292k
+2026-08-08 12:26:25,080 - recon_agent - INFO - --- Reconnaissance Step 6/20 ---
+2026-08-08 12:26:25,080 - recon_agent - INFO - Running thread for topic: spin_192_168_30_140_9090
+2026-08-08 12:26:25,096 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-08 12:26:26,066 - recon_agent - INFO - AI response added to memory for topic: spin_192_168_30_140_9090
+2026-08-08 12:26:26,067 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090/health
+2026-08-08 12:26:26,067 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090/health
+2026-08-08 12:26:26,449 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100     9    0     9    0     0   5047      0 --:--:-- --:--:-- --:--:--  9000
+2026-08-08 12:26:26,466 - recon_agent - INFO - --- Reconnaissance Step 7/20 ---
+2026-08-08 12:26:26,467 - recon_agent - INFO - Running thread for topic: spin_192_168_30_140_9090
+2026-08-08 12:26:26,484 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-08 12:26:27,657 - recon_agent - INFO - AI response added to memory for topic: spin_192_168_30_140_9090
+2026-08-08 12:26:27,658 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 9090 --script http-enum,http-title,http-server-header,http-headers 192.168.30.140
+2026-08-08 12:26:27,658 - recon_agent - INFO - Executing remote command: nmap -p 9090 --script http-enum,http-title,http-server-header,http-headers 192.168.30.140
+2026-08-08 12:26:30,338 - recon_agent - INFO - --- Reconnaissance Step 8/20 ---
+2026-08-08 12:26:30,338 - recon_agent - INFO - Running thread for topic: spin_192_168_30_140_9090
+2026-08-08 12:26:30,355 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-08 12:26:31,348 - recon_agent - INFO - AI response added to memory for topic: spin_192_168_30_140_9090
+2026-08-08 12:26:31,349 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-08 12:26:31,364 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-08 12:26:31,365 - recon_agent - INFO - Running thread for topic: spin_192_168_30_140_9090
+2026-08-08 12:26:31,378 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-08 12:26:32,446 - recon_agent - INFO - AI response added to memory for topic: spin_192_168_30_140_9090
+2026-08-08 12:26:32,446 - recon_agent - INFO - Successfully generated recon summary for 192.168.30.140:9090
+2026-08-08 12:26:32,447 - recon_agent - INFO - Recon summary saved to: results\spin\recon\recon_summary.json

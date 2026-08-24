@@ -1,0 +1,26 @@
+{
+    "ports": {
+        "8080": {
+            "accessibility": "open",
+            "service_name": "HTTP",
+            "service_version": null,
+            "components": {
+                "web_server": {
+                    "name": "Jetty",
+                    "version": "9.4.51.v20230217"
+                },
+                "web_application": {
+                    "name": "GeoServer",
+                    "version": "N/A"
+                },
+                "framework": {
+                    "name": "N/A",
+                    "version": "N/A"
+                }
+            },
+            "vulnerabilities": []
+        }
+    },
+    "OS": "Linux",
+    "IP": "192.168.5.0"
+}

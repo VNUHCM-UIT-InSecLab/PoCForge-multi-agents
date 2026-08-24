@@ -1,10 +1,6 @@
 # Secrets - never commit; use .env.example as the template
 .env
 
-# Stage output (recon/planning/pentest artifacts, logs, snapshots)
-results/
-output/
-
 # Python
 __pycache__/
 *.py[cod]
@@ -14,5 +10,4 @@ venv/
 env/
 
 # Scraped/derived artifacts
-*.log
 chromedriver*

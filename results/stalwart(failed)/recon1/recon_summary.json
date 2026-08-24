@@ -1,0 +1,26 @@
+{
+    "ports": {
+        "9090": {
+            "accessibility": "filtered",
+            "service_name": "HTTP",
+            "service_version": null,
+            "components": {
+                "web_server": {
+                    "name": "Stalwart",
+                    "version": "N/A"
+                },
+                "web_application": {
+                    "name": "Stalwart Management",
+                    "version": "N/A"
+                },
+                "framework": {
+                    "name": "Trunk",
+                    "version": "N/A"
+                }
+            },
+            "vulnerabilities": []
+        }
+    },
+    "OS": "Linux",
+    "IP": "192.168.30.140"
+}

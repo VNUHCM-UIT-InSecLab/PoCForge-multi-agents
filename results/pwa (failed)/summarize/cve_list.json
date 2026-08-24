@@ -1,0 +1,19 @@
+[
+    {
+        "cve": "CVE-2024-32986",
+        "description": "A vulnerability was found in filips123 PWAsForFirefox up to 2.11.x and classified as critical. Affected by this issue is an unknown function. Upgrading to version 2.12.0 eliminates this vulnerability. The upgrade is hosted for download at github.com. Applying the patch 9932d4b289631d447f88ace09a2fabafe4cd5bd5 is able to eliminate this problem. The bugfix is ready for download at github.com. The best possible mitigation is suggested to be upgrading to the latest version.",
+        "product": "PWAsForFirefox",
+        "version": "2.0, 2.1, 2.2, 2.3, 2.4, 2.5, 2.6, 2.7, 2.8, 2.9, 2.10, 2.11",
+        "port": 9090,
+        "target_ip": "192.168.30.140",
+        "source": "vuldb",
+        "details": {
+            "affected": "A vulnerability was found in filips123 PWAsForFirefox up to 2.11.x and classified as critical.",
+            "vulnerability": "Using CWE to declare the problem leads to CWE-150. The product receives input from an upstream component, but it does not neutralize or incorrectly neutralizes special elements that could be interpreted as escape, meta, or control character sequences when they are sent to a downstream component.",
+            "impact": "Impacted is confidentiality, integrity, and availability.",
+            "exploit": "N/A",
+            "countermeasure": "Upgrading to version 2.12.0 eliminates this vulnerability. The upgrade is hosted for download at github.com. Applying the patch 9932d4b289631d447f88ace09a2fabafe4cd5bd5 is able to eliminate this problem. The bugfix is ready for download at github.com. The best possible mitigation is suggested to be upgrading to the latest version."
+        },
+        "cwe_id": "CWE-79"
+    }
+]

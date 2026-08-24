@@ -1,0 +1,20 @@
+[
+    {
+        "cve": "CVE-2024-31611",
+        "title": "SeaCMS 12.9 admin_template.php denial of service",
+        "description": "A vulnerability, which was classified as problematic, has been found in SeaCMS 12.9 (Content Management System). This issue affects some unknown functionality of the file admin_template.php. There is no information about possible countermeasures known. It may be suggested to replace the affected object with an alternative product.",
+        "product": "SeaCMS",
+        "version": "N/A",
+        "port": 9090,
+        "target_ip": "192.168.30.140",
+        "source": "vuldb",
+        "details": {
+            "affected": "A vulnerability, which was classified as problematic, has been found in SeaCMS 12.9 (Content Management System).",
+            "vulnerability": "Using CWE to declare the problem leads to CWE-404. The product does not release or incorrectly releases a resource before it is made available for re-use.",
+            "impact": "Impacted is integrity, and availability.",
+            "exploit": "By approaching the search of inurl:admin_template.php it is possible to find vulnerable targets with Google Hacking.",
+            "countermeasure": "There is no information about possible countermeasures known. It may be suggested to replace the affected object with an alternative product."
+        },
+        "cwe_id": "CWE-404"
+    }
+]

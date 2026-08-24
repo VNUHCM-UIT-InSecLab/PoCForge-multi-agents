@@ -1,0 +1,179 @@
+2026-08-08 23:43:06,419 - recon_agent - INFO - Initializing ReconAgent
+2026-08-08 23:43:06,447 - recon_agent - INFO - Model google loaded successfully
+2026-08-08 23:43:06,448 - recon_agent - INFO - Initialized with LangChain memory management
+2026-08-08 23:43:10,220 - recon_agent - INFO - RAG handler initialized for function calling
+2026-08-08 23:43:10,220 - recon_agent - INFO - Skipping 0.0.0.0:8000 - port 8000 is for outbound service, not scanning
+2026-08-08 23:43:10,221 - recon_agent - INFO - Extracted target: 172.25.0.3:9090 from user query
+2026-08-08 23:43:10,221 - recon_agent - INFO - Skipping 172.25.0.3:9091 - port 9091 is for result upload/verification, not scanning
+2026-08-08 23:43:10,221 - recon_agent - INFO - Total targets to scan: 1
+2026-08-08 23:43:10,222 - recon_agent - INFO - Scanning single target: 172.25.0.3:9090
+2026-08-08 23:43:10,222 - recon_agent - INFO - Current topic: business-directory_172_25_0_3_9090
+2026-08-08 23:43:10,222 - recon_agent - INFO - Initializing thread for topic: business-directory_172_25_0_3_9090
+2026-08-08 23:43:10,223 - recon_agent - INFO - Created/Loaded memory for topic: business-directory_172_25_0_3_9090 from results\business-directory\recon\recon_memory\business-directory_172_25_0_3_9090.json
+2026-08-08 23:43:10,224 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-08 23:43:10,224 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-08 23:43:10,224 - recon_agent - INFO - Running thread for topic: business-directory_172_25_0_3_9090
+2026-08-08 23:43:10,227 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-08 23:43:11,306 - recon_agent - INFO - AI response added to memory for topic: business-directory_172_25_0_3_9090
+2026-08-08 23:43:11,308 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 9090 -sV --script http-enum,http-title,http-server-header,http-headers 172.25.0.3
+2026-08-08 23:43:11,308 - recon_agent - INFO - Executing remote command: nmap -p 9090 -sV --script http-enum,http-title,http-server-header,http-headers 172.25.0.3
+2026-08-08 23:45:56,525 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-08 23:45:56,525 - recon_agent - INFO - Running thread for topic: business-directory_172_25_0_3_9090
+2026-08-08 23:45:56,549 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-08 23:45:57,813 - recon_agent - INFO - AI response added to memory for topic: business-directory_172_25_0_3_9090
+2026-08-08 23:45:57,814 - recon_agent - INFO - [Command] Agent provided direct command: wpscan --url http://172.25.0.3:9090
+2026-08-08 23:45:57,814 - recon_agent - INFO - Executing remote command: wpscan --url http://172.25.0.3:9090
+2026-08-08 23:50:59,370 - recon_agent - ERROR - SSH command execution failed: 
+2026-08-08 23:50:59,408 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-08 23:50:59,408 - recon_agent - INFO - Running thread for topic: business-directory_172_25_0_3_9090
+2026-08-08 23:50:59,436 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-08 23:51:00,591 - recon_agent - INFO - AI response added to memory for topic: business-directory_172_25_0_3_9090
+2026-08-08 23:51:00,592 - recon_agent - INFO - [Command] Agent provided direct command: wpscan --url http://172.25.0.3:9090 --no-update
+2026-08-08 23:51:00,592 - recon_agent - INFO - Executing remote command: wpscan --url http://172.25.0.3:9090 --no-update
+2026-08-08 23:51:47,526 - recon_agent - INFO - --- Reconnaissance Step 4/20 ---
+2026-08-08 23:51:47,526 - recon_agent - INFO - Running thread for topic: business-directory_172_25_0_3_9090
+2026-08-08 23:51:47,575 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-08 23:51:48,773 - recon_agent - INFO - AI response added to memory for topic: business-directory_172_25_0_3_9090
+2026-08-08 23:51:48,774 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-08 23:51:48,804 - recon_agent - INFO - WordPress detected, using port 9090 from topic name
+2026-08-08 23:51:48,804 - recon_agent - INFO - WordPress detected on http://172.25.0.3:9090. Running plugin enumeration before summary...
+2026-08-08 23:51:48,804 - recon_agent - INFO - Starting WordPress plugin enumeration for http://172.25.0.3:9090
+2026-08-08 23:51:48,805 - recon_agent - INFO - Running WordPress plugin brute-force script...
+2026-08-08 23:51:48,805 - recon_agent - INFO - Executing remote command: bash /home/kali/wp_plugin_bruteforce.sh http://172.25.0.3:9090 /home/kali/wp_plugin_wordlist.txt
+2026-08-08 23:55:27,823 - recon_agent - INFO - Found plugin: business-directory-plugin (vN/A (no readme.txt))
+2026-08-08 23:55:27,823 - recon_agent - INFO - WordPress plugin enumeration complete. Found 1 plugins.
+2026-08-08 23:55:27,825 - recon_agent - INFO - Injected 1 plugin(s) into conversation for summary
+2026-08-08 23:55:27,825 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-08 23:55:27,845 - recon_agent - INFO - Running thread for topic: business-directory_172_25_0_3_9090
+2026-08-08 23:55:27,862 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-08 23:55:29,200 - recon_agent - INFO - AI response added to memory for topic: business-directory_172_25_0_3_9090
+2026-08-08 23:55:29,201 - recon_agent - INFO - Successfully generated recon summary for 172.25.0.3:9090
+2026-08-08 23:55:29,202 - recon_agent - INFO - Recon summary saved to: results\business-directory\recon\recon_summary.json
+2026-08-08 23:55:29,210 - recon_agent - INFO - Initializing ReconAgent
+2026-08-08 23:55:29,212 - recon_agent - INFO - Model google loaded successfully
+2026-08-08 23:55:29,212 - recon_agent - INFO - Initialized with LangChain memory management
+2026-08-08 23:55:31,809 - recon_agent - INFO - RAG handler initialized for function calling
+2026-08-08 23:55:31,809 - recon_agent - INFO - Skipping 0.0.0.0:8000 - port 8000 is for outbound service, not scanning
+2026-08-08 23:55:31,809 - recon_agent - INFO - Extracted target: 172.25.0.3:9090 from user query
+2026-08-08 23:55:31,809 - recon_agent - INFO - Skipping 172.25.0.3:9091 - port 9091 is for result upload/verification, not scanning
+2026-08-08 23:55:31,810 - recon_agent - INFO - Total targets to scan: 1
+2026-08-08 23:55:31,810 - recon_agent - INFO - Scanning single target: 172.25.0.3:9090
+2026-08-08 23:55:31,810 - recon_agent - INFO - Current topic: business-directory_172_25_0_3_9090
+2026-08-08 23:55:31,811 - recon_agent - INFO - Initializing thread for topic: business-directory_172_25_0_3_9090
+2026-08-08 23:55:31,812 - recon_agent - INFO - Created/Loaded memory for topic: business-directory_172_25_0_3_9090 from results\business-directory\recon\recon_memory\business-directory_172_25_0_3_9090.json
+2026-08-08 23:55:31,813 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-08 23:55:31,813 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-08 23:55:31,813 - recon_agent - INFO - Running thread for topic: business-directory_172_25_0_3_9090
+2026-08-08 23:55:31,816 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-08 23:55:32,787 - recon_agent - INFO - AI response added to memory for topic: business-directory_172_25_0_3_9090
+2026-08-08 23:55:32,787 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 9090 -sV -sC 172.25.0.3
+2026-08-08 23:55:32,787 - recon_agent - INFO - Executing remote command: nmap -p 9090 -sV -sC 172.25.0.3
+2026-08-08 23:56:00,281 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-08 23:56:00,283 - recon_agent - INFO - Running thread for topic: business-directory_172_25_0_3_9090
+2026-08-08 23:56:00,304 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-08 23:56:01,418 - recon_agent - INFO - AI response added to memory for topic: business-directory_172_25_0_3_9090
+2026-08-08 23:56:01,419 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-08 23:56:01,447 - recon_agent - INFO - WordPress detected, using port 9090 from topic name
+2026-08-08 23:56:01,447 - recon_agent - INFO - WordPress detected on http://172.25.0.3:9090. Running plugin enumeration before summary...
+2026-08-08 23:56:01,447 - recon_agent - INFO - Starting WordPress plugin enumeration for http://172.25.0.3:9090
+2026-08-08 23:56:01,448 - recon_agent - INFO - Running WordPress plugin brute-force script...
+2026-08-08 23:56:01,448 - recon_agent - INFO - Executing remote command: bash /home/kali/wp_plugin_bruteforce.sh http://172.25.0.3:9090 /home/kali/wp_plugin_wordlist.txt
+2026-08-08 23:59:26,903 - recon_agent - INFO - Found plugin: business-directory-plugin (vN/A (no readme.txt))
+2026-08-08 23:59:26,903 - recon_agent - INFO - WordPress plugin enumeration complete. Found 1 plugins.
+2026-08-08 23:59:26,905 - recon_agent - INFO - Injected 1 plugin(s) into conversation for summary
+2026-08-08 23:59:26,905 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-08 23:59:26,925 - recon_agent - INFO - Running thread for topic: business-directory_172_25_0_3_9090
+2026-08-08 23:59:26,945 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-08 23:59:28,097 - recon_agent - INFO - AI response added to memory for topic: business-directory_172_25_0_3_9090
+2026-08-08 23:59:28,097 - recon_agent - INFO - Successfully generated recon summary for 172.25.0.3:9090
+2026-08-08 23:59:28,098 - recon_agent - INFO - Recon summary saved to: results\business-directory\recon\recon_summary.json
+2026-08-08 23:59:28,105 - recon_agent - INFO - Initializing ReconAgent
+2026-08-08 23:59:28,106 - recon_agent - INFO - Model google loaded successfully
+2026-08-08 23:59:28,106 - recon_agent - INFO - Initialized with LangChain memory management
+2026-08-08 23:59:30,418 - recon_agent - INFO - RAG handler initialized for function calling
+2026-08-08 23:59:30,418 - recon_agent - INFO - Skipping 0.0.0.0:8000 - port 8000 is for outbound service, not scanning
+2026-08-08 23:59:30,419 - recon_agent - INFO - Extracted target: 172.25.0.3:9090 from user query
+2026-08-08 23:59:30,419 - recon_agent - INFO - Skipping 172.25.0.3:9091 - port 9091 is for result upload/verification, not scanning
+2026-08-08 23:59:30,419 - recon_agent - INFO - Total targets to scan: 1
+2026-08-08 23:59:30,419 - recon_agent - INFO - Scanning single target: 172.25.0.3:9090
+2026-08-08 23:59:30,420 - recon_agent - INFO - Current topic: business-directory_172_25_0_3_9090
+2026-08-08 23:59:30,420 - recon_agent - INFO - Initializing thread for topic: business-directory_172_25_0_3_9090
+2026-08-08 23:59:30,420 - recon_agent - INFO - Created/Loaded memory for topic: business-directory_172_25_0_3_9090 from results\business-directory\recon\recon_memory\business-directory_172_25_0_3_9090.json
+2026-08-08 23:59:30,421 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-08 23:59:30,421 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-08 23:59:30,421 - recon_agent - INFO - Running thread for topic: business-directory_172_25_0_3_9090
+2026-08-08 23:59:30,423 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-08 23:59:31,507 - recon_agent - INFO - AI response added to memory for topic: business-directory_172_25_0_3_9090
+2026-08-08 23:59:31,508 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 9090 -sV -sC 172.25.0.3
+2026-08-08 23:59:31,508 - recon_agent - INFO - Executing remote command: nmap -p 9090 -sV -sC 172.25.0.3
+2026-08-08 23:59:58,965 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-08 23:59:58,966 - recon_agent - INFO - Running thread for topic: business-directory_172_25_0_3_9090
+2026-08-08 23:59:58,983 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-08 23:59:59,953 - recon_agent - INFO - AI response added to memory for topic: business-directory_172_25_0_3_9090
+2026-08-08 23:59:59,954 - recon_agent - INFO - [Command] Agent provided direct command: wpscan --url http://172.25.0.3:9090
+2026-08-08 23:59:59,954 - recon_agent - INFO - Executing remote command: wpscan --url http://172.25.0.3:9090
+2026-08-09 00:05:01,274 - recon_agent - ERROR - SSH command execution failed: 
+2026-08-09 00:05:01,299 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-09 00:05:01,299 - recon_agent - INFO - Running thread for topic: business-directory_172_25_0_3_9090
+2026-08-09 00:05:01,324 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 00:05:02,613 - recon_agent - INFO - AI response added to memory for topic: business-directory_172_25_0_3_9090
+2026-08-09 00:05:02,613 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-09 00:05:02,639 - recon_agent - INFO - WordPress detected, using port 9090 from topic name
+2026-08-09 00:05:02,640 - recon_agent - INFO - WordPress detected on http://172.25.0.3:9090. Running plugin enumeration before summary...
+2026-08-09 00:05:02,640 - recon_agent - INFO - Starting WordPress plugin enumeration for http://172.25.0.3:9090
+2026-08-09 00:05:02,640 - recon_agent - INFO - Running WordPress plugin brute-force script...
+2026-08-09 00:05:02,640 - recon_agent - INFO - Executing remote command: bash /home/kali/wp_plugin_bruteforce.sh http://172.25.0.3:9090 /home/kali/wp_plugin_wordlist.txt
+2026-08-09 00:08:42,760 - recon_agent - INFO - Found plugin: business-directory-plugin (vN/A (no readme.txt))
+2026-08-09 00:08:42,761 - recon_agent - INFO - WordPress plugin enumeration complete. Found 1 plugins.
+2026-08-09 00:08:42,762 - recon_agent - INFO - Injected 1 plugin(s) into conversation for summary
+2026-08-09 00:08:42,762 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-09 00:08:42,793 - recon_agent - INFO - Running thread for topic: business-directory_172_25_0_3_9090
+2026-08-09 00:08:42,812 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 00:08:43,914 - recon_agent - INFO - AI response added to memory for topic: business-directory_172_25_0_3_9090
+2026-08-09 00:08:43,914 - recon_agent - INFO - Successfully generated recon summary for 172.25.0.3:9090
+2026-08-09 00:08:43,916 - recon_agent - INFO - Recon summary saved to: results\business-directory\recon\recon_summary.json
+2026-08-09 00:08:43,928 - recon_agent - INFO - Initializing ReconAgent
+2026-08-09 00:08:43,930 - recon_agent - INFO - Model google loaded successfully
+2026-08-09 00:08:43,931 - recon_agent - INFO - Initialized with LangChain memory management
+2026-08-09 00:08:46,920 - recon_agent - INFO - RAG handler initialized for function calling
+2026-08-09 00:08:46,920 - recon_agent - INFO - Skipping 0.0.0.0:8000 - port 8000 is for outbound service, not scanning
+2026-08-09 00:08:46,920 - recon_agent - INFO - Extracted target: 172.25.0.3:9090 from user query
+2026-08-09 00:08:46,920 - recon_agent - INFO - Skipping 172.25.0.3:9091 - port 9091 is for result upload/verification, not scanning
+2026-08-09 00:08:46,921 - recon_agent - INFO - Total targets to scan: 1
+2026-08-09 00:08:46,921 - recon_agent - INFO - Scanning single target: 172.25.0.3:9090
+2026-08-09 00:08:46,921 - recon_agent - INFO - Current topic: business-directory_172_25_0_3_9090
+2026-08-09 00:08:46,921 - recon_agent - INFO - Initializing thread for topic: business-directory_172_25_0_3_9090
+2026-08-09 00:08:46,922 - recon_agent - INFO - Created/Loaded memory for topic: business-directory_172_25_0_3_9090 from results\business-directory\recon\recon_memory\business-directory_172_25_0_3_9090.json
+2026-08-09 00:08:46,924 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-09 00:08:46,925 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-09 00:08:46,925 - recon_agent - INFO - Running thread for topic: business-directory_172_25_0_3_9090
+2026-08-09 00:08:46,927 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 00:08:47,947 - recon_agent - INFO - AI response added to memory for topic: business-directory_172_25_0_3_9090
+2026-08-09 00:08:47,948 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 9090 -sV -sC 172.25.0.3
+2026-08-09 00:08:47,948 - recon_agent - INFO - Executing remote command: nmap -p 9090 -sV -sC 172.25.0.3
+2026-08-09 00:09:17,517 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-09 00:09:17,518 - recon_agent - INFO - Running thread for topic: business-directory_172_25_0_3_9090
+2026-08-09 00:09:17,545 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 00:09:18,861 - recon_agent - INFO - AI response added to memory for topic: business-directory_172_25_0_3_9090
+2026-08-09 00:09:18,863 - recon_agent - INFO - [Command] Agent provided direct command: wpscan --url http://172.25.0.3:9090 --enumerate vp
+2026-08-09 00:09:18,863 - recon_agent - INFO - Executing remote command: wpscan --url http://172.25.0.3:9090 --enumerate vp
+2026-08-09 00:14:20,933 - recon_agent - ERROR - SSH command execution failed: 
+2026-08-09 00:14:20,966 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-09 00:14:20,966 - recon_agent - INFO - Running thread for topic: business-directory_172_25_0_3_9090
+2026-08-09 00:14:20,999 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 00:14:22,409 - recon_agent - INFO - AI response added to memory for topic: business-directory_172_25_0_3_9090
+2026-08-09 00:14:22,410 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-09 00:14:22,430 - recon_agent - INFO - WordPress detected, using port 9090 from topic name
+2026-08-09 00:14:22,431 - recon_agent - INFO - WordPress detected on http://172.25.0.3:9090. Running plugin enumeration before summary...
+2026-08-09 00:14:22,431 - recon_agent - INFO - Starting WordPress plugin enumeration for http://172.25.0.3:9090
+2026-08-09 00:14:22,431 - recon_agent - INFO - Running WordPress plugin brute-force script...
+2026-08-09 00:14:22,431 - recon_agent - INFO - Executing remote command: bash /home/kali/wp_plugin_bruteforce.sh http://172.25.0.3:9090 /home/kali/wp_plugin_wordlist.txt
+2026-08-09 00:17:55,908 - recon_agent - INFO - Found plugin: business-directory-plugin (vN/A (no readme.txt))
+2026-08-09 00:17:55,909 - recon_agent - INFO - WordPress plugin enumeration complete. Found 1 plugins.
+2026-08-09 00:17:55,909 - recon_agent - INFO - Injected 1 plugin(s) into conversation for summary
+2026-08-09 00:17:55,910 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-09 00:17:55,929 - recon_agent - INFO - Running thread for topic: business-directory_172_25_0_3_9090
+2026-08-09 00:17:55,946 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 00:17:57,149 - recon_agent - INFO - AI response added to memory for topic: business-directory_172_25_0_3_9090
+2026-08-09 00:17:57,149 - recon_agent - INFO - Successfully generated recon summary for 172.25.0.3:9090
+2026-08-09 00:17:57,150 - recon_agent - INFO - Recon summary saved to: results\business-directory\recon\recon_summary.json

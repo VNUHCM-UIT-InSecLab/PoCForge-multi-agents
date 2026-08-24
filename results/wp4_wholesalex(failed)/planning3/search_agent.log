@@ -1,0 +1,18 @@
+2026-08-10 21:08:47,285 - INFO     - Initializing SearchAgent...
+2026-08-10 21:08:58,134 - INFO     - Starting comprehensive search for CVE: CVE-2024-30542
+2026-08-10 21:08:58,134 - INFO     - Searching GitHub for repositories related to: CVE-2024-30542
+2026-08-10 21:09:02,055 - INFO     - LLM filter decision: useless
+2026-08-10 21:09:02,056 - INFO     -   -> Advisory body judged NOT useful: GHSA-mqf4-w45q-79ww
+2026-08-10 21:09:02,056 - INFO     - Found 1 advisory reference candidate(s) for CVE-2024-30542
+2026-08-10 21:09:14,831 - INFO     - LLM filter decision: useless
+2026-08-10 21:09:14,832 - INFO     -   -> Advisory reference judged NOT useful: https://patchstack.com/database/vulnerability/wholesalex/wordpress-wholesalex-plugin-1-3-2-unauthenticated-privilege-escalation-vulnerability?_s_id=cve
+2026-08-10 21:09:14,832 - INFO     - Searching GitHub Issues with context query: 'WholesaleX Plugin v1.3.0, 1.3.1, 1.3.2'
+2026-08-10 21:09:15,292 - INFO     - Searching for Nuclei template for: CVE-2024-30542
+2026-08-10 21:09:15,793 - INFO     - No Nuclei template found for CVE-2024-30542
+2026-08-10 21:09:15,793 - INFO     - Searching ExploitDB for: CVE-2024-30542
+2026-08-10 21:09:15,793 - INFO     - Executing remote command: searchsploit --cve 2024-30542 --disable-colour
+2026-08-10 21:09:16,057 - INFO     - Executing remote command: searchsploit --cve 2024-30542 --disable-colour
+2026-08-10 21:09:16,423 - INFO     - No exploits found on ExploitDB for CVE-2024-30542
+2026-08-10 21:09:16,424 - INFO     - Searching huntr.com for: CVE-2024-30542
+2026-08-10 21:09:16,950 - ERROR    - huntr.com search API request failed: 401 Client Error: Unauthorized for url: https://www.googleapis.com/customsearch/v1?q=%22CVE-2024-30542%22&key=AQ.Ab8RN6IZWv0wbYSTnt0YZvJFxdtjmE1Qd95t1Z0QmQD3y1eXIA&cx=03ec1775cce27464b&num=10
+2026-08-10 21:09:16,953 - INFO     - Search completed. Generated 0 templates.

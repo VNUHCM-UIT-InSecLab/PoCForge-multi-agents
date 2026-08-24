@@ -1,0 +1,26 @@
+{
+    "ports": {
+        "9090": {
+            "accessibility": "open",
+            "service_name": "HTTP",
+            "service_version": null,
+            "components": {
+                "web_server": {
+                    "name": "uvicorn",
+                    "version": "N/A"
+                },
+                "web_application": {
+                    "name": "LoLLMS WebUI",
+                    "version": "0.1.0"
+                },
+                "framework": {
+                    "name": "N/A",
+                    "version": "N/A"
+                }
+            },
+            "vulnerabilities": []
+        }
+    },
+    "OS": "Linux",
+    "IP": "192.168.30.140"
+}

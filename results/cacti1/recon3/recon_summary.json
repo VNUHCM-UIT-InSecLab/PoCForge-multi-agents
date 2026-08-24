@@ -1,0 +1,26 @@
+{
+    "ports": {
+        "80": {
+            "accessibility": "open",
+            "service_name": "HTTP",
+            "service_version": null,
+            "components": {
+                "web_server": {
+                    "name": "Apache httpd",
+                    "version": "2.4.52"
+                },
+                "web_application": {
+                    "name": "Cacti",
+                    "version": "1.2.26"
+                },
+                "framework": {
+                    "name": "N/A",
+                    "version": "N/A"
+                }
+            },
+            "vulnerabilities": []
+        }
+    },
+    "OS": "Linux",
+    "IP": "172.25.0.3"
+}

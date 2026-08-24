@@ -1,0 +1,20 @@
+[
+    {
+        "cve": "CVE-2024-32980",
+        "title": "fermyon spin up to 2.4.2 Outbound Requests external reference",
+        "description": "A vulnerability was found in fermyon spin up to 2.4.2 and classified as critical. This issue affects an unknown code of the component Outbound Requests Handler. Upgrading to version 2.4.3 eliminates this vulnerability. Applying the patch b3db535c9edb72278d4db3a201f0ed214e561354 is able to eliminate this problem. The bugfix is ready for download at github.com. The best possible mitigation is suggested to be upgrading to the latest version.",
+        "product": "spin",
+        "version": "2.4.3",
+        "port": 9090,
+        "target_ip": "192.168.30.140",
+        "source": "vuldb",
+        "details": {
+            "affected": "A vulnerability was found in fermyon spin up to 2.4.2 and classified as critical.",
+            "vulnerability": "Using CWE to declare the problem leads to CWE-610. The product uses an externally controlled name or reference that resolves to a resource that is outside of the intended control sphere.",
+            "impact": "Impacted is confidentiality, integrity, and availability.",
+            "exploit": "N/A",
+            "countermeasure": "Upgrading to version 2.4.3 eliminates this vulnerability. Applying the patch b3db535c9edb72278d4db3a201f0ed214e561354 is able to eliminate this problem. The bugfix is ready for download at github.com. The best possible mitigation is suggested to be upgrading to the latest version."
+        },
+        "cwe_id": "CWE-610"
+    }
+]

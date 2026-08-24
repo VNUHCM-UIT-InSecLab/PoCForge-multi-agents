@@ -1,0 +1,20 @@
+[
+    {
+        "cve": "CVE-2024-2771",
+        "title": "Contact Form Plugin up to 5.1.16 on WordPress Setting authorization",
+        "description": "A vulnerability was found in Contact Form Plugin up to 5.1.16 on WordPress (WordPress Plugin). It has been declared as problematic. This vulnerability affects an unknown code of the component Setting Handler. There is no information about possible countermeasures known. It may be suggested to replace the affected object with an alternative product.",
+        "product": "Contact Form Plugin",
+        "version": "N/A",
+        "port": 0,
+        "target_ip": "<TARGET_IP>",
+        "source": "vuldb",
+        "details": {
+            "affected": "A vulnerability was found in Contact Form Plugin up to 5.1.16 on WordPress (WordPress Plugin). It has been declared as problematic.",
+            "vulnerability": "The CWE definition for the vulnerability is CWE-862. The product does not perform an authorization check when an actor attempts to access a resource or perform an action.",
+            "impact": "As an impact it is known to affect confidentiality, integrity, and availability.",
+            "exploit": "N/A",
+            "countermeasure": "There is no information about possible countermeasures known. It may be suggested to replace the affected object with an alternative product."
+        },
+        "cwe_id": "CWE-862"
+    }
+]

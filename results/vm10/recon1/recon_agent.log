@@ -1,0 +1,101 @@
+2026-08-07 17:31:26,325 - recon_agent - INFO - Initializing ReconAgent
+2026-08-07 17:31:26,392 - recon_agent - INFO - Model google loaded successfully
+2026-08-07 17:31:26,392 - recon_agent - INFO - Initialized with LangChain memory management
+2026-08-07 17:31:29,456 - recon_agent - INFO - RAG handler initialized for function calling
+2026-08-07 17:31:29,456 - recon_agent - INFO - Extracted subnet for network scanning: 192.168.5.0/24 from user query
+2026-08-07 17:31:29,457 - recon_agent - INFO - Total targets to scan: 1
+2026-08-07 17:31:29,457 - recon_agent - INFO - Scanning single target: 192.168.5.0/24:N/A
+2026-08-07 17:31:29,457 - recon_agent - INFO - Current topic: vm10_192_168_5_0_24
+2026-08-07 17:31:29,457 - recon_agent - INFO - Initializing thread for topic: vm10_192_168_5_0_24
+2026-08-07 17:31:29,459 - recon_agent - INFO - Created/Loaded memory for topic: vm10_192_168_5_0_24 from results\vm10\recon\recon_memory\vm10_192_168_5_0_24.json
+2026-08-07 17:31:29,459 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-07 17:31:29,462 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-07 17:31:29,462 - recon_agent - INFO - Running thread for topic: vm10_192_168_5_0_24
+2026-08-07 17:31:29,464 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-07 17:31:30,669 - recon_agent - INFO - AI response added to memory for topic: vm10_192_168_5_0_24
+2026-08-07 17:31:30,670 - recon_agent - INFO - [Command] Agent provided direct command: nmap -sn 192.168.5.0/24
+2026-08-07 17:31:30,670 - recon_agent - INFO - Executing remote command: nmap -sn 192.168.5.0/24
+2026-08-07 17:31:33,054 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-07 17:31:33,054 - recon_agent - INFO - Running thread for topic: vm10_192_168_5_0_24
+2026-08-07 17:31:33,073 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-07 17:31:34,010 - recon_agent - INFO - AI response added to memory for topic: vm10_192_168_5_0_24
+2026-08-07 17:31:34,010 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p- -sV 192.168.5.10
+2026-08-07 17:31:34,011 - recon_agent - INFO - Executing remote command: nmap -p- -sV 192.168.5.10
+2026-08-07 17:31:48,439 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-07 17:31:48,439 - recon_agent - INFO - Running thread for topic: vm10_192_168_5_0_24
+2026-08-07 17:31:48,452 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-07 17:31:49,569 - recon_agent - INFO - AI response added to memory for topic: vm10_192_168_5_0_24
+2026-08-07 17:31:49,570 - recon_agent - INFO - [Command] Agent provided direct command: sslscan 192.168.5.10:443
+2026-08-07 17:31:49,570 - recon_agent - INFO - Executing remote command: sslscan 192.168.5.10:443
+2026-08-07 17:31:50,155 - recon_agent - INFO - --- Reconnaissance Step 4/20 ---
+2026-08-07 17:31:50,155 - recon_agent - INFO - Running thread for topic: vm10_192_168_5_0_24
+2026-08-07 17:31:50,171 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-07 17:31:51,233 - recon_agent - INFO - AI response added to memory for topic: vm10_192_168_5_0_24
+2026-08-07 17:31:51,234 - recon_agent - INFO - [Command] Agent provided direct command: curl -I http://192.168.5.10
+2026-08-07 17:31:51,234 - recon_agent - INFO - Executing remote command: curl -I http://192.168.5.10
+2026-08-07 17:31:51,561 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0   170    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-08-07 17:31:51,576 - recon_agent - INFO - --- Reconnaissance Step 5/20 ---
+2026-08-07 17:31:51,576 - recon_agent - INFO - Running thread for topic: vm10_192_168_5_0_24
+2026-08-07 17:31:51,592 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-07 17:31:52,614 - recon_agent - INFO - AI response added to memory for topic: vm10_192_168_5_0_24
+2026-08-07 17:31:52,615 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.5.10
+2026-08-07 17:31:52,615 - recon_agent - INFO - Executing remote command: curl http://192.168.5.10
+2026-08-07 17:31:52,964 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   170  100   170    0     0  87674      0 --:--:-- --:--:-- --:--:--  166k
+2026-08-07 17:31:52,981 - recon_agent - INFO - --- Reconnaissance Step 6/20 ---
+2026-08-07 17:31:52,981 - recon_agent - INFO - Running thread for topic: vm10_192_168_5_0_24
+2026-08-07 17:31:53,004 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-07 17:31:54,086 - recon_agent - INFO - AI response added to memory for topic: vm10_192_168_5_0_24
+2026-08-07 17:31:54,086 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.5.10/about
+2026-08-07 17:31:54,087 - recon_agent - INFO - Executing remote command: curl http://192.168.5.10/about
+2026-08-07 17:31:54,413 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   170  100   170    0     0   222k      0 --:--:-- --:--:-- --:--:--  166k
+2026-08-07 17:31:54,436 - recon_agent - INFO - --- Reconnaissance Step 7/20 ---
+2026-08-07 17:31:54,436 - recon_agent - INFO - Running thread for topic: vm10_192_168_5_0_24
+2026-08-07 17:31:54,454 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-07 17:31:55,339 - recon_agent - INFO - AI response added to memory for topic: vm10_192_168_5_0_24
+2026-08-07 17:31:55,339 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.5.10/version
+2026-08-07 17:31:55,340 - recon_agent - INFO - Executing remote command: curl http://192.168.5.10/version
+2026-08-07 17:31:55,706 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   170  100   170    0     0   295k      0 --:--:-- --:--:-- --:--:--  166k
+2026-08-07 17:31:55,725 - recon_agent - INFO - --- Reconnaissance Step 8/20 ---
+2026-08-07 17:31:55,725 - recon_agent - INFO - Running thread for topic: vm10_192_168_5_0_24
+2026-08-07 17:31:55,741 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-07 17:31:56,688 - recon_agent - INFO - AI response added to memory for topic: vm10_192_168_5_0_24
+2026-08-07 17:31:56,688 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.5.10/api
+2026-08-07 17:31:56,689 - recon_agent - INFO - Executing remote command: curl http://192.168.5.10/api
+2026-08-07 17:31:57,024 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   170  100   170    0     0   242k      0 --:--:-- --:--:-- --:--:--  166k
+2026-08-07 17:31:57,047 - recon_agent - INFO - --- Reconnaissance Step 9/20 ---
+2026-08-07 17:31:57,049 - recon_agent - INFO - Running thread for topic: vm10_192_168_5_0_24
+2026-08-07 17:31:57,080 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-07 17:31:57,945 - recon_agent - INFO - AI response added to memory for topic: vm10_192_168_5_0_24
+2026-08-07 17:31:57,946 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.5.10/admin
+2026-08-07 17:31:57,946 - recon_agent - INFO - Executing remote command: curl http://192.168.5.10/admin
+2026-08-07 17:31:58,326 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   170  100   170    0     0   233k      0 --:--:-- --:--:-- --:--:--  166k
+2026-08-07 17:31:58,344 - recon_agent - INFO - --- Reconnaissance Step 10/20 ---
+2026-08-07 17:31:58,344 - recon_agent - INFO - Running thread for topic: vm10_192_168_5_0_24
+2026-08-07 17:31:58,364 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-07 17:31:59,506 - recon_agent - INFO - AI response added to memory for topic: vm10_192_168_5_0_24
+2026-08-07 17:31:59,506 - recon_agent - INFO - [Command] Agent provided direct command: gobuster dir -u http://192.168.5.10/ -w /usr/share/wordlists/dirb/common.txt
+2026-08-07 17:31:59,507 - recon_agent - INFO - Executing remote command: gobuster dir -u http://192.168.5.10/ -w /usr/share/wordlists/dirb/common.txt
+2026-08-07 17:32:00,260 - recon_agent - WARNING - Remote command stderr: [2KProgress: 4614 / 4615 (99.98%)
+2026-08-07 17:32:00,282 - recon_agent - INFO - --- Reconnaissance Step 11/20 ---
+2026-08-07 17:32:00,282 - recon_agent - INFO - Running thread for topic: vm10_192_168_5_0_24
+2026-08-07 17:32:00,298 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-07 17:32:01,310 - recon_agent - INFO - AI response added to memory for topic: vm10_192_168_5_0_24
+2026-08-07 17:32:01,311 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-07 17:32:01,326 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-07 17:32:01,328 - recon_agent - INFO - Running thread for topic: vm10_192_168_5_0_24
+2026-08-07 17:32:01,345 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-07 17:32:02,896 - recon_agent - INFO - AI response added to memory for topic: vm10_192_168_5_0_24
+2026-08-07 17:32:02,896 - recon_agent - INFO - Successfully generated recon summary for 192.168.5.0/24:N/A
+2026-08-07 17:32:02,897 - recon_agent - INFO - Recon summary saved to: results\vm10\recon\recon_summary.json

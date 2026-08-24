@@ -1,0 +1,18 @@
+2026-08-10 18:02:52,719 - INFO     - Initializing SearchAgent...
+2026-08-10 18:03:04,858 - INFO     - Starting comprehensive search for CVE: CVE-2024-34070
+2026-08-10 18:03:04,858 - INFO     - Searching GitHub for repositories related to: CVE-2024-34070
+2026-08-10 18:03:05,865 - INFO     - Fetching content from high-scored GitHub repo: Okymi-X/CVE-2024-34070 (Score: 1.00)
+2026-08-10 18:03:07,807 - INFO     - LLM filter decision: useful
+2026-08-10 18:03:07,807 - INFO     -   -> Keeping useful code file README.md from Okymi-X/CVE-2024-34070
+2026-08-10 18:03:09,212 - INFO     - LLM filter decision: useful
+2026-08-10 18:03:09,212 - INFO     -   -> Keeping useful code file main.py from Okymi-X/CVE-2024-34070
+2026-08-10 18:03:09,213 - INFO     - Fetching content from high-scored GitHub repo: Akira07210/Exploit-CVE-2024-34070 (Score: 1.00)
+2026-08-10 18:03:10,883 - INFO     - LLM filter decision: useful
+2026-08-10 18:03:10,883 - INFO     -   -> Keeping useful code file CVE.py from Akira07210/Exploit-CVE-2024-34070
+2026-08-10 18:03:12,371 - INFO     - LLM filter decision: useless
+2026-08-10 18:03:12,371 - INFO     -   -> README.md judged NOT useful, skipping.
+2026-08-10 18:03:12,373 - INFO     - Processing GitHub PoC: Okymi-X/CVE-2024-34070
+2026-08-10 18:03:15,985 - INFO     - Saved template to results\froxlor\planning\search_results\CVE-2024-34070\github\repo1_Okymi-X_CVE-2024-34070_template.md
+2026-08-10 18:03:15,985 - INFO     - Processing GitHub PoC: Akira07210/Exploit-CVE-2024-34070
+2026-08-10 18:03:22,968 - INFO     - Saved template to results\froxlor\planning\search_results\CVE-2024-34070\github\repo2_Akira07210_Exploit-CVE-2024-34070_template.md
+2026-08-10 18:03:22,968 - INFO     - Search completed. Generated 2 templates.

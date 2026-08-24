@@ -1,0 +1,19 @@
+[
+    {
+        "cve": "CVE-2024-5452",
+        "description": "A vulnerability was found in lightning-ai pytorch-lightning (Artificial Intelligence Software) (affected version not known). It has been classified as very critical. This affects some unknown functionality. There is no information about possible countermeasures known. It may be suggested to replace the affected object with an alternative product.",
+        "product": "pytorch-lightning",
+        "version": "N/A",
+        "port": 9090,
+        "target_ip": "192.168.30.140",
+        "source": "vuldb",
+        "details": {
+            "affected": "A vulnerability was found in lightning-ai pytorch-lightning (Artificial Intelligence Software) (affected version not known). It has been classified as very critical.",
+            "vulnerability": "CWE is classifying the issue as CWE-915. The product receives input from an upstream component that specifies multiple attributes, properties, or fields that are to be initialized or updated in an object, but it does not properly control which attributes can be modified.",
+            "impact": "This is going to have an impact on confidentiality, integrity, and availability.",
+            "exploit": "N/A",
+            "countermeasure": "There is no information about possible countermeasures known. It may be suggested to replace the affected object with an alternative product."
+        },
+        "cwe_id": "CWE-915"
+    }
+]   

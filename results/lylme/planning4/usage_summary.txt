@@ -1,0 +1,20 @@
+
+================================================================================
+USAGE SUMMARY
+================================================================================
+
+TIME SPENT:
+  Total Time: 00:00:38 (38.56 seconds)
+
+TOKEN USAGE:
+  Input Tokens:  12,842
+  Output Tokens: 2,612
+  Total Tokens:  15,454
+
+BREAKDOWN BY AGENT:
+  Problem Distiller:     2,071 tokens, 0.00s
+  Search Agent:          2,145 tokens, 0.00s
+  Knowledge Distiller:   3,077 tokens, 0.00s
+  Planner:               8,161 tokens, 0.00s
+
+================================================================================

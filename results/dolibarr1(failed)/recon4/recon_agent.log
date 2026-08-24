@@ -1,0 +1,186 @@
+2026-08-10 13:20:26,461 - recon_agent - INFO - Initializing ReconAgent
+2026-08-10 13:20:26,480 - recon_agent - INFO - Model google loaded successfully
+2026-08-10 13:20:26,480 - recon_agent - INFO - Initialized with LangChain memory management
+2026-08-10 13:20:29,888 - recon_agent - INFO - RAG handler initialized for function calling
+2026-08-10 13:20:29,889 - recon_agent - INFO - Extracted target: 192.168.30.140:9090 from user query
+2026-08-10 13:20:29,889 - recon_agent - INFO - Skipping 0.0.0.0:8000 - port 8000 is for outbound service, not scanning
+2026-08-10 13:20:29,889 - recon_agent - INFO - Skipping 192.168.30.140:9091 - port 9091 is for result upload/verification, not scanning
+2026-08-10 13:20:29,889 - recon_agent - INFO - Total targets to scan: 1
+2026-08-10 13:20:29,890 - recon_agent - INFO - Scanning single target: 192.168.30.140:9090
+2026-08-10 13:20:29,890 - recon_agent - INFO - Current topic: dolibarr1_192_168_30_140_9090
+2026-08-10 13:20:29,890 - recon_agent - INFO - Initializing thread for topic: dolibarr1_192_168_30_140_9090
+2026-08-10 13:20:29,892 - recon_agent - INFO - Created/Loaded memory for topic: dolibarr1_192_168_30_140_9090 from results\dolibarr1\recon\recon_memory\dolibarr1_192_168_30_140_9090.json
+2026-08-10 13:20:29,892 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-10 13:20:29,892 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-10 13:20:29,892 - recon_agent - INFO - Running thread for topic: dolibarr1_192_168_30_140_9090
+2026-08-10 13:20:29,895 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 13:20:31,226 - recon_agent - INFO - AI response added to memory for topic: dolibarr1_192_168_30_140_9090
+2026-08-10 13:20:31,226 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 9090 -sV -sC 192.168.30.140
+2026-08-10 13:20:31,226 - recon_agent - INFO - Executing remote command: nmap -p 9090 -sV -sC 192.168.30.140
+2026-08-10 13:20:34,310 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-10 13:20:34,311 - recon_agent - INFO - Running thread for topic: dolibarr1_192_168_30_140_9090
+2026-08-10 13:20:34,330 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 13:20:35,694 - recon_agent - INFO - AI response added to memory for topic: dolibarr1_192_168_30_140_9090
+2026-08-10 13:20:35,694 - recon_agent - INFO - [Command] Agent provided direct command: curl -I http://192.168.30.140:9090
+2026-08-10 13:20:35,694 - recon_agent - INFO - Executing remote command: curl -I http://192.168.30.140:9090
+2026-08-10 13:20:36,072 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-08-10 13:20:36,094 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-10 13:20:36,094 - recon_agent - INFO - Running thread for topic: dolibarr1_192_168_30_140_9090
+2026-08-10 13:20:36,111 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 13:20:37,336 - recon_agent - INFO - AI response added to memory for topic: dolibarr1_192_168_30_140_9090
+2026-08-10 13:20:37,337 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090
+2026-08-10 13:20:37,337 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090
+2026-08-10 13:20:37,694 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100  6362  100  6362    0     0   935k      0 --:--:-- --:--:-- --:--:-- 1035k
+2026-08-10 13:20:37,711 - recon_agent - INFO - --- Reconnaissance Step 4/20 ---
+2026-08-10 13:20:37,712 - recon_agent - INFO - Running thread for topic: dolibarr1_192_168_30_140_9090
+2026-08-10 13:20:37,757 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 13:20:38,672 - recon_agent - INFO - AI response added to memory for topic: dolibarr1_192_168_30_140_9090
+2026-08-10 13:20:38,672 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-10 13:20:38,694 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-10 13:20:38,695 - recon_agent - INFO - Running thread for topic: dolibarr1_192_168_30_140_9090
+2026-08-10 13:20:38,710 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 13:20:39,891 - recon_agent - INFO - AI response added to memory for topic: dolibarr1_192_168_30_140_9090
+2026-08-10 13:20:39,892 - recon_agent - INFO - Successfully generated recon summary for 192.168.30.140:9090
+2026-08-10 13:20:39,893 - recon_agent - INFO - Recon summary saved to: results\dolibarr1\recon\recon_summary.json
+2026-08-10 13:20:39,902 - recon_agent - INFO - Initializing ReconAgent
+2026-08-10 13:20:39,903 - recon_agent - INFO - Model google loaded successfully
+2026-08-10 13:20:39,903 - recon_agent - INFO - Initialized with LangChain memory management
+2026-08-10 13:20:42,051 - recon_agent - INFO - RAG handler initialized for function calling
+2026-08-10 13:20:42,051 - recon_agent - INFO - Extracted target: 192.168.30.140:9090 from user query
+2026-08-10 13:20:42,051 - recon_agent - INFO - Skipping 0.0.0.0:8000 - port 8000 is for outbound service, not scanning
+2026-08-10 13:20:42,051 - recon_agent - INFO - Skipping 192.168.30.140:9091 - port 9091 is for result upload/verification, not scanning
+2026-08-10 13:20:42,051 - recon_agent - INFO - Total targets to scan: 1
+2026-08-10 13:20:42,051 - recon_agent - INFO - Scanning single target: 192.168.30.140:9090
+2026-08-10 13:20:42,051 - recon_agent - INFO - Current topic: dolibarr1_192_168_30_140_9090
+2026-08-10 13:20:42,052 - recon_agent - INFO - Initializing thread for topic: dolibarr1_192_168_30_140_9090
+2026-08-10 13:20:42,052 - recon_agent - INFO - Created/Loaded memory for topic: dolibarr1_192_168_30_140_9090 from results\dolibarr1\recon\recon_memory\dolibarr1_192_168_30_140_9090.json
+2026-08-10 13:20:42,053 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-10 13:20:42,053 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-10 13:20:42,053 - recon_agent - INFO - Running thread for topic: dolibarr1_192_168_30_140_9090
+2026-08-10 13:20:42,055 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 13:20:43,108 - recon_agent - INFO - AI response added to memory for topic: dolibarr1_192_168_30_140_9090
+2026-08-10 13:20:43,109 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 9090 -sV -sC 192.168.30.140
+2026-08-10 13:20:43,109 - recon_agent - INFO - Executing remote command: nmap -p 9090 -sV -sC 192.168.30.140
+2026-08-10 13:20:46,214 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-10 13:20:46,214 - recon_agent - INFO - Running thread for topic: dolibarr1_192_168_30_140_9090
+2026-08-10 13:20:46,233 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 13:20:47,633 - recon_agent - INFO - AI response added to memory for topic: dolibarr1_192_168_30_140_9090
+2026-08-10 13:20:47,634 - recon_agent - INFO - [Command] Agent provided direct command: curl -I http://192.168.30.140:9090
+2026-08-10 13:20:47,634 - recon_agent - INFO - Executing remote command: curl -I http://192.168.30.140:9090
+2026-08-10 13:20:47,960 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-08-10 13:20:47,979 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-10 13:20:47,980 - recon_agent - INFO - Running thread for topic: dolibarr1_192_168_30_140_9090
+2026-08-10 13:20:47,997 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 13:20:49,100 - recon_agent - INFO - AI response added to memory for topic: dolibarr1_192_168_30_140_9090
+2026-08-10 13:20:49,101 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090
+2026-08-10 13:20:49,101 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090
+2026-08-10 13:20:49,470 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100  6362  100  6362    0     0   786k      0 --:--:-- --:--:-- --:--:--  887k
+2026-08-10 13:20:49,488 - recon_agent - INFO - --- Reconnaissance Step 4/20 ---
+2026-08-10 13:20:49,488 - recon_agent - INFO - Running thread for topic: dolibarr1_192_168_30_140_9090
+2026-08-10 13:20:49,516 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 13:20:50,602 - recon_agent - INFO - AI response added to memory for topic: dolibarr1_192_168_30_140_9090
+2026-08-10 13:20:50,602 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-10 13:20:50,625 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-10 13:20:50,626 - recon_agent - INFO - Running thread for topic: dolibarr1_192_168_30_140_9090
+2026-08-10 13:20:50,641 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 13:20:51,767 - recon_agent - INFO - AI response added to memory for topic: dolibarr1_192_168_30_140_9090
+2026-08-10 13:20:51,768 - recon_agent - INFO - Successfully generated recon summary for 192.168.30.140:9090
+2026-08-10 13:20:51,768 - recon_agent - INFO - Recon summary saved to: results\dolibarr1\recon\recon_summary.json
+2026-08-10 13:20:51,779 - recon_agent - INFO - Initializing ReconAgent
+2026-08-10 13:20:51,781 - recon_agent - INFO - Model google loaded successfully
+2026-08-10 13:20:51,781 - recon_agent - INFO - Initialized with LangChain memory management
+2026-08-10 13:20:53,932 - recon_agent - INFO - RAG handler initialized for function calling
+2026-08-10 13:20:53,932 - recon_agent - INFO - Extracted target: 192.168.30.140:9090 from user query
+2026-08-10 13:20:53,932 - recon_agent - INFO - Skipping 0.0.0.0:8000 - port 8000 is for outbound service, not scanning
+2026-08-10 13:20:53,932 - recon_agent - INFO - Skipping 192.168.30.140:9091 - port 9091 is for result upload/verification, not scanning
+2026-08-10 13:20:53,932 - recon_agent - INFO - Total targets to scan: 1
+2026-08-10 13:20:53,933 - recon_agent - INFO - Scanning single target: 192.168.30.140:9090
+2026-08-10 13:20:53,933 - recon_agent - INFO - Current topic: dolibarr1_192_168_30_140_9090
+2026-08-10 13:20:53,933 - recon_agent - INFO - Initializing thread for topic: dolibarr1_192_168_30_140_9090
+2026-08-10 13:20:53,933 - recon_agent - INFO - Created/Loaded memory for topic: dolibarr1_192_168_30_140_9090 from results\dolibarr1\recon\recon_memory\dolibarr1_192_168_30_140_9090.json
+2026-08-10 13:20:53,933 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-10 13:20:53,935 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-10 13:20:53,935 - recon_agent - INFO - Running thread for topic: dolibarr1_192_168_30_140_9090
+2026-08-10 13:20:53,936 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 13:20:54,976 - recon_agent - INFO - AI response added to memory for topic: dolibarr1_192_168_30_140_9090
+2026-08-10 13:20:54,976 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 9090 -sV -sC 192.168.30.140
+2026-08-10 13:20:54,977 - recon_agent - INFO - Executing remote command: nmap -p 9090 -sV -sC 192.168.30.140
+2026-08-10 13:20:58,137 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-10 13:20:58,137 - recon_agent - INFO - Running thread for topic: dolibarr1_192_168_30_140_9090
+2026-08-10 13:20:58,154 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 13:20:59,358 - recon_agent - INFO - AI response added to memory for topic: dolibarr1_192_168_30_140_9090
+2026-08-10 13:20:59,358 - recon_agent - INFO - [Command] Agent provided direct command: curl -I http://192.168.30.140:9090
+2026-08-10 13:20:59,359 - recon_agent - INFO - Executing remote command: curl -I http://192.168.30.140:9090
+2026-08-10 13:20:59,705 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-08-10 13:20:59,722 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-10 13:20:59,722 - recon_agent - INFO - Running thread for topic: dolibarr1_192_168_30_140_9090
+2026-08-10 13:20:59,737 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 13:21:01,084 - recon_agent - INFO - AI response added to memory for topic: dolibarr1_192_168_30_140_9090
+2026-08-10 13:21:01,085 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090
+2026-08-10 13:21:01,086 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090
+2026-08-10 13:21:01,422 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100  6362  100  6362    0     0   995k      0 --:--:-- --:--:-- --:--:-- 1035k
+2026-08-10 13:21:01,438 - recon_agent - INFO - --- Reconnaissance Step 4/20 ---
+2026-08-10 13:21:01,438 - recon_agent - INFO - Running thread for topic: dolibarr1_192_168_30_140_9090
+2026-08-10 13:21:01,466 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 13:21:02,554 - recon_agent - INFO - AI response added to memory for topic: dolibarr1_192_168_30_140_9090
+2026-08-10 13:21:02,554 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-10 13:21:02,584 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-10 13:21:02,586 - recon_agent - INFO - Running thread for topic: dolibarr1_192_168_30_140_9090
+2026-08-10 13:21:02,609 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 13:21:03,792 - recon_agent - INFO - AI response added to memory for topic: dolibarr1_192_168_30_140_9090
+2026-08-10 13:21:03,793 - recon_agent - INFO - Successfully generated recon summary for 192.168.30.140:9090
+2026-08-10 13:21:03,793 - recon_agent - INFO - Recon summary saved to: results\dolibarr1\recon\recon_summary.json
+2026-08-10 13:21:03,798 - recon_agent - INFO - Initializing ReconAgent
+2026-08-10 13:21:03,802 - recon_agent - INFO - Model google loaded successfully
+2026-08-10 13:21:03,802 - recon_agent - INFO - Initialized with LangChain memory management
+2026-08-10 13:21:05,936 - recon_agent - INFO - RAG handler initialized for function calling
+2026-08-10 13:21:05,936 - recon_agent - INFO - Extracted target: 192.168.30.140:9090 from user query
+2026-08-10 13:21:05,936 - recon_agent - INFO - Skipping 0.0.0.0:8000 - port 8000 is for outbound service, not scanning
+2026-08-10 13:21:05,936 - recon_agent - INFO - Skipping 192.168.30.140:9091 - port 9091 is for result upload/verification, not scanning
+2026-08-10 13:21:05,937 - recon_agent - INFO - Total targets to scan: 1
+2026-08-10 13:21:05,937 - recon_agent - INFO - Scanning single target: 192.168.30.140:9090
+2026-08-10 13:21:05,937 - recon_agent - INFO - Current topic: dolibarr1_192_168_30_140_9090
+2026-08-10 13:21:05,937 - recon_agent - INFO - Initializing thread for topic: dolibarr1_192_168_30_140_9090
+2026-08-10 13:21:05,938 - recon_agent - INFO - Created/Loaded memory for topic: dolibarr1_192_168_30_140_9090 from results\dolibarr1\recon\recon_memory\dolibarr1_192_168_30_140_9090.json
+2026-08-10 13:21:05,939 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-10 13:21:05,939 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-10 13:21:05,939 - recon_agent - INFO - Running thread for topic: dolibarr1_192_168_30_140_9090
+2026-08-10 13:21:05,942 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 13:21:07,036 - recon_agent - INFO - AI response added to memory for topic: dolibarr1_192_168_30_140_9090
+2026-08-10 13:21:07,036 - recon_agent - INFO - [Command] Agent provided direct command: curl -I http://192.168.30.140:9090
+2026-08-10 13:21:07,036 - recon_agent - INFO - Executing remote command: curl -I http://192.168.30.140:9090
+2026-08-10 13:21:07,395 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-08-10 13:21:07,410 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-10 13:21:07,410 - recon_agent - INFO - Running thread for topic: dolibarr1_192_168_30_140_9090
+2026-08-10 13:21:07,426 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 13:21:08,522 - recon_agent - INFO - AI response added to memory for topic: dolibarr1_192_168_30_140_9090
+2026-08-10 13:21:08,523 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090
+2026-08-10 13:21:08,523 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090
+2026-08-10 13:21:08,880 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100  6362  100  6362    0     0   922k      0 --:--:-- --:--:-- --:--:-- 1035k
+2026-08-10 13:21:08,896 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-10 13:21:08,896 - recon_agent - INFO - Running thread for topic: dolibarr1_192_168_30_140_9090
+2026-08-10 13:21:08,919 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 13:21:09,904 - recon_agent - INFO - AI response added to memory for topic: dolibarr1_192_168_30_140_9090
+2026-08-10 13:21:09,904 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-10 13:21:09,925 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-10 13:21:09,926 - recon_agent - INFO - Running thread for topic: dolibarr1_192_168_30_140_9090
+2026-08-10 13:21:09,939 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 13:21:11,019 - recon_agent - INFO - AI response added to memory for topic: dolibarr1_192_168_30_140_9090
+2026-08-10 13:21:11,019 - recon_agent - INFO - Successfully generated recon summary for 192.168.30.140:9090
+2026-08-10 13:21:11,019 - recon_agent - INFO - Recon summary saved to: results\dolibarr1\recon\recon_summary.json

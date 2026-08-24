@@ -1,0 +1,44 @@
+2026-08-07 17:41:37,367 - INFO     - Fetching content from URL using undetected-chromedriver: https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/a5032b272e65250faf1161d46484fb9610fe89d9/code/cves/2014/CVE-2014-0160.yaml...
+2026-08-07 17:41:54,034 - INFO     - Found CVE ID(s): CVE-2014-0160
+2026-08-07 17:41:54,274 - INFO     - Requesting LLM to distill thought-template...
+2026-08-07 17:41:57,732 - INFO     - Distilled thought-template:
+### Vulnerability Class: Out-of-bounds Read (Heartbleed) in OpenSSL (CVE-2014-0160, CWE-126)
+
+**Core Principle / Root Cause**: The vulnerability stems from a lack of bounds checking in the Handling of the TLS/DTLS Heartbeat Extension within OpenSSL. When receiving a crafted heartbeat request specifying a payload length greater than the actual payload provided, the vulnerable software copies and returns memory chunks from the server's heap without validating whether the declared length matches the real data size, leading to an information disclosure (memory leakage) vulnerability.
+
+**Attack Pattern / Methodology**:
+- **TLS Handshake Initiation**: The attacker initiates a connection and sends a TLS `Client Hello` message to establish a session with the vulnerable service.
+- **Heartbeat Request Forgery (`hb`)**: The attacker sends a malformed TLS Heartbeat Request (`18 03 02 00 03 01 40 00`) where the payload length field is manipulated to claim a much larger size (e.g., `0x4000` or 16384 bytes) than the actual data attached.
+- **Memory Leakage Extraction**: The server reads the specified length from the heartbeat request, allocates a buffer based on that length, and copies the data from its memory into the heartbeat response, inadvertently leaking sensitive heap contents (such as private keys, session cookies, and user credentials).
+
+**Detection / Verification Strategy**:
+- Establish a TCP socket connection to the target host and port (typically HTTPS/443).
+- Transmit a valid TLS `Client Hello` sequence to progress the handshake.
+- Dispatch a malicious TLS Heartbeat message containing a mismatched length indicator.
+- Listen for the server's response type; a valid `Heartbeat response` (Type 24) containing significantly more data than the sent payload indicates that the target server is vulnerable.
+
+**Concrete Example Analysis**:
+The provided Nuclei template implements a Python-based detection script for CVE-2014-0160. Key functions from the exploit code include the crafted `hello` and `hb` payloads, alongside the routine checking for server responses:
+
+```python
+      hb = h2bin('''
+      18 03 02 00 03
+      01 40 00
+      ''')
+
+      def hit_hb(s):
+          s.send(hb)
+          while True:
+              typ, ver, pay = recvmsg(s)
+              if typ is None:
+                  return False
+              if typ == 24:  # Heartbeat response
+                  if len(pay) > 3:
+                      print('server is vulnerable')
+                      return True
+                  return False
+              if typ == 21:  # Server alert
+                  return False
+```
+
+- **Why it works**: The `hb` payload defines a TLS heartbeat record (`18 03 02`) with a payload length of 3 bytes (`00 03`), but contains a padding/payload indicator claiming a length of `0x4000` (16384 bytes). When `hit_hb(s)` sends this, a vulnerable OpenSSL instance responds with a Type 24 message containing the requested 64KB memory chunk instead of just the tiny payload, causing `len(pay) > 3` to evaluate as true and confirming the memory exposure flaw.

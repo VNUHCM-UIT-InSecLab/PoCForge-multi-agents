@@ -1,0 +1,7 @@
+2026-08-07 22:26:45,882 - INFO     - Initializing SearchAgent...
+2026-08-07 22:26:56,303 - INFO     - Starting comprehensive search for CVE: CVE-2021-42013
+2026-08-07 22:26:56,304 - INFO     - Searching for Nuclei template for: CVE-2021-42013
+2026-08-07 22:26:57,252 - INFO     - Found Nuclei template: https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/a5032b272e65250faf1161d46484fb9610fe89d9/http/cves/2021/CVE-2021-42013.yaml
+2026-08-07 22:26:57,252 - INFO     - Processing Nuclei YAML: https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/a5032b272e65250faf1161d46484fb9610fe89d9/http/cves/2021/CVE-2021-42013.yaml
+2026-08-07 22:27:15,969 - INFO     - Saved template to results\vm4\planning\search_results\CVE-2021-42013\nuclei\template_template.md
+2026-08-07 22:27:15,969 - INFO     - Search completed. Generated 1 templates.

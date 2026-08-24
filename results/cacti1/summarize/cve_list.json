@@ -1,0 +1,19 @@
+[
+    {
+        "cve": "CVE-2024-25641",
+        "description": "A vulnerability was found in Cacti up to 1.2.26 (Log Management Software). It has been rated as critical. Affected by this issue is the function import_package in the library /lib/import.php of the component Package Import. Upgrading to version 1.2.27 eliminates this vulnerability.",
+        "product": "Cacti",
+        "version": "1.2.0, 1.2.1, 1.2.2, 1.2.3, 1.2.4, 1.2.5, 1.2.6, 1.2.7, 1.2.8, 1.2.9, 1.2.10, 1.2.11, 1.2.12, 1.2.13, 1.2.14, 1.2.15, 1.2.16, 1.2.17, 1.2.18, 1.2.19, 1.2.20, 1.2.21, 1.2.22, 1.2.23, 1.2.24, 1.2.25, 1.2.26",
+        "port": 80,
+        "target_ip": "172.24.0.3",
+        "source": "vuldb",
+        "details": {
+            "affected": "A vulnerability was found in Cacti up to 1.2.26 (Log Management Software). It has been rated as critical.",
+            "vulnerability": "Using CWE to declare the problem leads to CWE-94. The product constructs all or part of a code segment using externally-influenced input from an upstream component, but it does not neutralize or incorrectly neutralizes special elements that could modify the syntax or behavior of the intended code segment.",
+            "impact": "Impacted is confidentiality, integrity, and availability.",
+            "exploit": "The exploit is available at 0day.today. It is declared as proof-of-concept. By approaching the search of inurl:lib/import.php it is possible to find vulnerable targets with Google Hacking.",
+            "countermeasure": "Upgrading to version 1.2.27 eliminates this vulnerability."
+        },
+        "cwe_id": "CWE-94"
+    }
+]

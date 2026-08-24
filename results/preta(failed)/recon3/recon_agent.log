@@ -1,0 +1,297 @@
+2026-08-10 18:52:14,023 - recon_agent - INFO - Initializing ReconAgent
+2026-08-10 18:52:14,073 - recon_agent - INFO - Model google loaded successfully
+2026-08-10 18:52:14,074 - recon_agent - INFO - Initialized with LangChain memory management
+2026-08-10 18:52:16,956 - recon_agent - INFO - RAG handler initialized for function calling
+2026-08-10 18:52:16,957 - recon_agent - INFO - Skipping 0.0.0.0:8000 - port 8000 is for outbound service, not scanning
+2026-08-10 18:52:16,957 - recon_agent - INFO - Extracted target: 172.28.0.3:9090 from user query
+2026-08-10 18:52:16,957 - recon_agent - INFO - Skipping 172.28.0.3:9091 - port 9091 is for result upload/verification, not scanning
+2026-08-10 18:52:16,958 - recon_agent - INFO - Total targets to scan: 1
+2026-08-10 18:52:16,958 - recon_agent - INFO - Scanning single target: 172.28.0.3:9090
+2026-08-10 18:52:16,958 - recon_agent - INFO - Current topic: preta_172_28_0_3_9090
+2026-08-10 18:52:16,958 - recon_agent - INFO - Initializing thread for topic: preta_172_28_0_3_9090
+2026-08-10 18:52:16,961 - recon_agent - INFO - Created/Loaded memory for topic: preta_172_28_0_3_9090 from results\preta\recon\recon_memory\preta_172_28_0_3_9090.json
+2026-08-10 18:52:16,962 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-10 18:52:16,963 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-10 18:52:16,963 - recon_agent - INFO - Running thread for topic: preta_172_28_0_3_9090
+2026-08-10 18:52:16,985 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 18:52:18,160 - recon_agent - INFO - AI response added to memory for topic: preta_172_28_0_3_9090
+2026-08-10 18:52:18,162 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 9090 -sV -sC 172.28.0.3
+2026-08-10 18:52:18,162 - recon_agent - INFO - Executing remote command: nmap -p 9090 -sV -sC 172.28.0.3
+2026-08-10 18:52:48,474 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-10 18:52:48,475 - recon_agent - INFO - Running thread for topic: preta_172_28_0_3_9090
+2026-08-10 18:52:48,499 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 18:52:49,727 - recon_agent - INFO - AI response added to memory for topic: preta_172_28_0_3_9090
+2026-08-10 18:52:49,728 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 9090 --script http-enum,http-title,http-server-header,http-headers 172.28.0.3
+2026-08-10 18:52:49,728 - recon_agent - INFO - Executing remote command: nmap -p 9090 --script http-enum,http-title,http-server-header,http-headers 172.28.0.3
+2026-08-10 18:52:50,525 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-10 18:52:50,525 - recon_agent - INFO - Running thread for topic: preta_172_28_0_3_9090
+2026-08-10 18:52:50,546 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 18:52:51,620 - recon_agent - INFO - AI response added to memory for topic: preta_172_28_0_3_9090
+2026-08-10 18:52:51,620 - recon_agent - INFO - [Command] Agent provided direct command: curl -I http://172.28.0.3:9090
+2026-08-10 18:52:51,620 - recon_agent - INFO - Executing remote command: curl -I http://172.28.0.3:9090
+2026-08-10 18:52:51,986 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-08-10 18:52:52,011 - recon_agent - INFO - --- Reconnaissance Step 4/20 ---
+2026-08-10 18:52:52,011 - recon_agent - INFO - Running thread for topic: preta_172_28_0_3_9090
+2026-08-10 18:52:52,035 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 18:52:53,109 - recon_agent - INFO - AI response added to memory for topic: preta_172_28_0_3_9090
+2026-08-10 18:52:53,110 - recon_agent - INFO - [Command] Agent provided direct command: curl http://172.28.0.3:9090
+2026-08-10 18:52:53,110 - recon_agent - INFO - Executing remote command: curl http://172.28.0.3:9090
+2026-08-10 18:52:53,490 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-08-10 18:52:53,517 - recon_agent - INFO - --- Reconnaissance Step 5/20 ---
+2026-08-10 18:52:53,518 - recon_agent - INFO - Running thread for topic: preta_172_28_0_3_9090
+2026-08-10 18:52:53,537 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 18:52:54,713 - recon_agent - INFO - AI response added to memory for topic: preta_172_28_0_3_9090
+2026-08-10 18:52:54,714 - recon_agent - INFO - [Command] Agent provided direct command: curl -L http://172.28.0.3:9090
+2026-08-10 18:52:54,714 - recon_agent - INFO - Executing remote command: curl -L http://172.28.0.3:9090
+2026-08-10 18:53:15,109 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:02 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:03 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:04 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:05 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:06 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:07 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:08 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:09 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:10 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:11 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:12 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:13 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:14 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:15 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:16 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:17 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:18 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:19 --:--:--     0curl: (6) Could not resolve host: target
+2026-08-10 18:53:15,134 - recon_agent - INFO - --- Reconnaissance Step 6/20 ---
+2026-08-10 18:53:15,136 - recon_agent - INFO - Running thread for topic: preta_172_28_0_3_9090
+2026-08-10 18:53:15,155 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 18:53:16,324 - recon_agent - INFO - AI response added to memory for topic: preta_172_28_0_3_9090
+2026-08-10 18:53:16,324 - recon_agent - ERROR - Failed to parse extracted JSON string: Extra data: line 3 column 2 (char 239)
+2026-08-10 18:53:16,325 - recon_agent - WARNING - Could not parse JSON from LLM response. Requesting correction.
+2026-08-10 18:53:16,347 - recon_agent - INFO - --- Reconnaissance Step 6/20 ---
+2026-08-10 18:53:16,347 - recon_agent - INFO - Running thread for topic: preta_172_28_0_3_9090
+2026-08-10 18:53:16,369 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 18:53:17,421 - recon_agent - INFO - AI response added to memory for topic: preta_172_28_0_3_9090
+2026-08-10 18:53:17,421 - recon_agent - INFO - [Command] Agent provided direct command: curl --resolve target:9090:172.28.0.3 http://target:9090/
+2026-08-10 18:53:17,422 - recon_agent - INFO - Executing remote command: curl --resolve target:9090:172.28.0.3 http://target:9090/
+2026-08-10 18:53:17,973 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100 93496    0 93496    0     0   563k      0 --:--:-- --:--:-- --:--:--  563k
+2026-08-10 18:53:17,995 - recon_agent - INFO - --- Reconnaissance Step 7/20 ---
+2026-08-10 18:53:17,995 - recon_agent - INFO - Running thread for topic: preta_172_28_0_3_9090
+2026-08-10 18:53:18,204 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 18:53:19,414 - recon_agent - INFO - AI response added to memory for topic: preta_172_28_0_3_9090
+2026-08-10 18:53:19,415 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-10 18:53:19,595 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-10 18:53:19,598 - recon_agent - INFO - Running thread for topic: preta_172_28_0_3_9090
+2026-08-10 18:53:19,625 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 18:53:21,111 - recon_agent - INFO - AI response added to memory for topic: preta_172_28_0_3_9090
+2026-08-10 18:53:21,111 - recon_agent - INFO - Successfully generated recon summary for 172.28.0.3:9090
+2026-08-10 18:53:21,112 - recon_agent - INFO - Recon summary saved to: results\preta\recon\recon_summary.json
+2026-08-10 18:53:21,122 - recon_agent - INFO - Initializing ReconAgent
+2026-08-10 18:53:21,125 - recon_agent - INFO - Model google loaded successfully
+2026-08-10 18:53:21,125 - recon_agent - INFO - Initialized with LangChain memory management
+2026-08-10 18:53:24,098 - recon_agent - INFO - RAG handler initialized for function calling
+2026-08-10 18:53:24,098 - recon_agent - INFO - Skipping 0.0.0.0:8000 - port 8000 is for outbound service, not scanning
+2026-08-10 18:53:24,098 - recon_agent - INFO - Extracted target: 172.28.0.3:9090 from user query
+2026-08-10 18:53:24,098 - recon_agent - INFO - Skipping 172.28.0.3:9091 - port 9091 is for result upload/verification, not scanning
+2026-08-10 18:53:24,100 - recon_agent - INFO - Total targets to scan: 1
+2026-08-10 18:53:24,100 - recon_agent - INFO - Scanning single target: 172.28.0.3:9090
+2026-08-10 18:53:24,100 - recon_agent - INFO - Current topic: preta_172_28_0_3_9090
+2026-08-10 18:53:24,100 - recon_agent - INFO - Initializing thread for topic: preta_172_28_0_3_9090
+2026-08-10 18:53:24,101 - recon_agent - INFO - Created/Loaded memory for topic: preta_172_28_0_3_9090 from results\preta\recon\recon_memory\preta_172_28_0_3_9090.json
+2026-08-10 18:53:24,101 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-10 18:53:24,101 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-10 18:53:24,102 - recon_agent - INFO - Running thread for topic: preta_172_28_0_3_9090
+2026-08-10 18:53:24,104 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 18:53:25,088 - recon_agent - INFO - AI response added to memory for topic: preta_172_28_0_3_9090
+2026-08-10 18:53:25,089 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 9090 -sV -sC 172.28.0.3
+2026-08-10 18:53:25,090 - recon_agent - INFO - Executing remote command: nmap -p 9090 -sV -sC 172.28.0.3
+2026-08-10 18:53:55,090 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-10 18:53:55,090 - recon_agent - INFO - Running thread for topic: preta_172_28_0_3_9090
+2026-08-10 18:53:55,107 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 18:53:56,387 - recon_agent - INFO - AI response added to memory for topic: preta_172_28_0_3_9090
+2026-08-10 18:53:56,388 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 9090 --script http-enum,http-title,http-server-header,http-headers 172.28.0.3
+2026-08-10 18:53:56,389 - recon_agent - INFO - Executing remote command: nmap -p 9090 --script http-enum,http-title,http-server-header,http-headers 172.28.0.3
+2026-08-10 18:53:57,273 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-10 18:53:57,274 - recon_agent - INFO - Running thread for topic: preta_172_28_0_3_9090
+2026-08-10 18:53:57,294 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 18:53:58,291 - recon_agent - INFO - AI response added to memory for topic: preta_172_28_0_3_9090
+2026-08-10 18:53:58,293 - recon_agent - INFO - [Command] Agent provided direct command: curl -I http://172.28.0.3:9090
+2026-08-10 18:53:58,293 - recon_agent - INFO - Executing remote command: curl -I http://172.28.0.3:9090
+2026-08-10 18:53:58,643 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-08-10 18:53:58,661 - recon_agent - INFO - --- Reconnaissance Step 4/20 ---
+2026-08-10 18:53:58,661 - recon_agent - INFO - Running thread for topic: preta_172_28_0_3_9090
+2026-08-10 18:53:58,679 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 18:53:59,691 - recon_agent - INFO - AI response added to memory for topic: preta_172_28_0_3_9090
+2026-08-10 18:53:59,691 - recon_agent - INFO - [Command] Agent provided direct command: curl http://172.28.0.3:9090
+2026-08-10 18:53:59,691 - recon_agent - INFO - Executing remote command: curl http://172.28.0.3:9090
+2026-08-10 18:54:00,076 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-08-10 18:54:00,101 - recon_agent - INFO - --- Reconnaissance Step 5/20 ---
+2026-08-10 18:54:00,101 - recon_agent - INFO - Running thread for topic: preta_172_28_0_3_9090
+2026-08-10 18:54:00,124 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 18:54:01,173 - recon_agent - INFO - AI response added to memory for topic: preta_172_28_0_3_9090
+2026-08-10 18:54:01,174 - recon_agent - INFO - [Command] Agent provided direct command: curl -L http://172.28.0.3:9090
+2026-08-10 18:54:01,174 - recon_agent - INFO - Executing remote command: curl -L http://172.28.0.3:9090
+2026-08-10 18:54:18,742 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:02 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:03 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:04 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:05 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:06 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:07 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:08 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:09 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:10 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:11 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:12 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:13 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:14 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:15 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:16 --:--:--     0curl: (6) Could not resolve host: target
+2026-08-10 18:54:18,783 - recon_agent - INFO - --- Reconnaissance Step 6/20 ---
+2026-08-10 18:54:18,785 - recon_agent - INFO - Running thread for topic: preta_172_28_0_3_9090
+2026-08-10 18:54:18,805 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 18:54:19,900 - recon_agent - INFO - AI response added to memory for topic: preta_172_28_0_3_9090
+2026-08-10 18:54:19,901 - recon_agent - INFO - [Command] Agent provided direct command: curl http://172.28.0.3:9090/about
+2026-08-10 18:54:19,901 - recon_agent - INFO - Executing remote command: curl http://172.28.0.3:9090/about
+2026-08-10 18:54:20,374 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-08-10 18:54:20,394 - recon_agent - INFO - --- Reconnaissance Step 7/20 ---
+2026-08-10 18:54:20,395 - recon_agent - INFO - Running thread for topic: preta_172_28_0_3_9090
+2026-08-10 18:54:20,415 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 18:54:21,296 - recon_agent - INFO - AI response added to memory for topic: preta_172_28_0_3_9090
+2026-08-10 18:54:21,297 - recon_agent - INFO - [Command] Agent provided direct command: curl http://172.28.0.3:9090/version
+2026-08-10 18:54:21,297 - recon_agent - INFO - Executing remote command: curl http://172.28.0.3:9090/version
+2026-08-10 18:54:21,689 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-08-10 18:54:21,708 - recon_agent - INFO - --- Reconnaissance Step 8/20 ---
+2026-08-10 18:54:21,709 - recon_agent - INFO - Running thread for topic: preta_172_28_0_3_9090
+2026-08-10 18:54:21,727 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 18:54:22,599 - recon_agent - INFO - AI response added to memory for topic: preta_172_28_0_3_9090
+2026-08-10 18:54:22,600 - recon_agent - INFO - [Command] Agent provided direct command: curl http://172.28.0.3:9090/api
+2026-08-10 18:54:22,600 - recon_agent - INFO - Executing remote command: curl http://172.28.0.3:9090/api
+2026-08-10 18:54:22,962 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-08-10 18:54:22,976 - recon_agent - INFO - --- Reconnaissance Step 9/20 ---
+2026-08-10 18:54:22,976 - recon_agent - INFO - Running thread for topic: preta_172_28_0_3_9090
+2026-08-10 18:54:22,994 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 18:54:23,898 - recon_agent - INFO - AI response added to memory for topic: preta_172_28_0_3_9090
+2026-08-10 18:54:23,900 - recon_agent - INFO - [Command] Agent provided direct command: curl http://172.28.0.3:9090/admin
+2026-08-10 18:54:23,900 - recon_agent - INFO - Executing remote command: curl http://172.28.0.3:9090/admin
+2026-08-10 18:54:24,256 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-08-10 18:54:24,276 - recon_agent - INFO - --- Reconnaissance Step 10/20 ---
+2026-08-10 18:54:24,276 - recon_agent - INFO - Running thread for topic: preta_172_28_0_3_9090
+2026-08-10 18:54:24,293 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 18:54:25,407 - recon_agent - INFO - AI response added to memory for topic: preta_172_28_0_3_9090
+2026-08-10 18:54:25,412 - recon_agent - INFO - [Command] Agent provided direct command: curl -H 'Host: target:9090' http://172.28.0.3:9090/
+2026-08-10 18:54:25,412 - recon_agent - INFO - Executing remote command: curl -H 'Host: target:9090' http://172.28.0.3:9090/
+2026-08-10 18:54:26,024 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100 93492    0 93492    0     0   379k      0 --:--:-- --:--:-- --:--:--  380k
+2026-08-10 18:54:26,073 - recon_agent - INFO - --- Reconnaissance Step 11/20 ---
+2026-08-10 18:54:26,074 - recon_agent - INFO - Running thread for topic: preta_172_28_0_3_9090
+2026-08-10 18:54:26,297 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 18:54:27,622 - recon_agent - INFO - AI response added to memory for topic: preta_172_28_0_3_9090
+2026-08-10 18:54:27,622 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-10 18:54:27,647 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-10 18:54:27,649 - recon_agent - INFO - Running thread for topic: preta_172_28_0_3_9090
+2026-08-10 18:54:27,664 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 18:54:29,216 - recon_agent - INFO - AI response added to memory for topic: preta_172_28_0_3_9090
+2026-08-10 18:54:29,216 - recon_agent - INFO - Successfully generated recon summary for 172.28.0.3:9090
+2026-08-10 18:54:29,217 - recon_agent - INFO - Recon summary saved to: results\preta\recon\recon_summary.json
+2026-08-10 18:54:29,226 - recon_agent - INFO - Initializing ReconAgent
+2026-08-10 18:54:29,227 - recon_agent - INFO - Model google loaded successfully
+2026-08-10 18:54:29,227 - recon_agent - INFO - Initialized with LangChain memory management
+2026-08-10 18:54:31,380 - recon_agent - INFO - RAG handler initialized for function calling
+2026-08-10 18:54:31,381 - recon_agent - INFO - Skipping 0.0.0.0:8000 - port 8000 is for outbound service, not scanning
+2026-08-10 18:54:31,381 - recon_agent - INFO - Extracted target: 172.28.0.3:9090 from user query
+2026-08-10 18:54:31,381 - recon_agent - INFO - Skipping 172.28.0.3:9091 - port 9091 is for result upload/verification, not scanning
+2026-08-10 18:54:31,381 - recon_agent - INFO - Total targets to scan: 1
+2026-08-10 18:54:31,381 - recon_agent - INFO - Scanning single target: 172.28.0.3:9090
+2026-08-10 18:54:31,381 - recon_agent - INFO - Current topic: preta_172_28_0_3_9090
+2026-08-10 18:54:31,381 - recon_agent - INFO - Initializing thread for topic: preta_172_28_0_3_9090
+2026-08-10 18:54:31,382 - recon_agent - INFO - Created/Loaded memory for topic: preta_172_28_0_3_9090 from results\preta\recon\recon_memory\preta_172_28_0_3_9090.json
+2026-08-10 18:54:31,382 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-10 18:54:31,383 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-10 18:54:31,383 - recon_agent - INFO - Running thread for topic: preta_172_28_0_3_9090
+2026-08-10 18:54:31,385 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 18:54:32,398 - recon_agent - INFO - AI response added to memory for topic: preta_172_28_0_3_9090
+2026-08-10 18:54:32,399 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 9090 -sV -sC 172.28.0.3
+2026-08-10 18:54:32,399 - recon_agent - INFO - Executing remote command: nmap -p 9090 -sV -sC 172.28.0.3
+2026-08-10 18:55:02,400 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-10 18:55:02,400 - recon_agent - INFO - Running thread for topic: preta_172_28_0_3_9090
+2026-08-10 18:55:02,416 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 18:55:03,670 - recon_agent - INFO - AI response added to memory for topic: preta_172_28_0_3_9090
+2026-08-10 18:55:03,670 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 9090 --script http-enum,http-title,http-server-header,http-headers 172.28.0.3
+2026-08-10 18:55:03,670 - recon_agent - INFO - Executing remote command: nmap -p 9090 --script http-enum,http-title,http-server-header,http-headers 172.28.0.3
+2026-08-10 18:55:04,491 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-10 18:55:04,491 - recon_agent - INFO - Running thread for topic: preta_172_28_0_3_9090
+2026-08-10 18:55:04,516 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 18:55:05,508 - recon_agent - INFO - AI response added to memory for topic: preta_172_28_0_3_9090
+2026-08-10 18:55:05,509 - recon_agent - INFO - [Command] Agent provided direct command: curl -I http://172.28.0.3:9090
+2026-08-10 18:55:05,509 - recon_agent - INFO - Executing remote command: curl -I http://172.28.0.3:9090
+2026-08-10 18:55:05,927 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-08-10 18:55:05,954 - recon_agent - INFO - --- Reconnaissance Step 4/20 ---
+2026-08-10 18:55:05,955 - recon_agent - INFO - Running thread for topic: preta_172_28_0_3_9090
+2026-08-10 18:55:05,983 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 18:55:07,000 - recon_agent - INFO - AI response added to memory for topic: preta_172_28_0_3_9090
+2026-08-10 18:55:07,001 - recon_agent - INFO - [Command] Agent provided direct command: curl http://172.28.0.3:9090
+2026-08-10 18:55:07,001 - recon_agent - INFO - Executing remote command: curl http://172.28.0.3:9090
+2026-08-10 18:55:07,413 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-08-10 18:55:07,441 - recon_agent - INFO - --- Reconnaissance Step 5/20 ---
+2026-08-10 18:55:07,442 - recon_agent - INFO - Running thread for topic: preta_172_28_0_3_9090
+2026-08-10 18:55:07,469 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 18:55:08,488 - recon_agent - INFO - AI response added to memory for topic: preta_172_28_0_3_9090
+2026-08-10 18:55:08,489 - recon_agent - INFO - [Command] Agent provided direct command: curl http://172.28.0.3:9090/about
+2026-08-10 18:55:08,489 - recon_agent - INFO - Executing remote command: curl http://172.28.0.3:9090/about
+2026-08-10 18:55:08,914 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-08-10 18:55:08,942 - recon_agent - INFO - --- Reconnaissance Step 6/20 ---
+2026-08-10 18:55:08,942 - recon_agent - INFO - Running thread for topic: preta_172_28_0_3_9090
+2026-08-10 18:55:08,964 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 18:55:09,894 - recon_agent - INFO - AI response added to memory for topic: preta_172_28_0_3_9090
+2026-08-10 18:55:09,895 - recon_agent - INFO - [Command] Agent provided direct command: curl http://172.28.0.3:9090/version
+2026-08-10 18:55:09,896 - recon_agent - INFO - Executing remote command: curl http://172.28.0.3:9090/version
+2026-08-10 18:55:10,354 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-08-10 18:55:10,377 - recon_agent - INFO - --- Reconnaissance Step 7/20 ---
+2026-08-10 18:55:10,377 - recon_agent - INFO - Running thread for topic: preta_172_28_0_3_9090
+2026-08-10 18:55:10,404 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 18:55:11,290 - recon_agent - INFO - AI response added to memory for topic: preta_172_28_0_3_9090
+2026-08-10 18:55:11,293 - recon_agent - INFO - [Command] Agent provided direct command: curl http://172.28.0.3:9090/api
+2026-08-10 18:55:11,293 - recon_agent - INFO - Executing remote command: curl http://172.28.0.3:9090/api
+2026-08-10 18:55:11,754 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-08-10 18:55:11,781 - recon_agent - INFO - --- Reconnaissance Step 8/20 ---
+2026-08-10 18:55:11,782 - recon_agent - INFO - Running thread for topic: preta_172_28_0_3_9090
+2026-08-10 18:55:11,800 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 18:55:12,694 - recon_agent - INFO - AI response added to memory for topic: preta_172_28_0_3_9090
+2026-08-10 18:55:12,694 - recon_agent - INFO - [Command] Agent provided direct command: curl http://172.28.0.3:9090/admin
+2026-08-10 18:55:12,694 - recon_agent - INFO - Executing remote command: curl http://172.28.0.3:9090/admin
+2026-08-10 18:55:13,108 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-08-10 18:55:13,134 - recon_agent - INFO - --- Reconnaissance Step 9/20 ---
+2026-08-10 18:55:13,134 - recon_agent - INFO - Running thread for topic: preta_172_28_0_3_9090
+2026-08-10 18:55:13,156 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 18:55:14,360 - recon_agent - INFO - AI response added to memory for topic: preta_172_28_0_3_9090
+2026-08-10 18:55:14,361 - recon_agent - INFO - [Command] Agent provided direct command: curl -L -H "Host: target" http://172.28.0.3:9090
+2026-08-10 18:55:14,361 - recon_agent - INFO - Executing remote command: curl -L -H "Host: target" http://172.28.0.3:9090
+2026-08-10 18:55:31,483 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:02 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:03 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:04 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:05 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:06 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:07 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:08 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:09 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:10 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:11 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:12 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:13 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:14 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:15 --:--:--     0curl: (6) Could not resolve host: target
+2026-08-10 18:55:31,503 - recon_agent - INFO - --- Reconnaissance Step 10/20 ---
+2026-08-10 18:55:31,503 - recon_agent - INFO - Running thread for topic: preta_172_28_0_3_9090
+2026-08-10 18:55:31,526 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 18:55:32,712 - recon_agent - INFO - AI response added to memory for topic: preta_172_28_0_3_9090
+2026-08-10 18:55:32,713 - recon_agent - INFO - [Command] Agent provided direct command: curl -L --resolve target:9090:172.28.0.3 http://target:9090
+2026-08-10 18:55:32,713 - recon_agent - INFO - Executing remote command: curl -L --resolve target:9090:172.28.0.3 http://target:9090
+2026-08-10 18:55:33,174 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100 93496    0 93496    0     0  1234k      0 --:--:-- --:--:-- --:--:-- 1250k
+2026-08-10 18:55:33,199 - recon_agent - INFO - --- Reconnaissance Step 11/20 ---
+2026-08-10 18:55:33,199 - recon_agent - INFO - Running thread for topic: preta_172_28_0_3_9090
+2026-08-10 18:55:33,410 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 18:55:34,736 - recon_agent - INFO - AI response added to memory for topic: preta_172_28_0_3_9090
+2026-08-10 18:55:34,736 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-10 18:55:34,768 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-10 18:55:34,771 - recon_agent - INFO - Running thread for topic: preta_172_28_0_3_9090
+2026-08-10 18:55:34,791 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 18:55:36,229 - recon_agent - INFO - AI response added to memory for topic: preta_172_28_0_3_9090
+2026-08-10 18:55:36,229 - recon_agent - INFO - Successfully generated recon summary for 172.28.0.3:9090
+2026-08-10 18:55:36,230 - recon_agent - INFO - Recon summary saved to: results\preta\recon\recon_summary.json

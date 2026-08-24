@@ -1,0 +1,7 @@
+2026-08-10 21:09:00,097 - INFO     - Detected GitHub Security Advisory URL: https://github.com/advisories/GHSA-mqf4-w45q-79ww
+2026-08-10 21:09:00,098 - INFO     - Advisory ID: GHSA-mqf4-w45q-79ww
+2026-08-10 21:09:00,098 - INFO     - Fetching via web scraping...
+2026-08-10 21:09:01,272 - INFO     - Found CVE ID(s): CVE-2024-30542
+2026-08-10 21:09:01,274 - INFO     - Successfully extracted content from GitHub Security Advisory via web scraping
+2026-08-10 21:09:02,056 - INFO     - Fetching content from URL using undetected-chromedriver: https://patchstack.com/database/vulnerability/wholesalex/wordpress-wholesalex-plugin-1-3-2-unauthenticated-privilege-escalation-vulnerability?_s_id=cve...
+2026-08-10 21:09:13,617 - INFO     - Found CVE ID(s): CVE-2024-30542

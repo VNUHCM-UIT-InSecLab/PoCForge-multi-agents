@@ -1,0 +1,13 @@
+2026-08-10 20:24:27,091 - INFO     - Initializing SearchAgent...
+2026-08-10 20:24:37,122 - INFO     - Starting comprehensive search for CVE: CVE-2024-35187
+2026-08-10 20:24:37,122 - INFO     - Searching GitHub for repositories related to: CVE-2024-35187
+2026-08-10 20:24:40,278 - INFO     - Searching GitHub Issues with context query: 'Mail Server v0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7'
+2026-08-10 20:24:40,821 - INFO     - Searching for Nuclei template for: CVE-2024-35187
+2026-08-10 20:24:41,402 - INFO     - No Nuclei template found for CVE-2024-35187
+2026-08-10 20:24:41,402 - INFO     - Searching ExploitDB for: CVE-2024-35187
+2026-08-10 20:24:41,402 - INFO     - Executing remote command: searchsploit --cve 2024-35187 --disable-colour
+2026-08-10 20:24:41,648 - INFO     - Executing remote command: searchsploit --cve 2024-35187 --disable-colour
+2026-08-10 20:24:42,065 - INFO     - No exploits found on ExploitDB for CVE-2024-35187
+2026-08-10 20:24:42,066 - INFO     - Searching huntr.com for: CVE-2024-35187
+2026-08-10 20:24:42,672 - ERROR    - huntr.com search API request failed: 401 Client Error: Unauthorized for url: https://www.googleapis.com/customsearch/v1?q=%22CVE-2024-35187%22&key=AQ.Ab8RN6IZWv0wbYSTnt0YZvJFxdtjmE1Qd95t1Z0QmQD3y1eXIA&cx=03ec1775cce27464b&num=10
+2026-08-10 20:24:42,674 - INFO     - Search completed. Generated 0 templates.

@@ -1,0 +1,56 @@
+2026-08-09 22:50:09,782 - INFO     - Detected GitHub Security Advisory URL: https://github.com/advisories/GHSA-6fjg-5w3q-x6m9
+2026-08-09 22:50:09,782 - INFO     - Advisory ID: GHSA-6fjg-5w3q-x6m9
+2026-08-09 22:50:09,783 - INFO     - Fetching via web scraping...
+2026-08-09 22:50:11,531 - INFO     - Found CVE ID(s): CVE-2024-36675
+2026-08-09 22:50:11,532 - INFO     - Successfully extracted content from GitHub Security Advisory via web scraping
+2026-08-09 22:50:12,301 - INFO     - Detected GitHub Issue URL: https://github.com/LyLme/lylme_spage/issues/92
+2026-08-09 22:50:12,301 - INFO     - Repository: LyLme/lylme_spage, Issue: #92
+2026-08-09 22:50:27,289 - INFO     -   Found 1 image(s) in issue
+2026-08-09 22:50:27,291 - INFO     -   Processing image 1/1 with Gemini Vision: image
+2026-08-09 22:50:30,646 - INFO     -     ✓ Gemini Vision extracted 1424 chars
+2026-08-09 22:50:30,646 - INFO     - Successfully extracted content from GitHub Issue
+2026-08-09 22:50:31,843 - INFO     - Requesting LLM to distill thought-template...
+2026-08-09 22:50:35,667 - INFO     - Distilled thought-template:
+### Vulnerability Class: Server-Side Request Forgery (SSRF) in LyLme_spage 1.9.5 (CWE-918)
+
+**Core Principle / Root Cause**: The vulnerability stems from improper handling and lack of validation of user-supplied URLs within the `get_head` function. The application blindly accepts a URL parameter, fetches resources from it to extract metadata (such as titles, icons, and descriptions), and returns information back to the user, thereby allowing attackers to coerce the server into initiating arbitrary network requests against internal or external resources.
+
+**Attack Pattern / Methodology**:
+- **HTTP Endpoint**: The vulnerable functionality is exposed via the application's application handler, typically accessed at `/apply/index.php`.
+- **Parameter Manipulation**: The attack relies on injecting a target address into the `url` query parameter (`?url=...`).
+- **Internal Service Probing**: By replacing the legitimate external URL with an internal IP address or internal network service endpoint (e.g., `http://192.168.0.10:1004`), the attacker forces the underlying PHP server to perform an HTTP request on their behalf.
+- **Data Exfiltration via Response Reflection**: The server processes the response from the requested internal service (extracting metadata or headers) and reflects data back to the attacker, sometimes exposing sensitive internal flags, internal application states, or local network configurations.
+
+**Detection / Verification Strategy**:
+- Identify instances where web applications fetch external resource metadata (like page titles, icons, or descriptions).
+- Test candidate parameters that accept URLs (such as `url=`, `feed=`, `link=`) by substituting them with loopback addresses (`127.0.0.1`, `localhost`), internal subnet ranges (`192.168.x.x`, `10.x.x.x`), or external collaborator endpoints (e.g., Burp Collaborator, interactsh).
+- Monitor the response payload to check if the application returns content fetched from the targeted internal resource or if timing variations indicate successful connections to closed/open internal ports.
+
+**Concrete Example Analysis**:
+The provided proof-of-concept and HTTP inspection logs demonstrate a successful SSRF attack against LyLme_spage version 1.9.5. 
+
+**Exploit Request Snippet**:
+```http
+GET /apply/index.php?url=http://192.168.0.10:1004 HTTP/1.1
+Host: 192.168.0.10:1006
+Cache-Control: max-age=0
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.5735.289 Safari/537.36
+Connection: close
+```
+
+**Response Snippet**:
+```http
+HTTP/1.1 200 OK
+Server: nginx
+Date: Wed, 22 May 2024 05:39:38 GMT
+Content-Type: text/html; charset=UTF-8
+Connection: close
+flag: {y0uf1ndx55, h4ck3r13!}
+Content-Length: 535
+
+{"title":"关键词1,关键词2,关键词3","charset":"UTF-8","icon":null,"description":"某某公司创立于2000年,\n经过多年的不懈努力,公司现已成为一家专业从事IT产品开发、生产和销售的高科技企业...","keywords":"关键词1,关键词2,关键词3","url":"\/\/192.168.0.10:1004"}
+```
+
+**Outcome Summary**: 
+As evidenced by the HTTP response, the application successfully performed an internal request to `http://192.168.0.10:1004` via the `get_head` function in `include/function.php`. The response successfully parsed metadata (such as page title and description) from the internal service, and returned a custom application header (`flag: {y0uf1ndx55, h4ck3r13!}`) along with JSON-formatted structural data, confirming that the SSRF vulnerability successfully bypassed network perimeters to interact with and extract data from an internal service.

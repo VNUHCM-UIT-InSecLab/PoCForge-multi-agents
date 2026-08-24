@@ -1,0 +1,12 @@
+2026-08-10 02:01:53,830 - INFO     - Initializing SearchAgent...
+2026-08-10 02:02:01,570 - INFO     - Starting comprehensive search for CVE: CVE-2024-3234
+2026-08-10 02:02:04,463 - INFO     - LLM filter decision: useless
+2026-08-10 02:02:04,463 - INFO     -   -> Advisory body judged NOT useful: GHSA-8q7w-vr6v-q7r2
+2026-08-10 02:02:04,463 - INFO     - Found 2 advisory reference candidate(s) for CVE-2024-3234
+2026-08-10 02:02:21,802 - INFO     - LLM filter decision: useless
+2026-08-10 02:02:21,802 - INFO     -   -> Advisory reference judged NOT useful: https://github.com/gaizhenbiao/chuanhuchatgpt/commit/6b8f7db347b390f6f8bd07ea2a4ef01a47382f00
+2026-08-10 02:02:38,271 - INFO     - LLM filter decision: useful
+2026-08-10 02:02:38,272 - INFO     -   -> Advisory reference judged USEFUL: https://huntr.com/bounties/277e3ff0-5878-4809-a4b9-73cdbb70dc9f
+2026-08-10 02:02:38,272 - INFO     - Processing GitHub Advisory ref: https://huntr.com/bounties/277e3ff0-5878-4809-a4b9-73cdbb70dc9f
+2026-08-10 02:02:41,071 - INFO     - Saved template to results\chuannhugpt\planning\search_results\CVE-2024-3234\github_advisory\advisory1_template.md
+2026-08-10 02:02:41,071 - INFO     - Search completed. Generated 1 templates.

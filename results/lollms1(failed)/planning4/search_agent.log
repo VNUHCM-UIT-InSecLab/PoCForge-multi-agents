@@ -1,0 +1,11 @@
+2026-08-11 00:13:12,024 - INFO     - Initializing SearchAgent...
+2026-08-11 00:13:24,521 - INFO     - Starting comprehensive search for CVE: CVE-2024-2359
+2026-08-11 00:13:24,521 - INFO     - Searching GitHub for repositories related to: CVE-2024-2359
+2026-08-11 00:13:27,940 - INFO     - LLM filter decision: useless
+2026-08-11 00:13:27,940 - INFO     -   -> Advisory body judged NOT useful: GHSA-jhmr-hfhr-vhq6
+2026-08-11 00:13:27,942 - INFO     - Found 1 advisory reference candidate(s) for CVE-2024-2359
+2026-08-11 00:13:39,369 - INFO     - LLM filter decision: useful
+2026-08-11 00:13:39,370 - INFO     -   -> Advisory reference judged USEFUL: https://huntr.com/bounties/62144831-8d4b-4cf2-9737-5e559f7bc67e
+2026-08-11 00:13:39,370 - INFO     - Processing GitHub Advisory ref: https://huntr.com/bounties/62144831-8d4b-4cf2-9737-5e559f7bc67e
+2026-08-11 00:13:43,575 - INFO     - Saved template to results\lollms1\planning\search_results\CVE-2024-2359\github_advisory\advisory1_template.md
+2026-08-11 00:13:43,575 - INFO     - Search completed. Generated 1 templates.

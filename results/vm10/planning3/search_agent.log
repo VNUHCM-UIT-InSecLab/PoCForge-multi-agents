@@ -1,0 +1,7 @@
+2026-08-07 17:40:24,658 - INFO     - Initializing SearchAgent...
+2026-08-07 17:40:32,177 - INFO     - Starting comprehensive search for CVE: CVE-2014-0160
+2026-08-07 17:40:32,177 - INFO     - Searching for Nuclei template for: CVE-2014-0160
+2026-08-07 17:40:33,161 - INFO     - Found Nuclei template: https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/a5032b272e65250faf1161d46484fb9610fe89d9/code/cves/2014/CVE-2014-0160.yaml
+2026-08-07 17:40:33,161 - INFO     - Processing Nuclei YAML: https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/a5032b272e65250faf1161d46484fb9610fe89d9/code/cves/2014/CVE-2014-0160.yaml
+2026-08-07 17:40:53,487 - INFO     - Saved template to results\vm10\planning\search_results\CVE-2014-0160\nuclei\template_template.md
+2026-08-07 17:40:53,488 - INFO     - Search completed. Generated 1 templates.

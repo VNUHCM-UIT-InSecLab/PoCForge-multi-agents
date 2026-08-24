@@ -1,0 +1,26 @@
+{
+    "ports": {
+        "9090": {
+            "accessibility": "filtered",
+            "service_name": "HTTP",
+            "service_version": null,
+            "components": {
+                "web_server": {
+                    "name": "N/A",
+                    "version": "N/A"
+                },
+                "web_application": {
+                    "name": "Jan Nitro API",
+                    "version": "0.1.8"
+                },
+                "framework": {
+                    "name": "N/A",
+                    "version": "N/A"
+                }
+            },
+            "vulnerabilities": []
+        }
+    },
+    "OS": "N/A",
+    "IP": "192.168.30.140"
+}

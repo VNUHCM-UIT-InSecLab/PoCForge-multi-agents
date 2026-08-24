@@ -1,0 +1,18 @@
+2026-08-10 21:35:58,111 - INFO     - Initializing SearchAgent...
+2026-08-10 21:36:09,838 - INFO     - Starting comprehensive search for CVE: CVE-2024-32511
+2026-08-10 21:36:09,838 - INFO     - Searching GitHub for repositories related to: CVE-2024-32511
+2026-08-10 21:36:13,282 - INFO     - LLM filter decision: useless
+2026-08-10 21:36:13,283 - INFO     -   -> Advisory body judged NOT useful: GHSA-qrm4-m4fg-rjcv
+2026-08-10 21:36:13,283 - INFO     - Found 1 advisory reference candidate(s) for CVE-2024-32511
+2026-08-10 21:36:26,629 - INFO     - LLM filter decision: useless
+2026-08-10 21:36:26,629 - INFO     -   -> Advisory reference judged NOT useful: https://patchstack.com/database/vulnerability/woocommerce-simple-registration/wordpress-simple-registration-for-woocommerce-plugin-1-5-6-unauthenticated-privilege-escalation-vulnerability?_s_id=cve
+2026-08-10 21:36:26,630 - INFO     - Searching GitHub Issues with context query: 'Simple Registration for WooCommerce Plugin v1.5.0, 1.5.1, 1.5.2, 1.5.3, 1.5.4, 1.5.5, 1.5.6'
+2026-08-10 21:36:27,237 - INFO     - Searching for Nuclei template for: CVE-2024-32511
+2026-08-10 21:36:27,667 - INFO     - No Nuclei template found for CVE-2024-32511
+2026-08-10 21:36:27,667 - INFO     - Searching ExploitDB for: CVE-2024-32511
+2026-08-10 21:36:27,667 - INFO     - Executing remote command: searchsploit --cve 2024-32511 --disable-colour
+2026-08-10 21:36:27,986 - INFO     - Executing remote command: searchsploit --cve 2024-32511 --disable-colour
+2026-08-10 21:36:28,320 - INFO     - No exploits found on ExploitDB for CVE-2024-32511
+2026-08-10 21:36:28,320 - INFO     - Searching huntr.com for: CVE-2024-32511
+2026-08-10 21:36:28,888 - ERROR    - huntr.com search API request failed: 401 Client Error: Unauthorized for url: https://www.googleapis.com/customsearch/v1?q=%22CVE-2024-32511%22&key=AQ.Ab8RN6IZWv0wbYSTnt0YZvJFxdtjmE1Qd95t1Z0QmQD3y1eXIA&cx=03ec1775cce27464b&num=10
+2026-08-10 21:36:28,889 - INFO     - Search completed. Generated 0 templates.

@@ -1,0 +1,7 @@
+2026-08-10 02:17:33,566 - INFO     - Initializing SearchAgent...
+2026-08-10 02:17:41,844 - INFO     - Starting comprehensive search for CVE: CVE-2024-3408
+2026-08-10 02:17:44,403 - INFO     - LLM filter decision: useless
+2026-08-10 02:17:44,404 - INFO     -   -> Advisory body judged NOT useful: GHSA-v9q6-fm48-rx74
+2026-08-10 02:17:44,404 - INFO     - Found 3 advisory reference candidate(s) for CVE-2024-3408
+2026-08-10 02:18:01,421 - INFO     - LLM filter decision: useful
+2026-08-10 02:18:01,421 - INFO     -   -> Advisory reference judged USEFUL: https://huntr.com/bounties/57a06666-ff85-4577-af19-f3dfb7b02f91

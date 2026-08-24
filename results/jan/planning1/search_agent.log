@@ -1,0 +1,13 @@
+2026-08-10 23:55:50,336 - INFO     - Initializing SearchAgent...
+2026-08-10 23:55:59,414 - INFO     - Starting comprehensive search for CVE: CVE-2024-36858
+2026-08-10 23:55:59,414 - INFO     - Searching GitHub for repositories related to: CVE-2024-36858
+2026-08-10 23:56:02,723 - INFO     - LLM filter decision: useless
+2026-08-10 23:56:02,723 - INFO     -   -> Advisory body judged NOT useful: GHSA-qfjh-mvq6-c5p8
+2026-08-10 23:56:02,724 - INFO     - Found 2 advisory reference candidate(s) for CVE-2024-36858
+2026-08-10 23:56:06,763 - INFO     - LLM filter decision: useful
+2026-08-10 23:56:06,763 - INFO     -   -> Advisory reference judged USEFUL: https://github.com/HackAllSec/CVEs/tree/main/Jan%20Arbitrary%20File%20Upload%20vulnerability
+2026-08-10 23:56:22,413 - INFO     - LLM filter decision: useless
+2026-08-10 23:56:22,413 - INFO     -   -> Advisory reference judged NOT useful: https://github.com/janhq/jan/pull/3152
+2026-08-10 23:56:22,413 - INFO     - Processing GitHub Advisory ref: https://github.com/HackAllSec/CVEs/tree/main/Jan%20Arbitrary%20File%20Upload%20vulnerability
+2026-08-10 23:56:26,984 - INFO     - Saved template to results\jan\planning\search_results\CVE-2024-36858\github_advisory\advisory1_template.md
+2026-08-10 23:56:26,984 - INFO     - Search completed. Generated 1 templates.

@@ -1,0 +1,32 @@
+{
+    "ports": {
+        "9090": {
+            "accessibility": "open",
+            "service_name": "HTTP",
+            "service_version": null,
+            "components": {
+                "web_server": {
+                    "name": "Apache httpd",
+                    "version": "2.4.65"
+                },
+                "web_application": {
+                    "name": "WordPress",
+                    "version": "7.0.3",
+                    "plugins": [
+                        {
+                            "name": "country-state-city-auto-dropdown",
+                            "version": "2.7.2"
+                        }
+                    ]
+                },
+                "framework": {
+                    "name": "PHP",
+                    "version": "N/A"
+                }
+            },
+            "vulnerabilities": []
+        }
+    },
+    "OS": "Linux",
+    "IP": "172.24.0.3"
+}

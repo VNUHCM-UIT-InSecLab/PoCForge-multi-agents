@@ -1,0 +1,45 @@
+2026-08-09 00:43:40,263 - INFO     - Detected GitHub Security Advisory URL: https://github.com/advisories/GHSA-j37f-whq4-vg6v
+2026-08-09 00:43:40,266 - INFO     - Advisory ID: GHSA-j37f-whq4-vg6v
+2026-08-09 00:43:40,275 - INFO     - Fetching via web scraping...
+2026-08-09 00:43:41,933 - INFO     - Found CVE ID(s): CVE-2024-4443
+2026-08-09 00:43:41,937 - INFO     - Successfully extracted content from GitHub Security Advisory via web scraping
+2026-08-09 00:43:42,885 - INFO     - Fetching content from URL using undetected-chromedriver: https://plugins.trac.wordpress.org/browser/business-directory-plugin/trunk/includes/fields/class-fieldtypes-select.php#L110...
+2026-08-09 00:44:01,253 - INFO     - Fetching content from URL using undetected-chromedriver: https://plugins.trac.wordpress.org/changeset/3089626...
+2026-08-09 00:44:20,363 - INFO     - Fetching content from URL using undetected-chromedriver: https://www.wordfence.com/threat-intel/vulnerabilities/id/982fb304-08d6-4195-97a3-f18e94295492?source=cve...
+2026-08-09 00:44:37,024 - INFO     - Found CVE ID(s): CVE-2024-4443, CVE-2026-61959, CVE-2026-57326, CVE-2026-57328, CVE-2026-57339, CVE-2026-1656, CVE-2026-2576, CVE-2025-64630, CVE-2025-67596, CVE-2025-64219, CVE-2024-13887
+2026-08-09 00:44:47,678 - INFO     - Requesting LLM to distill thought-template...
+2026-08-09 00:44:51,120 - INFO     - Distilled thought-template:
+### Vulnerability Class: Unauthenticated SQL Injection in Business Directory Plugin – Easy Listing Directories for WordPress <= 6.4.2 (CVE-2024-4443, CWE-89)
+
+**Core Principle / Root Cause**: The fundamental weakness lies in the lack of sufficient parameter escaping and proper query preparation when handling user-supplied input. Specifically, the plugin processes input from the `listingfields` parameter during search operations (`WPBDP__Listing_Search`) and directly concatenates or unsafely incorporates it into SQL queries, allowing unauthenticated attackers to manipulate the query structure.
+
+**Attack Pattern / Methodology**:
+- **HTTP Endpoint**: The vulnerability is triggered via the plugin's search functionality endpoint (e.g., `<Host>/business-directory/`), relying on specific parameters like `dosrch=1`, `wpbdp_view=search`, and the vulnerable array parameter `listingfields`.
+- **Payload Structure**: The attack leverages array-based parameter manipulation in HTTP GET requests. By crafting a malicious key inside the `listingfields[...]` array, an attacker injects SQL commands and comment specifiers (e.g., `-- -`) to alter the execution logic of the underlying database query.
+- **Blind / Time-Based Extraction**: Because the injection point modifies boolean or conditional structures within the query, time-based delays (such as `sleep()`) are used to verify conditions and infer database contents blindly.
+
+**Detection / Verification Strategy**:
+- Send an HTTP GET request to the target WordPress instance with the search action enabled (`dosrch=1&wpbdp_view=search`).
+- Inject a time-based payload containing a false condition (e.g., `listingfields[+or+sleep(if(1=0,5,0))+))--+-][1]=`) and measure the response time.
+- Inject a corresponding time-based payload containing a true condition (e.g., `listingfields[+or+sleep(if(1=1,5,0))+))--+-][1]=`) and measure the response time.
+- Verify the vulnerability if the response time for the true condition introduces a noticeable delay (e.g., 5 seconds) compared to the false condition or normal baseline requests.
+
+**Concrete Example Analysis**:
+The provided Proof of Concept demonstrates an unauthenticated time-based SQL injection via the `listingfields` parameter.
+
+- **Normal Request Structure**:
+  ```http
+  <Host>/business-directory/?dosrch=1&q=&wpbdp_view=search&listingfields[1]=
+  ```
+
+- **Malicious Payload (True Condition - Triggers Delay)**:
+  ```http
+  <Host>/business-directory/?dosrch=1&q=&wpbdp_view=search&listingfields[+or+sleep(if(1=1,5,0))+))--+-][1]=
+  ```
+
+- **Malicious Payload (False Condition - No Delay)**:
+  ```http
+  <Host>/business-directory/?dosrch=1&q=&wpbdp_view=search&listingfields[+or+sleep(if(1=0,5,0))+))--+-][1]=
+  ```
+
+- **Why it works**: The call stack shows that request parameters are parsed and traversed via `WPBDP__Listing_Search::parse_request()` and `WPBDP__Listing_Search->_traverse_tree()`. The array keys from the `listingfields` parameter are processed and improperly integrated into the internal SQL query building mechanism inside `class-listing-search.php`. By supplying SQL syntax within the array key (e.g., `+or+sleep(...)--+-`), the attacker breaks out of the intended context, injects conditional timing commands, and comments out the remainder of the original query syntax.

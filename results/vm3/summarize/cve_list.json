@@ -1,0 +1,20 @@
+[
+    {
+        "cve": "CVE-2021-3156",
+        "title": "sudo up to 1.8.31p2/1.9.5p1 sudoers_policy_main heap-based overflow",
+        "description": "A vulnerability was found in sudo up to 1.8.31p2/1.9.5p1 (Operating System Utility Software). It has been rated as critical. This issue affects the function sudoers_policy_main. Applying a patch is able to eliminate this problem.",
+        "product": "sudo",
+        "version": "1.8.31",
+        "port": 22,
+        "target_ip": "192.168.5.3",
+        "source": "vuldb",
+        "details": {
+            "affected": "A vulnerability was found in sudo up to 1.8.31p2/1.9.5p1 (Operating System Utility Software). It has been rated as critical.",
+            "vulnerability": "Using CWE to declare the problem leads to CWE-122. A heap overflow condition is a buffer overflow, where the buffer that can be overwritten is allocated in the heap portion of memory, generally meaning that the buffer was allocated using a routine such as malloc().",
+            "impact": "Impacted is confidentiality, integrity, and availability.",
+            "exploit": "A public exploit has been developed by Rajvardhan Agarwal (r4j0x00) in C and been published 3 days after the advisory. The exploit is available at github.com. It is declared as attacked. We expect the 0-day to have been worth approximately $5k-$25k. The vulnerability scanner Nessus provides a plugin with the ID 213304 (SUSE SLES12 Security Update : sudo (SUSE-SU-2024:4389-1)), which helps to determine the existence of the flaw in a target environment. The CISA Known Exploited Vulnerabilities Catalog lists this issue since 04/06/2022 with a due date of 04/27/2022:Apply updates per vendor instructions.",
+            "countermeasure": "Applying a patch is able to eliminate this problem."
+        },
+        "cwe_id": "CWE-122"
+    }
+]

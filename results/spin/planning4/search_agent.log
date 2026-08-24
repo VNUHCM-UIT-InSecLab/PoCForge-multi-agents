@@ -1,0 +1,13 @@
+2026-08-08 17:02:04,524 - INFO     - Initializing SearchAgent...
+2026-08-08 17:02:11,831 - INFO     - Starting comprehensive search for CVE: CVE-2024-32980
+2026-08-08 17:02:11,831 - INFO     - Searching for Nuclei template for: CVE-2024-32980
+2026-08-08 17:02:12,754 - INFO     - No Nuclei template found for CVE-2024-32980
+2026-08-08 17:02:12,755 - INFO     - Searching GitHub for repositories related to: CVE-2024-32980
+2026-08-08 17:02:15,073 - INFO     - LLM filter decision: useful
+2026-08-08 17:02:15,074 - INFO     -   -> Advisory body judged USEFUL: GHSA-f3h7-gpjj-wcvh
+2026-08-08 17:02:15,074 - INFO     - Found 1 advisory reference candidate(s) for CVE-2024-32980
+2026-08-08 17:02:33,071 - INFO     - LLM filter decision: useless
+2026-08-08 17:02:33,071 - INFO     -   -> Advisory reference judged NOT useful: https://github.com/fermyon/spin/commit/b3db535c9edb72278d4db3a201f0ed214e561354
+2026-08-08 17:02:33,072 - INFO     - Processing GitHub Advisory ref: https://github.com/advisories/GHSA-f3h7-gpjj-wcvh
+2026-08-08 17:02:35,989 - INFO     - Saved template to results\spin\planning\search_results\CVE-2024-32980\github_advisory\advisory1_template.md
+2026-08-08 17:02:35,989 - INFO     - Search completed. Generated 1 templates.

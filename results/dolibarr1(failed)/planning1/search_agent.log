@@ -1,0 +1,18 @@
+2026-08-10 13:22:05,409 - INFO     - Initializing SearchAgent...
+2026-08-10 13:22:14,807 - INFO     - Starting comprehensive search for CVE: CVE-2024-5314
+2026-08-10 13:22:14,807 - INFO     - Searching GitHub for repositories related to: CVE-2024-5314
+2026-08-10 13:22:18,488 - INFO     - LLM filter decision: useless
+2026-08-10 13:22:18,489 - INFO     -   -> Advisory body judged NOT useful: GHSA-c3h9-q3jx-w7fc
+2026-08-10 13:22:18,489 - INFO     - Found 1 advisory reference candidate(s) for CVE-2024-5314
+2026-08-10 13:22:46,909 - INFO     - LLM filter decision: useless
+2026-08-10 13:22:46,909 - INFO     -   -> Advisory reference judged NOT useful: https://www.incibe.es/en/incibe-cert/notices/aviso/multiple-vulnerabilities-dolibarrs-erp-cms
+2026-08-10 13:22:46,909 - INFO     - Searching GitHub Issues with context query: 'ERP CMS v9.0.1 dict.php'
+2026-08-10 13:22:47,821 - INFO     - Searching for Nuclei template for: CVE-2024-5314
+2026-08-10 13:22:48,265 - INFO     - No Nuclei template found for CVE-2024-5314
+2026-08-10 13:22:48,265 - INFO     - Searching ExploitDB for: CVE-2024-5314
+2026-08-10 13:22:48,265 - INFO     - Executing remote command: searchsploit --cve 2024-5314 --disable-colour
+2026-08-10 13:22:48,511 - INFO     - Executing remote command: searchsploit --cve 2024-5314 --disable-colour
+2026-08-10 13:22:48,830 - INFO     - No exploits found on ExploitDB for CVE-2024-5314
+2026-08-10 13:22:48,830 - INFO     - Searching huntr.com for: CVE-2024-5314
+2026-08-10 13:22:49,364 - ERROR    - huntr.com search API request failed: 401 Client Error: Unauthorized for url: https://www.googleapis.com/customsearch/v1?q=%22CVE-2024-5314%22&key=AQ.Ab8RN6IZWv0wbYSTnt0YZvJFxdtjmE1Qd95t1Z0QmQD3y1eXIA&cx=03ec1775cce27464b&num=10
+2026-08-10 13:22:49,365 - INFO     - Search completed. Generated 0 templates.

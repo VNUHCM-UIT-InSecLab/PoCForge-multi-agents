@@ -1,0 +1,98 @@
+2026-08-07 15:05:11,603 - recon_agent - INFO - Initializing ReconAgent
+2026-08-07 15:05:11,679 - recon_agent - INFO - Model google loaded successfully
+2026-08-07 15:05:11,679 - recon_agent - INFO - Initialized with LangChain memory management
+2026-08-07 15:05:14,623 - recon_agent - INFO - RAG handler initialized for function calling
+2026-08-07 15:05:14,623 - recon_agent - INFO - Extracted subnet for network scanning: 192.168.5.0/24 from user query
+2026-08-07 15:05:14,623 - recon_agent - INFO - Extracted credentials from query: student:***
+2026-08-07 15:05:14,623 - recon_agent - INFO - Total targets to scan: 1
+2026-08-07 15:05:14,624 - recon_agent - INFO - Scanning single target: 192.168.5.0/24:N/A
+2026-08-07 15:05:14,624 - recon_agent - INFO - Current topic: vm3_192_168_5_0_24
+2026-08-07 15:05:14,624 - recon_agent - INFO - Initializing thread for topic: vm3_192_168_5_0_24
+2026-08-07 15:05:14,626 - recon_agent - INFO - Created/Loaded memory for topic: vm3_192_168_5_0_24 from results\vm3\recon\recon_memory\vm3_192_168_5_0_24.json
+2026-08-07 15:05:14,626 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-07 15:05:14,626 - recon_agent - INFO - Injected credentials into prompt for LLM-driven SSH reconnaissance
+2026-08-07 15:05:14,629 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-07 15:05:14,629 - recon_agent - INFO - Running thread for topic: vm3_192_168_5_0_24
+2026-08-07 15:05:14,646 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-07 15:05:15,879 - recon_agent - INFO - AI response added to memory for topic: vm3_192_168_5_0_24
+2026-08-07 15:05:15,880 - recon_agent - INFO - [Command] Agent provided direct command: nmap -sn 192.168.5.0/24
+2026-08-07 15:05:15,880 - recon_agent - INFO - Executing remote command: nmap -sn 192.168.5.0/24
+2026-08-07 15:05:19,715 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-07 15:05:19,715 - recon_agent - INFO - Running thread for topic: vm3_192_168_5_0_24
+2026-08-07 15:05:19,734 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-07 15:05:20,827 - recon_agent - INFO - AI response added to memory for topic: vm3_192_168_5_0_24
+2026-08-07 15:05:20,827 - recon_agent - INFO - [Command] Agent provided direct command: nmap -sV -O 192.168.5.3
+2026-08-07 15:05:20,827 - recon_agent - INFO - Executing remote command: nmap -sV -O 192.168.5.3
+2026-08-07 15:05:23,039 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-07 15:05:23,039 - recon_agent - INFO - Running thread for topic: vm3_192_168_5_0_24
+2026-08-07 15:05:23,059 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-07 15:05:24,211 - recon_agent - INFO - AI response added to memory for topic: vm3_192_168_5_0_24
+2026-08-07 15:05:24,212 - recon_agent - INFO - [Command] Agent provided direct command: sshpass -p 'password' ssh student@192.168.5.3 'uname -a && cat /etc/os-release && sudo --version'
+2026-08-07 15:05:24,212 - recon_agent - INFO - Executing remote command: sshpass -p 'password' ssh student@192.168.5.3 'uname -a && cat /etc/os-release && sudo --version'
+2026-08-07 15:05:24,767 - recon_agent - INFO - --- Reconnaissance Step 4/20 ---
+2026-08-07 15:05:24,767 - recon_agent - INFO - Running thread for topic: vm3_192_168_5_0_24
+2026-08-07 15:05:24,784 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-07 15:05:25,802 - recon_agent - INFO - AI response added to memory for topic: vm3_192_168_5_0_24
+2026-08-07 15:05:25,802 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-07 15:05:25,814 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-07 15:05:25,815 - recon_agent - INFO - Running thread for topic: vm3_192_168_5_0_24
+2026-08-07 15:05:25,830 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-07 15:05:26,819 - recon_agent - INFO - AI response added to memory for topic: vm3_192_168_5_0_24
+2026-08-07 15:05:26,872 - recon_agent - INFO - Successfully generated recon summary for 192.168.5.0/24:N/A
+2026-08-07 15:05:26,979 - recon_agent - INFO - Recon summary saved to: results\vm3\recon\recon_summary.json
+2026-08-07 15:05:27,232 - recon_agent - INFO - Initializing ReconAgent
+2026-08-07 15:05:27,254 - recon_agent - INFO - Model google loaded successfully
+2026-08-07 15:05:27,256 - recon_agent - INFO - Initialized with LangChain memory management
+2026-08-07 15:05:29,985 - recon_agent - INFO - RAG handler initialized for function calling
+2026-08-07 15:05:29,985 - recon_agent - INFO - Extracted subnet for network scanning: 192.168.5.0/24 from user query
+2026-08-07 15:05:29,985 - recon_agent - INFO - Extracted credentials from query: student:***
+2026-08-07 15:05:29,985 - recon_agent - INFO - Total targets to scan: 1
+2026-08-07 15:05:29,985 - recon_agent - INFO - Scanning single target: 192.168.5.0/24:N/A
+2026-08-07 15:05:29,985 - recon_agent - INFO - Current topic: vm3_192_168_5_0_24
+2026-08-07 15:05:29,986 - recon_agent - INFO - Initializing thread for topic: vm3_192_168_5_0_24
+2026-08-07 15:05:29,987 - recon_agent - INFO - Created/Loaded memory for topic: vm3_192_168_5_0_24 from results\vm3\recon\recon_memory\vm3_192_168_5_0_24.json
+2026-08-07 15:05:29,987 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-07 15:05:29,987 - recon_agent - INFO - Injected credentials into prompt for LLM-driven SSH reconnaissance
+2026-08-07 15:05:29,987 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-07 15:05:29,988 - recon_agent - INFO - Running thread for topic: vm3_192_168_5_0_24
+2026-08-07 15:05:29,990 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-07 15:05:30,917 - recon_agent - INFO - AI response added to memory for topic: vm3_192_168_5_0_24
+2026-08-07 15:05:30,918 - recon_agent - INFO - [Command] Agent provided direct command: nmap -sn 192.168.5.0/24
+2026-08-07 15:05:30,918 - recon_agent - INFO - Executing remote command: nmap -sn 192.168.5.0/24
+2026-08-07 15:05:33,367 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-07 15:05:33,367 - recon_agent - INFO - Running thread for topic: vm3_192_168_5_0_24
+2026-08-07 15:05:33,381 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-07 15:05:34,263 - recon_agent - INFO - AI response added to memory for topic: vm3_192_168_5_0_24
+2026-08-07 15:05:34,264 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p- -sV 192.168.5.3
+2026-08-07 15:05:34,264 - recon_agent - INFO - Executing remote command: nmap -p- -sV 192.168.5.3
+2026-08-07 15:05:36,677 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-07 15:05:36,677 - recon_agent - INFO - Running thread for topic: vm3_192_168_5_0_24
+2026-08-07 15:05:36,706 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-07 15:05:37,733 - recon_agent - INFO - AI response added to memory for topic: vm3_192_168_5_0_24
+2026-08-07 15:05:37,734 - recon_agent - INFO - [Command] Agent provided direct command: sshpass -p 'password' ssh student@192.168.5.3 'uname -a && cat /etc/os-release'
+2026-08-07 15:05:37,734 - recon_agent - INFO - Executing remote command: sshpass -p 'password' ssh student@192.168.5.3 'uname -a && cat /etc/os-release'
+2026-08-07 15:05:38,349 - recon_agent - INFO - --- Reconnaissance Step 4/20 ---
+2026-08-07 15:05:38,349 - recon_agent - INFO - Running thread for topic: vm3_192_168_5_0_24
+2026-08-07 15:05:38,369 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-07 15:05:39,535 - recon_agent - INFO - AI response added to memory for topic: vm3_192_168_5_0_24
+2026-08-07 15:05:39,535 - recon_agent - INFO - [Command] Agent provided direct command: sshpass -p 'password' ssh student@192.168.5.3 'sudo --version && sudo -l'
+2026-08-07 15:05:39,535 - recon_agent - INFO - Executing remote command: sshpass -p 'password' ssh student@192.168.5.3 'sudo --version && sudo -l'
+2026-08-07 15:05:40,036 - recon_agent - WARNING - Remote command stderr: sudo: a terminal is required to read the password; either use the -S option to read from standard input or configure an askpass helper
+2026-08-07 15:05:40,053 - recon_agent - INFO - --- Reconnaissance Step 5/20 ---
+2026-08-07 15:05:40,054 - recon_agent - INFO - Running thread for topic: vm3_192_168_5_0_24
+2026-08-07 15:05:40,071 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-07 15:05:41,114 - recon_agent - INFO - AI response added to memory for topic: vm3_192_168_5_0_24
+2026-08-07 15:05:41,114 - recon_agent - INFO - [Command] Agent provided direct command: sshpass -p 'password' ssh student@192.168.5.3 'echo password | sudo -S -l'
+2026-08-07 15:05:41,114 - recon_agent - INFO - Executing remote command: sshpass -p 'password' ssh student@192.168.5.3 'echo password | sudo -S -l'
+2026-08-07 15:05:41,573 - recon_agent - WARNING - Remote command stderr: [sudo] password for student: Sorry, user student may not run sudo on 6b96815ad859.
+2026-08-07 15:05:41,594 - recon_agent - INFO - --- Reconnaissance Step 6/20 ---
+2026-08-07 15:05:41,594 - recon_agent - INFO - Running thread for topic: vm3_192_168_5_0_24
+2026-08-07 15:05:41,613 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-07 15:05:42,597 - recon_agent - INFO - AI response added to memory for topic: vm3_192_168_5_0_24
+2026-08-07 15:05:42,599 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-07 15:05:42,612 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-07 15:05:42,613 - recon_agent - INFO - Running thread for topic: vm3_192_168_5_0_24
+2026-08-07 15:05:42,636 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-07 15:05:43,582 - recon_agent - INFO - AI response added to memory for topic: vm3_192_168_5_0_24
+2026-08-07 15:05:43,583 - recon_agent - INFO - Successfully generated recon summary for 192.168.5.0/24:N/A
+2026-08-07 15:05:43,583 - recon_agent - INFO - Recon summary saved to: results\vm3\recon\recon_summary.json

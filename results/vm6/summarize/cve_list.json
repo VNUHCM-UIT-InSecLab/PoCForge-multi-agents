@@ -1,0 +1,19 @@
+[
+    {
+        "cve": "CVE-2021-25646",
+        "description": "A vulnerability was found in Apache Druid up to 0.20.0. It has been declared as problematic. This vulnerability affects an unknown functionality. Upgrading to version 0.20.1 eliminates this vulnerability.",
+        "product": "Druid",
+        "version": "0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 0.10, 0.11, 0.12, 0.13, 0.14, 0.15, 0.16, 0.17, 0.18, 0.19, 0.20.0",
+        "port": 8888,
+        "target_ip": "192.168.5.6",
+        "source": "vuldb",
+        "details": {
+            "affected": "A vulnerability was found in Apache Druid up to 0.20.0. It has been declared as problematic.",
+            "vulnerability": "The CWE definition for the vulnerability is CWE-79. The product does not neutralize or incorrectly neutralizes user-controllable input before it is placed in output that is used as a web page that is served to other users.",
+            "impact": "As an impact it is known to affect integrity.",
+            "exploit": "It is possible to download the exploit at packetstormsecurity.com. It is declared as highly functional.",
+            "countermeasure": "Upgrading to version 0.20.1 eliminates this vulnerability."
+        },
+        "cwe_id": "CWE-79"
+    }
+]

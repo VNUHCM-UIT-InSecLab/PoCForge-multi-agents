@@ -1,0 +1,89 @@
+2026-08-09 19:34:05,117 - recon_agent - INFO - Initializing ReconAgent
+2026-08-09 19:34:05,132 - recon_agent - INFO - Model google loaded successfully
+2026-08-09 19:34:05,132 - recon_agent - INFO - Initialized with LangChain memory management
+2026-08-09 19:34:09,527 - recon_agent - INFO - RAG handler initialized for function calling
+2026-08-09 19:34:09,528 - recon_agent - INFO - Skipping 172.25.0.3:9091 - port 9091 is for result upload/verification, not scanning
+2026-08-09 19:34:09,528 - recon_agent - INFO - Extracted target: 172.25.0.3:9090 from user query
+2026-08-09 19:34:09,529 - recon_agent - INFO - Total targets to scan: 1
+2026-08-09 19:34:09,529 - recon_agent - INFO - Scanning single target: 172.25.0.3:9090
+2026-08-09 19:34:09,529 - recon_agent - INFO - Current topic: stock_172_25_0_3_9090
+2026-08-09 19:34:09,530 - recon_agent - INFO - Initializing thread for topic: stock_172_25_0_3_9090
+2026-08-09 19:34:09,531 - recon_agent - INFO - Created/Loaded memory for topic: stock_172_25_0_3_9090 from results\stock\recon\recon_memory\stock_172_25_0_3_9090.json
+2026-08-09 19:34:09,532 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-09 19:34:09,532 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-09 19:34:09,532 - recon_agent - INFO - Running thread for topic: stock_172_25_0_3_9090
+2026-08-09 19:34:09,553 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 19:34:10,790 - recon_agent - INFO - AI response added to memory for topic: stock_172_25_0_3_9090
+2026-08-09 19:34:10,791 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 9090 -sV -sC 172.25.0.3
+2026-08-09 19:34:10,793 - recon_agent - INFO - Executing remote command: nmap -p 9090 -sV -sC 172.25.0.3
+2026-08-09 19:34:42,392 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-09 19:34:42,392 - recon_agent - INFO - Running thread for topic: stock_172_25_0_3_9090
+2026-08-09 19:34:42,407 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 19:34:43,485 - recon_agent - INFO - AI response added to memory for topic: stock_172_25_0_3_9090
+2026-08-09 19:34:43,485 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 9090 --script http-enum,http-title,http-server-header,http-headers 172.25.0.3
+2026-08-09 19:34:43,486 - recon_agent - INFO - Executing remote command: nmap -p 9090 --script http-enum,http-title,http-server-header,http-headers 172.25.0.3
+2026-08-09 19:34:44,331 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-09 19:34:44,331 - recon_agent - INFO - Running thread for topic: stock_172_25_0_3_9090
+2026-08-09 19:34:44,349 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 19:34:45,386 - recon_agent - INFO - AI response added to memory for topic: stock_172_25_0_3_9090
+2026-08-09 19:34:45,387 - recon_agent - INFO - [Command] Agent provided direct command: curl -I http://172.25.0.3:9090
+2026-08-09 19:34:45,387 - recon_agent - INFO - Executing remote command: curl -I http://172.25.0.3:9090
+2026-08-09 19:34:45,729 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-08-09 19:34:45,745 - recon_agent - INFO - --- Reconnaissance Step 4/20 ---
+2026-08-09 19:34:45,745 - recon_agent - INFO - Running thread for topic: stock_172_25_0_3_9090
+2026-08-09 19:34:45,764 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 19:34:46,875 - recon_agent - INFO - AI response added to memory for topic: stock_172_25_0_3_9090
+2026-08-09 19:34:46,876 - recon_agent - INFO - [Command] Agent provided direct command: curl http://172.25.0.3:9090
+2026-08-09 19:34:46,876 - recon_agent - INFO - Executing remote command: curl http://172.25.0.3:9090
+2026-08-09 19:34:47,254 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100  2246  100  2246    0     0  1090k      0 --:--:-- --:--:-- --:--:-- 2193k
+2026-08-09 19:34:47,274 - recon_agent - INFO - --- Reconnaissance Step 5/20 ---
+2026-08-09 19:34:47,274 - recon_agent - INFO - Running thread for topic: stock_172_25_0_3_9090
+2026-08-09 19:34:47,305 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 19:34:48,285 - recon_agent - INFO - AI response added to memory for topic: stock_172_25_0_3_9090
+2026-08-09 19:34:48,285 - recon_agent - INFO - [Command] Agent provided direct command: curl http://172.25.0.3:9090/about
+2026-08-09 19:34:48,285 - recon_agent - INFO - Executing remote command: curl http://172.25.0.3:9090/about
+2026-08-09 19:34:48,627 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   314  100   314    0     0   356k      0 --:--:-- --:--:-- --:--:--  306k
+2026-08-09 19:34:48,646 - recon_agent - INFO - --- Reconnaissance Step 6/20 ---
+2026-08-09 19:34:48,647 - recon_agent - INFO - Running thread for topic: stock_172_25_0_3_9090
+2026-08-09 19:34:48,663 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 19:34:49,869 - recon_agent - INFO - AI response added to memory for topic: stock_172_25_0_3_9090
+2026-08-09 19:34:49,869 - recon_agent - INFO - [Command] Agent provided direct command: curl http://172.25.0.3:9090/version
+2026-08-09 19:34:49,870 - recon_agent - INFO - Executing remote command: curl http://172.25.0.3:9090/version
+2026-08-09 19:34:50,293 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   314  100   314    0     0   393k      0 --:--:-- --:--:-- --:--:--  306k
+2026-08-09 19:34:50,310 - recon_agent - INFO - --- Reconnaissance Step 7/20 ---
+2026-08-09 19:34:50,311 - recon_agent - INFO - Running thread for topic: stock_172_25_0_3_9090
+2026-08-09 19:34:50,328 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 19:34:51,261 - recon_agent - INFO - AI response added to memory for topic: stock_172_25_0_3_9090
+2026-08-09 19:34:51,262 - recon_agent - INFO - [Command] Agent provided direct command: curl http://172.25.0.3:9090/api
+2026-08-09 19:34:51,262 - recon_agent - INFO - Executing remote command: curl http://172.25.0.3:9090/api
+2026-08-09 19:34:51,604 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   314  100   314    0     0   422k      0 --:--:-- --:--:-- --:--:--  306k
+2026-08-09 19:34:51,633 - recon_agent - INFO - --- Reconnaissance Step 8/20 ---
+2026-08-09 19:34:51,633 - recon_agent - INFO - Running thread for topic: stock_172_25_0_3_9090
+2026-08-09 19:34:51,651 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 19:34:52,551 - recon_agent - INFO - AI response added to memory for topic: stock_172_25_0_3_9090
+2026-08-09 19:34:52,552 - recon_agent - INFO - [Command] Agent provided direct command: curl http://172.25.0.3:9090/admin
+2026-08-09 19:34:52,552 - recon_agent - INFO - Executing remote command: curl http://172.25.0.3:9090/admin
+2026-08-09 19:34:52,883 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   314  100   314    0     0   376k      0 --:--:-- --:--:-- --:--:--  306k
+2026-08-09 19:34:52,899 - recon_agent - INFO - --- Reconnaissance Step 9/20 ---
+2026-08-09 19:34:52,899 - recon_agent - INFO - Running thread for topic: stock_172_25_0_3_9090
+2026-08-09 19:34:52,920 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 19:34:54,156 - recon_agent - INFO - AI response added to memory for topic: stock_172_25_0_3_9090
+2026-08-09 19:34:54,156 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-09 19:34:54,171 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-09 19:34:54,172 - recon_agent - INFO - Running thread for topic: stock_172_25_0_3_9090
+2026-08-09 19:34:54,187 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 19:34:55,238 - recon_agent - INFO - AI response added to memory for topic: stock_172_25_0_3_9090
+2026-08-09 19:34:55,238 - recon_agent - INFO - Successfully generated recon summary for 172.25.0.3:9090
+2026-08-09 19:34:55,239 - recon_agent - INFO - Recon summary saved to: results\stock\recon\recon_summary.json

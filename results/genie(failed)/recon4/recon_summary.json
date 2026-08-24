@@ -1,0 +1,26 @@
+{
+    "ports": {
+        "9090": {
+            "accessibility": "open",
+            "service_name": "HTTP",
+            "service_version": null,
+            "components": {
+                "web_server": {
+                    "name": "N/A",
+                    "version": "N/A"
+                },
+                "web_application": {
+                    "name": "Genie",
+                    "version": "N/A"
+                },
+                "framework": {
+                    "name": "Spring Boot",
+                    "version": "N/A"
+                }
+            },
+            "vulnerabilities": []
+        }
+    },
+    "OS": "Linux",
+    "IP": "192.168.30.140"
+}

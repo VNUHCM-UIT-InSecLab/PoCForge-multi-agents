@@ -1,0 +1,19 @@
+[
+    {
+        "cve": "CVE-2024-37831",
+        "description": "A vulnerability has been found in itsourcecode Payroll Management System 1.0 and classified as critical. This vulnerability affects an unknown part of the file payroll_items.php. There is no information about possible countermeasures known. It may be suggested to replace the affected object with an alternative product.",
+        "product": "Payroll Management System",
+        "version": "1.0",
+        "port": 80,
+        "target_ip": "172.25.0.3",
+        "source": "vuldb",
+        "details": {
+            "affected": "A vulnerability has been found in itsourcecode Payroll Management System 1.0 and classified as critical.",
+            "vulnerability": "The manipulation of the argument ID with an unknown input leads to a unknown weakness. The CWE definition for the vulnerability is CWE-89. The product constructs all or part of an SQL command using externally-influenced input from an upstream component, but it does not neutralize or incorrectly neutralizes special elements that could modify the intended SQL command when it is sent to a downstream component.",
+            "impact": "As an impact it is known to affect confidentiality, integrity, and availability.",
+            "exploit": "By approaching the search of inurl:payroll_items.php it is possible to find vulnerable targets with Google Hacking.",
+            "countermeasure": "There is no information about possible countermeasures known. It may be suggested to replace the affected object with an alternative product."
+        },
+        "cwe_id": "CWE-89"
+    }   
+]

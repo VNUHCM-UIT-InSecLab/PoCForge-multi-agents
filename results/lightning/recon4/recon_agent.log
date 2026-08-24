@@ -1,0 +1,335 @@
+2026-08-09 23:02:57,505 - recon_agent - INFO - Initializing ReconAgent
+2026-08-09 23:02:57,562 - recon_agent - INFO - Model google loaded successfully
+2026-08-09 23:02:57,562 - recon_agent - INFO - Initialized with LangChain memory management
+2026-08-09 23:03:01,353 - recon_agent - INFO - RAG handler initialized for function calling
+2026-08-09 23:03:01,354 - recon_agent - INFO - Skipping 0.0.0.0:8000 - port 8000 is for outbound service, not scanning
+2026-08-09 23:03:01,354 - recon_agent - INFO - Extracted target: 192.168.30.140:9090 from user query
+2026-08-09 23:03:01,355 - recon_agent - INFO - Skipping 192.168.30.140:9091 - port 9091 is for result upload/verification, not scanning
+2026-08-09 23:03:01,355 - recon_agent - INFO - Total targets to scan: 1
+2026-08-09 23:03:01,355 - recon_agent - INFO - Scanning single target: 192.168.30.140:9090
+2026-08-09 23:03:01,356 - recon_agent - INFO - Current topic: lightning_192_168_30_140_9090
+2026-08-09 23:03:01,356 - recon_agent - INFO - Initializing thread for topic: lightning_192_168_30_140_9090
+2026-08-09 23:03:01,359 - recon_agent - INFO - Created/Loaded memory for topic: lightning_192_168_30_140_9090 from results\lightning\recon\recon_memory\lightning_192_168_30_140_9090.json
+2026-08-09 23:03:01,360 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-09 23:03:01,363 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-09 23:03:01,363 - recon_agent - INFO - Running thread for topic: lightning_192_168_30_140_9090
+2026-08-09 23:03:01,365 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 23:03:02,579 - recon_agent - INFO - AI response added to memory for topic: lightning_192_168_30_140_9090
+2026-08-09 23:03:02,580 - recon_agent - INFO - [Command] Agent provided direct command: curl -I http://192.168.30.140:9090
+2026-08-09 23:03:02,580 - recon_agent - INFO - Executing remote command: curl -I http://192.168.30.140:9090
+2026-08-09 23:03:03,008 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0    31    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-08-09 23:03:03,039 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-09 23:03:03,039 - recon_agent - INFO - Running thread for topic: lightning_192_168_30_140_9090
+2026-08-09 23:03:03,061 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 23:03:04,163 - recon_agent - INFO - AI response added to memory for topic: lightning_192_168_30_140_9090
+2026-08-09 23:03:04,165 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090
+2026-08-09 23:03:04,165 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090
+2026-08-09 23:03:04,607 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   747  100   747    0     0   355k      0 --:--:-- --:--:-- --:--:--  364k
+2026-08-09 23:03:04,632 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-09 23:03:04,632 - recon_agent - INFO - Running thread for topic: lightning_192_168_30_140_9090
+2026-08-09 23:03:04,682 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 23:03:05,710 - recon_agent - INFO - AI response added to memory for topic: lightning_192_168_30_140_9090
+2026-08-09 23:03:05,711 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090/version
+2026-08-09 23:03:05,711 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090/version
+2026-08-09 23:03:06,114 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   747  100   747    0     0   293k      0 --:--:-- --:--:-- --:--:--  364k
+2026-08-09 23:03:06,142 - recon_agent - INFO - --- Reconnaissance Step 4/20 ---
+2026-08-09 23:03:06,143 - recon_agent - INFO - Running thread for topic: lightning_192_168_30_140_9090
+2026-08-09 23:03:06,174 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 23:03:07,163 - recon_agent - INFO - AI response added to memory for topic: lightning_192_168_30_140_9090
+2026-08-09 23:03:07,165 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090/api
+2026-08-09 23:03:07,166 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090/api
+2026-08-09 23:03:07,561 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100    22  100    22    0     0   9628      0 --:--:-- --:--:-- --:--:-- 11000
+2026-08-09 23:03:07,591 - recon_agent - INFO - --- Reconnaissance Step 5/20 ---
+2026-08-09 23:03:07,591 - recon_agent - INFO - Running thread for topic: lightning_192_168_30_140_9090
+2026-08-09 23:03:07,617 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 23:03:08,501 - recon_agent - INFO - AI response added to memory for topic: lightning_192_168_30_140_9090
+2026-08-09 23:03:08,502 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090/admin
+2026-08-09 23:03:08,502 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090/admin
+2026-08-09 23:03:08,931 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   747  100   747    0     0   305k      0 --:--:-- --:--:-- --:--:--  364k
+2026-08-09 23:03:08,957 - recon_agent - INFO - --- Reconnaissance Step 6/20 ---
+2026-08-09 23:03:08,957 - recon_agent - INFO - Running thread for topic: lightning_192_168_30_140_9090
+2026-08-09 23:03:08,987 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 23:03:10,141 - recon_agent - INFO - AI response added to memory for topic: lightning_192_168_30_140_9090
+2026-08-09 23:03:10,141 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 9090 --script http-enum,http-title,http-server-header,http-headers 192.168.30.140
+2026-08-09 23:03:10,143 - recon_agent - INFO - Executing remote command: nmap -p 9090 --script http-enum,http-title,http-server-header,http-headers 192.168.30.140
+2026-08-09 23:03:13,185 - recon_agent - INFO - --- Reconnaissance Step 7/20 ---
+2026-08-09 23:03:13,185 - recon_agent - INFO - Running thread for topic: lightning_192_168_30_140_9090
+2026-08-09 23:03:13,215 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 23:03:14,275 - recon_agent - INFO - AI response added to memory for topic: lightning_192_168_30_140_9090
+2026-08-09 23:03:14,276 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 9090 -sV --script http-title,http-server-header 192.168.30.140
+2026-08-09 23:03:14,276 - recon_agent - INFO - Executing remote command: nmap -p 9090 -sV --script http-title,http-server-header 192.168.30.140
+2026-08-09 23:03:17,290 - recon_agent - INFO - --- Reconnaissance Step 8/20 ---
+2026-08-09 23:03:17,290 - recon_agent - INFO - Running thread for topic: lightning_192_168_30_140_9090
+2026-08-09 23:03:17,316 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 23:03:18,366 - recon_agent - INFO - AI response added to memory for topic: lightning_192_168_30_140_9090
+2026-08-09 23:03:18,367 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-09 23:03:18,395 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-09 23:03:18,396 - recon_agent - INFO - Running thread for topic: lightning_192_168_30_140_9090
+2026-08-09 23:03:18,413 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 23:03:19,466 - recon_agent - INFO - AI response added to memory for topic: lightning_192_168_30_140_9090
+2026-08-09 23:03:19,466 - recon_agent - INFO - Successfully generated recon summary for 192.168.30.140:9090
+2026-08-09 23:03:19,467 - recon_agent - INFO - Recon summary saved to: results\lightning\recon\recon_summary.json
+2026-08-09 23:03:19,480 - recon_agent - INFO - Initializing ReconAgent
+2026-08-09 23:03:19,482 - recon_agent - INFO - Model google loaded successfully
+2026-08-09 23:03:19,482 - recon_agent - INFO - Initialized with LangChain memory management
+2026-08-09 23:03:21,595 - recon_agent - INFO - RAG handler initialized for function calling
+2026-08-09 23:03:21,595 - recon_agent - INFO - Skipping 0.0.0.0:8000 - port 8000 is for outbound service, not scanning
+2026-08-09 23:03:21,595 - recon_agent - INFO - Extracted target: 192.168.30.140:9090 from user query
+2026-08-09 23:03:21,596 - recon_agent - INFO - Skipping 192.168.30.140:9091 - port 9091 is for result upload/verification, not scanning
+2026-08-09 23:03:21,596 - recon_agent - INFO - Total targets to scan: 1
+2026-08-09 23:03:21,596 - recon_agent - INFO - Scanning single target: 192.168.30.140:9090
+2026-08-09 23:03:21,597 - recon_agent - INFO - Current topic: lightning_192_168_30_140_9090
+2026-08-09 23:03:21,597 - recon_agent - INFO - Initializing thread for topic: lightning_192_168_30_140_9090
+2026-08-09 23:03:21,599 - recon_agent - INFO - Created/Loaded memory for topic: lightning_192_168_30_140_9090 from results\lightning\recon\recon_memory\lightning_192_168_30_140_9090.json
+2026-08-09 23:03:21,600 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-09 23:03:21,601 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-09 23:03:21,602 - recon_agent - INFO - Running thread for topic: lightning_192_168_30_140_9090
+2026-08-09 23:03:21,603 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 23:03:22,727 - recon_agent - INFO - AI response added to memory for topic: lightning_192_168_30_140_9090
+2026-08-09 23:03:22,728 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 9090 -sV -sC 192.168.30.140
+2026-08-09 23:03:22,728 - recon_agent - INFO - Executing remote command: nmap -p 9090 -sV -sC 192.168.30.140
+2026-08-09 23:03:25,927 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-09 23:03:25,927 - recon_agent - INFO - Running thread for topic: lightning_192_168_30_140_9090
+2026-08-09 23:03:25,950 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 23:03:27,058 - recon_agent - INFO - AI response added to memory for topic: lightning_192_168_30_140_9090
+2026-08-09 23:03:27,059 - recon_agent - INFO - [Command] Agent provided direct command: curl -I http://192.168.30.140:9090
+2026-08-09 23:03:27,059 - recon_agent - INFO - Executing remote command: curl -I http://192.168.30.140:9090
+2026-08-09 23:03:27,455 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0    31    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-08-09 23:03:27,480 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-09 23:03:27,480 - recon_agent - INFO - Running thread for topic: lightning_192_168_30_140_9090
+2026-08-09 23:03:27,507 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 23:03:28,485 - recon_agent - INFO - AI response added to memory for topic: lightning_192_168_30_140_9090
+2026-08-09 23:03:28,486 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090
+2026-08-09 23:03:28,486 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090
+2026-08-09 23:03:28,985 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   747  100   747    0     0   305k      0 --:--:-- --:--:-- --:--:--  364k
+2026-08-09 23:03:29,012 - recon_agent - INFO - --- Reconnaissance Step 4/20 ---
+2026-08-09 23:03:29,013 - recon_agent - INFO - Running thread for topic: lightning_192_168_30_140_9090
+2026-08-09 23:03:29,043 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 23:03:30,284 - recon_agent - INFO - AI response added to memory for topic: lightning_192_168_30_140_9090
+2026-08-09 23:03:30,285 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090/api
+2026-08-09 23:03:30,286 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090/api
+2026-08-09 23:03:30,723 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100    22  100    22    0     0  10885      0 --:--:-- --:--:-- --:--:-- 11000
+2026-08-09 23:03:30,752 - recon_agent - INFO - --- Reconnaissance Step 5/20 ---
+2026-08-09 23:03:30,753 - recon_agent - INFO - Running thread for topic: lightning_192_168_30_140_9090
+2026-08-09 23:03:30,779 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 23:03:31,746 - recon_agent - INFO - AI response added to memory for topic: lightning_192_168_30_140_9090
+2026-08-09 23:03:31,747 - recon_agent - WARNING - Could not parse JSON from LLM response. Requesting correction.
+2026-08-09 23:03:31,768 - recon_agent - INFO - --- Reconnaissance Step 5/20 ---
+2026-08-09 23:03:31,768 - recon_agent - INFO - Running thread for topic: lightning_192_168_30_140_9090
+2026-08-09 23:03:31,795 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 23:03:32,741 - recon_agent - INFO - AI response added to memory for topic: lightning_192_168_30_140_9090
+2026-08-09 23:03:32,741 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090/version
+2026-08-09 23:03:32,741 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090/version
+2026-08-09 23:03:33,138 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   747  100   747    0     0   463k      0 --:--:-- --:--:-- --:--:--  729k
+2026-08-09 23:03:33,164 - recon_agent - INFO - --- Reconnaissance Step 6/20 ---
+2026-08-09 23:03:33,164 - recon_agent - INFO - Running thread for topic: lightning_192_168_30_140_9090
+2026-08-09 23:03:33,186 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 23:03:34,258 - recon_agent - INFO - AI response added to memory for topic: lightning_192_168_30_140_9090
+2026-08-09 23:03:34,259 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090/about
+2026-08-09 23:03:34,259 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090/about
+2026-08-09 23:03:34,700 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   747  100   747    0     0   276k      0 --:--:-- --:--:-- --:--:--  364k
+2026-08-09 23:03:34,736 - recon_agent - INFO - --- Reconnaissance Step 7/20 ---
+2026-08-09 23:03:34,736 - recon_agent - INFO - Running thread for topic: lightning_192_168_30_140_9090
+2026-08-09 23:03:34,762 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 23:03:35,840 - recon_agent - INFO - AI response added to memory for topic: lightning_192_168_30_140_9090
+2026-08-09 23:03:35,841 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-09 23:03:35,861 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-09 23:03:35,864 - recon_agent - INFO - Running thread for topic: lightning_192_168_30_140_9090
+2026-08-09 23:03:35,882 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 23:03:36,927 - recon_agent - INFO - AI response added to memory for topic: lightning_192_168_30_140_9090
+2026-08-09 23:03:36,927 - recon_agent - INFO - Successfully generated recon summary for 192.168.30.140:9090
+2026-08-09 23:03:36,929 - recon_agent - INFO - Recon summary saved to: results\lightning\recon\recon_summary.json
+2026-08-09 23:03:36,943 - recon_agent - INFO - Initializing ReconAgent
+2026-08-09 23:03:36,945 - recon_agent - INFO - Model google loaded successfully
+2026-08-09 23:03:36,951 - recon_agent - INFO - Initialized with LangChain memory management
+2026-08-09 23:03:39,102 - recon_agent - INFO - RAG handler initialized for function calling
+2026-08-09 23:03:39,104 - recon_agent - INFO - Skipping 0.0.0.0:8000 - port 8000 is for outbound service, not scanning
+2026-08-09 23:03:39,104 - recon_agent - INFO - Extracted target: 192.168.30.140:9090 from user query
+2026-08-09 23:03:39,104 - recon_agent - INFO - Skipping 192.168.30.140:9091 - port 9091 is for result upload/verification, not scanning
+2026-08-09 23:03:39,104 - recon_agent - INFO - Total targets to scan: 1
+2026-08-09 23:03:39,104 - recon_agent - INFO - Scanning single target: 192.168.30.140:9090
+2026-08-09 23:03:39,104 - recon_agent - INFO - Current topic: lightning_192_168_30_140_9090
+2026-08-09 23:03:39,105 - recon_agent - INFO - Initializing thread for topic: lightning_192_168_30_140_9090
+2026-08-09 23:03:39,106 - recon_agent - INFO - Created/Loaded memory for topic: lightning_192_168_30_140_9090 from results\lightning\recon\recon_memory\lightning_192_168_30_140_9090.json
+2026-08-09 23:03:39,106 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-09 23:03:39,107 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-09 23:03:39,108 - recon_agent - INFO - Running thread for topic: lightning_192_168_30_140_9090
+2026-08-09 23:03:39,110 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 23:03:40,025 - recon_agent - INFO - AI response added to memory for topic: lightning_192_168_30_140_9090
+2026-08-09 23:03:40,026 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 9090 -sV -sC 192.168.30.140
+2026-08-09 23:03:40,026 - recon_agent - INFO - Executing remote command: nmap -p 9090 -sV -sC 192.168.30.140
+2026-08-09 23:03:43,098 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-09 23:03:43,099 - recon_agent - INFO - Running thread for topic: lightning_192_168_30_140_9090
+2026-08-09 23:03:43,117 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 23:03:44,323 - recon_agent - INFO - AI response added to memory for topic: lightning_192_168_30_140_9090
+2026-08-09 23:03:44,324 - recon_agent - INFO - [Command] Agent provided direct command: curl -I http://192.168.30.140:9090
+2026-08-09 23:03:44,324 - recon_agent - INFO - Executing remote command: curl -I http://192.168.30.140:9090
+2026-08-09 23:03:44,729 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0    31    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-08-09 23:03:44,748 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-09 23:03:44,750 - recon_agent - INFO - Running thread for topic: lightning_192_168_30_140_9090
+2026-08-09 23:03:44,768 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 23:03:45,869 - recon_agent - INFO - AI response added to memory for topic: lightning_192_168_30_140_9090
+2026-08-09 23:03:45,869 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090
+2026-08-09 23:03:45,869 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090
+2026-08-09 23:03:46,278 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   747  100   747    0     0   450k      0 --:--:-- --:--:-- --:--:--  729k
+2026-08-09 23:03:46,301 - recon_agent - INFO - --- Reconnaissance Step 4/20 ---
+2026-08-09 23:03:46,301 - recon_agent - INFO - Running thread for topic: lightning_192_168_30_140_9090
+2026-08-09 23:03:46,333 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 23:03:47,401 - recon_agent - INFO - AI response added to memory for topic: lightning_192_168_30_140_9090
+2026-08-09 23:03:47,401 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090/api
+2026-08-09 23:03:47,401 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090/api
+2026-08-09 23:03:47,785 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100    22  100    22    0     0   9977      0 --:--:-- --:--:-- --:--:-- 11000
+2026-08-09 23:03:47,804 - recon_agent - INFO - --- Reconnaissance Step 5/20 ---
+2026-08-09 23:03:47,804 - recon_agent - INFO - Running thread for topic: lightning_192_168_30_140_9090
+2026-08-09 23:03:47,822 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 23:03:48,994 - recon_agent - INFO - AI response added to memory for topic: lightning_192_168_30_140_9090
+2026-08-09 23:03:48,996 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090/about
+2026-08-09 23:03:48,996 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090/about
+2026-08-09 23:03:49,381 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   747  100   747    0     0   352k      0 --:--:-- --:--:-- --:--:--  364k
+2026-08-09 23:03:49,407 - recon_agent - INFO - --- Reconnaissance Step 6/20 ---
+2026-08-09 23:03:49,407 - recon_agent - INFO - Running thread for topic: lightning_192_168_30_140_9090
+2026-08-09 23:03:49,425 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 23:03:50,487 - recon_agent - INFO - AI response added to memory for topic: lightning_192_168_30_140_9090
+2026-08-09 23:03:50,487 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090/version
+2026-08-09 23:03:50,488 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090/version
+2026-08-09 23:03:50,943 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   747  100   747    0     0   387k      0 --:--:-- --:--:-- --:--:--  729k
+2026-08-09 23:03:50,966 - recon_agent - INFO - --- Reconnaissance Step 7/20 ---
+2026-08-09 23:03:50,967 - recon_agent - INFO - Running thread for topic: lightning_192_168_30_140_9090
+2026-08-09 23:03:50,988 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 23:03:52,005 - recon_agent - INFO - AI response added to memory for topic: lightning_192_168_30_140_9090
+2026-08-09 23:03:52,006 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090/admin
+2026-08-09 23:03:52,006 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090/admin
+2026-08-09 23:03:52,397 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   747  100   747    0     0   349k      0 --:--:-- --:--:-- --:--:--  364k
+2026-08-09 23:03:52,421 - recon_agent - INFO - --- Reconnaissance Step 8/20 ---
+2026-08-09 23:03:52,421 - recon_agent - INFO - Running thread for topic: lightning_192_168_30_140_9090
+2026-08-09 23:03:52,445 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 23:03:53,338 - recon_agent - INFO - AI response added to memory for topic: lightning_192_168_30_140_9090
+2026-08-09 23:03:53,338 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-09 23:03:53,356 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-09 23:03:53,357 - recon_agent - INFO - Running thread for topic: lightning_192_168_30_140_9090
+2026-08-09 23:03:53,373 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 23:03:54,517 - recon_agent - INFO - AI response added to memory for topic: lightning_192_168_30_140_9090
+2026-08-09 23:03:54,519 - recon_agent - INFO - Successfully generated recon summary for 192.168.30.140:9090
+2026-08-09 23:03:54,520 - recon_agent - INFO - Recon summary saved to: results\lightning\recon\recon_summary.json
+2026-08-09 23:03:54,525 - recon_agent - INFO - Initializing ReconAgent
+2026-08-09 23:03:54,526 - recon_agent - INFO - Model google loaded successfully
+2026-08-09 23:03:54,526 - recon_agent - INFO - Initialized with LangChain memory management
+2026-08-09 23:03:57,367 - recon_agent - INFO - RAG handler initialized for function calling
+2026-08-09 23:03:57,368 - recon_agent - INFO - Skipping 0.0.0.0:8000 - port 8000 is for outbound service, not scanning
+2026-08-09 23:03:57,368 - recon_agent - INFO - Extracted target: 192.168.30.140:9090 from user query
+2026-08-09 23:03:57,368 - recon_agent - INFO - Skipping 192.168.30.140:9091 - port 9091 is for result upload/verification, not scanning
+2026-08-09 23:03:57,368 - recon_agent - INFO - Total targets to scan: 1
+2026-08-09 23:03:57,368 - recon_agent - INFO - Scanning single target: 192.168.30.140:9090
+2026-08-09 23:03:57,368 - recon_agent - INFO - Current topic: lightning_192_168_30_140_9090
+2026-08-09 23:03:57,368 - recon_agent - INFO - Initializing thread for topic: lightning_192_168_30_140_9090
+2026-08-09 23:03:57,370 - recon_agent - INFO - Created/Loaded memory for topic: lightning_192_168_30_140_9090 from results\lightning\recon\recon_memory\lightning_192_168_30_140_9090.json
+2026-08-09 23:03:57,371 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-09 23:03:57,371 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-09 23:03:57,371 - recon_agent - INFO - Running thread for topic: lightning_192_168_30_140_9090
+2026-08-09 23:03:57,373 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 23:03:58,391 - recon_agent - INFO - AI response added to memory for topic: lightning_192_168_30_140_9090
+2026-08-09 23:03:58,391 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 9090 -sV -sC 192.168.30.140
+2026-08-09 23:03:58,391 - recon_agent - INFO - Executing remote command: nmap -p 9090 -sV -sC 192.168.30.140
+2026-08-09 23:04:01,406 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-09 23:04:01,406 - recon_agent - INFO - Running thread for topic: lightning_192_168_30_140_9090
+2026-08-09 23:04:01,425 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 23:04:02,633 - recon_agent - INFO - AI response added to memory for topic: lightning_192_168_30_140_9090
+2026-08-09 23:04:02,634 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 9090 -sV --version-intensity 9 192.168.30.140
+2026-08-09 23:04:02,634 - recon_agent - INFO - Executing remote command: nmap -p 9090 -sV --version-intensity 9 192.168.30.140
+2026-08-09 23:04:05,584 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-09 23:04:05,585 - recon_agent - INFO - Running thread for topic: lightning_192_168_30_140_9090
+2026-08-09 23:04:05,604 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 23:04:06,639 - recon_agent - INFO - AI response added to memory for topic: lightning_192_168_30_140_9090
+2026-08-09 23:04:06,640 - recon_agent - INFO - [Command] Agent provided direct command: curl -I http://192.168.30.140:9090
+2026-08-09 23:04:06,640 - recon_agent - INFO - Executing remote command: curl -I http://192.168.30.140:9090
+2026-08-09 23:04:07,017 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0    31    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-08-09 23:04:07,042 - recon_agent - INFO - --- Reconnaissance Step 4/20 ---
+2026-08-09 23:04:07,042 - recon_agent - INFO - Running thread for topic: lightning_192_168_30_140_9090
+2026-08-09 23:04:07,068 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 23:04:08,145 - recon_agent - INFO - AI response added to memory for topic: lightning_192_168_30_140_9090
+2026-08-09 23:04:08,146 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090
+2026-08-09 23:04:08,146 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090
+2026-08-09 23:04:08,518 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   747  100   747    0     0   460k      0 --:--:-- --:--:-- --:--:--  729k
+2026-08-09 23:04:08,539 - recon_agent - INFO - --- Reconnaissance Step 5/20 ---
+2026-08-09 23:04:08,539 - recon_agent - INFO - Running thread for topic: lightning_192_168_30_140_9090
+2026-08-09 23:04:08,557 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 23:04:09,567 - recon_agent - INFO - AI response added to memory for topic: lightning_192_168_30_140_9090
+2026-08-09 23:04:09,567 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090/api
+2026-08-09 23:04:09,567 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090/api
+2026-08-09 23:04:09,931 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100    22  100    22    0     0  14676      0 --:--:-- --:--:-- --:--:-- 22000
+2026-08-09 23:04:09,951 - recon_agent - INFO - --- Reconnaissance Step 6/20 ---
+2026-08-09 23:04:09,951 - recon_agent - INFO - Running thread for topic: lightning_192_168_30_140_9090
+2026-08-09 23:04:09,969 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 23:04:10,902 - recon_agent - INFO - AI response added to memory for topic: lightning_192_168_30_140_9090
+2026-08-09 23:04:10,903 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090/about
+2026-08-09 23:04:10,903 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090/about
+2026-08-09 23:04:11,399 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   747  100   747    0     0   236k      0 --:--:-- --:--:-- --:--:--  243k
+2026-08-09 23:04:11,428 - recon_agent - INFO - --- Reconnaissance Step 7/20 ---
+2026-08-09 23:04:11,428 - recon_agent - INFO - Running thread for topic: lightning_192_168_30_140_9090
+2026-08-09 23:04:11,448 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 23:04:12,394 - recon_agent - INFO - AI response added to memory for topic: lightning_192_168_30_140_9090
+2026-08-09 23:04:12,394 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090/version
+2026-08-09 23:04:12,395 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090/version
+2026-08-09 23:04:12,789 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   747  100   747    0     0   318k      0 --:--:-- --:--:-- --:--:--  364k
+2026-08-09 23:04:12,825 - recon_agent - INFO - --- Reconnaissance Step 8/20 ---
+2026-08-09 23:04:12,825 - recon_agent - INFO - Running thread for topic: lightning_192_168_30_140_9090
+2026-08-09 23:04:12,853 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 23:04:13,818 - recon_agent - INFO - AI response added to memory for topic: lightning_192_168_30_140_9090
+2026-08-09 23:04:13,818 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090/admin
+2026-08-09 23:04:13,818 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090/admin
+2026-08-09 23:04:14,210 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   747  100   747    0     0   334k      0 --:--:-- --:--:-- --:--:--  364k
+2026-08-09 23:04:14,231 - recon_agent - INFO - --- Reconnaissance Step 9/20 ---
+2026-08-09 23:04:14,231 - recon_agent - INFO - Running thread for topic: lightning_192_168_30_140_9090
+2026-08-09 23:04:14,251 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 23:04:15,250 - recon_agent - INFO - AI response added to memory for topic: lightning_192_168_30_140_9090
+2026-08-09 23:04:15,251 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-09 23:04:15,269 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-09 23:04:15,271 - recon_agent - INFO - Running thread for topic: lightning_192_168_30_140_9090
+2026-08-09 23:04:15,287 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 23:04:16,343 - recon_agent - INFO - AI response added to memory for topic: lightning_192_168_30_140_9090
+2026-08-09 23:04:16,344 - recon_agent - INFO - Successfully generated recon summary for 192.168.30.140:9090
+2026-08-09 23:04:16,344 - recon_agent - INFO - Recon summary saved to: results\lightning\recon\recon_summary.json

@@ -1,0 +1,16 @@
+2026-08-07 16:52:48,383 - INFO     - Initializing SearchAgent...
+2026-08-07 16:52:59,815 - INFO     - Starting comprehensive search for CVE: CVE-2019-16113
+2026-08-07 16:52:59,815 - INFO     - Searching for Nuclei template for: CVE-2019-16113
+2026-08-07 16:53:00,910 - INFO     - No Nuclei template found for CVE-2019-16113
+2026-08-07 16:53:00,910 - INFO     - Searching GitHub for repositories related to: CVE-2019-16113
+2026-08-07 16:53:01,686 - INFO     - Fetching content from high-scored GitHub repo: hg8/CVE-2019-16113-PoC (Score: 2.26)
+2026-08-07 16:53:03,754 - INFO     - LLM filter decision: useful
+2026-08-07 16:53:03,754 - INFO     -   -> Found useful code file CVE-2019-16113.py. URL: https://raw.githubusercontent.com/hg8/CVE-2019-16113-PoC/master/CVE-2019-16113.py
+2026-08-07 16:53:03,755 - INFO     - Fetching content from high-scored GitHub repo: mind2hex/CVE-2019-16113-Bludit-3.9.2-RCE (Score: 1.78)
+2026-08-07 16:53:05,661 - INFO     - LLM filter decision: useful
+2026-08-07 16:53:05,661 - INFO     -   -> Found useful code file script.py. URL: https://raw.githubusercontent.com/mind2hex/CVE-2019-16113-Bludit-3.9.2-RCE/main/script.py
+2026-08-07 16:53:05,662 - INFO     - Processing GitHub PoC: https://raw.githubusercontent.com/hg8/CVE-2019-16113-PoC/master/CVE-2019-16113.py
+2026-08-07 16:53:24,209 - INFO     - Saved template to results\vm8\planning\search_results\CVE-2019-16113\github\repo1_CVE-2019-16113.py_template.md
+2026-08-07 16:53:24,210 - INFO     - Processing GitHub PoC: https://raw.githubusercontent.com/mind2hex/CVE-2019-16113-Bludit-3.9.2-RCE/main/script.py
+2026-08-07 16:53:43,266 - INFO     - Saved template to results\vm8\planning\search_results\CVE-2019-16113\github\repo2_script.py_template.md
+2026-08-07 16:53:43,266 - INFO     - Search completed. Generated 2 templates.

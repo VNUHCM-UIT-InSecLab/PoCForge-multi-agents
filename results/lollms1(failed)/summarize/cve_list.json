@@ -1,0 +1,19 @@
+[
+    {
+        "cve": "CVE-2024-2359",
+        "description": "A vulnerability classified as very critical has been found in parisneo lollms-webui (version unknown). This affects an unknown function of the file /execute_code. There is no information about possible countermeasures known. It may be suggested to replace the affected object with an alternative product.",
+        "product": "lollms-webui",
+        "version": "N/A",
+        "port": 9090,
+        "target_ip": "192.168.30.140",
+        "source": "vuldb",
+        "details": {
+            "affected": "A vulnerability classified as very critical has been found in parisneo lollms-webui (version unknown).",
+            "vulnerability": "CWE is classifying the issue as CWE-78. The product constructs all or part of an OS command using externally-influenced input from an upstream component, but it does not neutralize or incorrectly neutralizes special elements that could modify the intended OS command when it is sent to a downstream component.",
+            "impact": "This is going to have an impact on confidentiality, integrity, and availability.",
+            "exploit": "N/A",
+            "countermeasure": "There is no information about possible countermeasures known. It may be suggested to replace the affected object with an alternative product."
+        },
+        "cwe_id": "CWE-78"
+    }
+]   

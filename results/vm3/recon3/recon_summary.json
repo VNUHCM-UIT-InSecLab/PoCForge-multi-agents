@@ -1,0 +1,13 @@
+{
+    "ports": {
+        "22": {
+            "accessibility": "open",
+            "service_name": "OpenSSH",
+            "service_version": "8.2p1",
+            "components": null,
+            "vulnerabilities": []
+        }
+    },
+    "OS": "Ubuntu 20.04.6 LTS",
+    "IP": "192.168.5.3"
+}

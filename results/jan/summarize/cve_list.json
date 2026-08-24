@@ -1,0 +1,20 @@
+[
+    {
+        "cve": "CVE-2024-36858",
+        "title": "Jan 0.4.12 File /v1/app/writeFileSync unrestricted upload",
+        "description": "A vulnerability, which was classified as critical, was found in Jan 0.4.12. This affects some unknown processing of the file /v1/app/writeFileSync of the component File Handler. There is no information about possible countermeasures known. It may be suggested to replace the affected object with an alternative product.",
+        "product": "Jan",
+        "version": "N/A",
+        "port": 9090,
+        "target_ip": "192.168.30.140",
+        "source": "vuldb",
+        "details": {
+            "affected": "A vulnerability, which was classified as critical, was found in Jan 0.4.12.",
+            "vulnerability": "CWE is classifying the issue as CWE-434. The product allows the attacker to upload or transfer files of dangerous types that can be automatically processed within the product's environment.",
+            "impact": "This is going to have an impact on confidentiality, integrity, and availability.",
+            "exploit": "N/A",
+            "countermeasure": "There is no information about possible countermeasures known. It may be suggested to replace the affected object with an alternative product."
+        },
+        "cwe_id": "CWE-434"
+    }
+]

@@ -1,0 +1,32 @@
+{
+    "ports": {
+        "9090": {
+            "accessibility": "filtered",
+            "service_name": "HTTP",
+            "service_version": null,
+            "components": {
+                "web_server": {
+                    "name": "Apache httpd",
+                    "version": "2.4.65"
+                },
+                "web_application": {
+                    "name": "WordPress",
+                    "version": "N/A",
+                    "plugins": [
+                        {
+                            "name": "salon-booking-system",
+                            "version": "9.8"
+                        }
+                    ]
+                },
+                "framework": {
+                    "name": "PHP",
+                    "version": "8.3.28"
+                }
+            },
+            "vulnerabilities": []
+        }
+    },
+    "OS": "Linux",
+    "IP": "192.168.30.140"
+}

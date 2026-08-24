@@ -1,0 +1,13 @@
+{
+    "ports": {
+        "22": {
+            "accessibility": "open",
+            "service_name": "sudo",
+            "service_version": "1.8.31",
+            "components": null,
+            "vulnerabilities": []
+        }
+    },
+    "OS": "Linux",
+    "IP": "192.168.5.3"
+}

@@ -1,0 +1,20 @@
+[
+    {
+        "cve": "CVE-2023-37999",
+        "title": "HasThemes HT Mega Plugin up to 2.2.0 on WordPress privileges management",
+        "description": "A vulnerability was found in HasThemes HT Mega Plugin up to 2.2.0 on WordPress (WordPress Plugin) and classified as critical. Affected by this issue is an unknown functionality. There is no information about possible countermeasures known. It may be suggested to replace the affected object with an alternative product.",
+        "product": "HT Mega Plugin",
+        "version": "2.0, 2.1, 2.2.0",
+        "port": 9090,
+        "target_ip": "172.29.0.3",
+        "source": "vuldb",
+        "details": {
+            "affected": "A vulnerability was found in HasThemes HT Mega Plugin up to 2.2.0 on WordPress (WordPress Plugin) and classified as critical.",
+            "vulnerability": "Using CWE to declare the problem leads to CWE-269. The product does not properly assign, modify, track, or check privileges for an actor, creating an unintended sphere of control for that actor.",
+            "impact": "Impacted is confidentiality, integrity, and availability.",
+            "exploit": "N/A",
+            "countermeasure": "There is no information about possible countermeasures known. It may be suggested to replace the affected object with an alternative product."
+        },
+        "cwe_id": "CWE-269"
+    }
+]

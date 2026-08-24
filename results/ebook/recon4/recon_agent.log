@@ -1,0 +1,309 @@
+2026-08-10 12:58:32,981 - recon_agent - INFO - Initializing ReconAgent
+2026-08-10 12:58:33,005 - recon_agent - INFO - Model google loaded successfully
+2026-08-10 12:58:33,006 - recon_agent - INFO - Initialized with LangChain memory management
+2026-08-10 12:58:35,827 - recon_agent - INFO - RAG handler initialized for function calling
+2026-08-10 12:58:35,828 - recon_agent - INFO - Skipping 0.0.0.0:8000 - port 8000 is for outbound service, not scanning
+2026-08-10 12:58:35,829 - recon_agent - INFO - Extracted target: 192.168.30.140:9090 from user query
+2026-08-10 12:58:35,829 - recon_agent - INFO - Skipping 192.168.30.140:9091 - port 9091 is for result upload/verification, not scanning
+2026-08-10 12:58:35,831 - recon_agent - INFO - Total targets to scan: 1
+2026-08-10 12:58:35,831 - recon_agent - INFO - Scanning single target: 192.168.30.140:9090
+2026-08-10 12:58:35,831 - recon_agent - INFO - Current topic: ebook_192_168_30_140_9090
+2026-08-10 12:58:35,832 - recon_agent - INFO - Initializing thread for topic: ebook_192_168_30_140_9090
+2026-08-10 12:58:35,836 - recon_agent - INFO - Created/Loaded memory for topic: ebook_192_168_30_140_9090 from results\ebook\recon\recon_memory\ebook_192_168_30_140_9090.json
+2026-08-10 12:58:35,836 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-10 12:58:35,839 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-10 12:58:35,839 - recon_agent - INFO - Running thread for topic: ebook_192_168_30_140_9090
+2026-08-10 12:58:35,842 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 12:58:36,916 - recon_agent - INFO - AI response added to memory for topic: ebook_192_168_30_140_9090
+2026-08-10 12:58:36,918 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 9090 -sV -sC 192.168.30.140
+2026-08-10 12:58:36,918 - recon_agent - INFO - Executing remote command: nmap -p 9090 -sV -sC 192.168.30.140
+2026-08-10 12:58:40,373 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-10 12:58:40,373 - recon_agent - INFO - Running thread for topic: ebook_192_168_30_140_9090
+2026-08-10 12:58:40,403 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 12:58:41,747 - recon_agent - INFO - AI response added to memory for topic: ebook_192_168_30_140_9090
+2026-08-10 12:58:41,748 - recon_agent - INFO - [Command] Agent provided direct command: curl -I http://192.168.30.140:9090
+2026-08-10 12:58:41,748 - recon_agent - INFO - Executing remote command: curl -I http://192.168.30.140:9090
+2026-08-10 12:58:42,149 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0   285    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-08-10 12:58:42,173 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-10 12:58:42,173 - recon_agent - INFO - Running thread for topic: ebook_192_168_30_140_9090
+2026-08-10 12:58:42,195 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 12:58:43,414 - recon_agent - INFO - AI response added to memory for topic: ebook_192_168_30_140_9090
+2026-08-10 12:58:43,415 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090
+2026-08-10 12:58:43,415 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090
+2026-08-10 12:58:43,782 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   285  100   285    0     0   149k      0 --:--:-- --:--:-- --:--:--  278k
+2026-08-10 12:58:43,803 - recon_agent - INFO - --- Reconnaissance Step 4/20 ---
+2026-08-10 12:58:43,803 - recon_agent - INFO - Running thread for topic: ebook_192_168_30_140_9090
+2026-08-10 12:58:43,826 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 12:58:45,008 - recon_agent - INFO - AI response added to memory for topic: ebook_192_168_30_140_9090
+2026-08-10 12:58:45,010 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090/version
+2026-08-10 12:58:45,010 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090/version
+2026-08-10 12:58:45,418 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   207  100   207    0     0  82667      0 --:--:-- --:--:-- --:--:--  101k
+2026-08-10 12:58:45,446 - recon_agent - INFO - --- Reconnaissance Step 5/20 ---
+2026-08-10 12:58:45,447 - recon_agent - INFO - Running thread for topic: ebook_192_168_30_140_9090
+2026-08-10 12:58:45,484 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 12:58:46,577 - recon_agent - INFO - AI response added to memory for topic: ebook_192_168_30_140_9090
+2026-08-10 12:58:46,578 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090/about
+2026-08-10 12:58:46,578 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090/about
+2026-08-10 12:58:47,119 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   207  100   207    0     0   107k      0 --:--:-- --:--:-- --:--:--  202k
+2026-08-10 12:58:47,155 - recon_agent - INFO - --- Reconnaissance Step 6/20 ---
+2026-08-10 12:58:47,157 - recon_agent - INFO - Running thread for topic: ebook_192_168_30_140_9090
+2026-08-10 12:58:47,195 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 12:58:48,167 - recon_agent - INFO - AI response added to memory for topic: ebook_192_168_30_140_9090
+2026-08-10 12:58:48,168 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090/api
+2026-08-10 12:58:48,168 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090/api
+2026-08-10 12:58:48,558 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   207  100   207    0     0   140k      0 --:--:-- --:--:-- --:--:--  202k
+2026-08-10 12:58:48,584 - recon_agent - INFO - --- Reconnaissance Step 7/20 ---
+2026-08-10 12:58:48,584 - recon_agent - INFO - Running thread for topic: ebook_192_168_30_140_9090
+2026-08-10 12:58:48,612 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 12:58:49,639 - recon_agent - INFO - AI response added to memory for topic: ebook_192_168_30_140_9090
+2026-08-10 12:58:49,639 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090/admin
+2026-08-10 12:58:49,640 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090/admin
+2026-08-10 12:58:50,089 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   207  100   207    0     0  58740      0 --:--:-- --:--:-- --:--:-- 69000
+2026-08-10 12:58:50,123 - recon_agent - INFO - --- Reconnaissance Step 8/20 ---
+2026-08-10 12:58:50,123 - recon_agent - INFO - Running thread for topic: ebook_192_168_30_140_9090
+2026-08-10 12:58:50,150 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 12:58:51,233 - recon_agent - INFO - AI response added to memory for topic: ebook_192_168_30_140_9090
+2026-08-10 12:58:51,234 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-10 12:58:51,259 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-10 12:58:51,260 - recon_agent - INFO - Running thread for topic: ebook_192_168_30_140_9090
+2026-08-10 12:58:51,282 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 12:58:52,367 - recon_agent - INFO - AI response added to memory for topic: ebook_192_168_30_140_9090
+2026-08-10 12:58:52,367 - recon_agent - INFO - Successfully generated recon summary for 192.168.30.140:9090
+2026-08-10 12:58:52,369 - recon_agent - INFO - Recon summary saved to: results\ebook\recon\recon_summary.json
+2026-08-10 12:58:52,385 - recon_agent - INFO - Initializing ReconAgent
+2026-08-10 12:58:52,387 - recon_agent - INFO - Model google loaded successfully
+2026-08-10 12:58:52,387 - recon_agent - INFO - Initialized with LangChain memory management
+2026-08-10 12:58:54,552 - recon_agent - INFO - RAG handler initialized for function calling
+2026-08-10 12:58:54,552 - recon_agent - INFO - Skipping 0.0.0.0:8000 - port 8000 is for outbound service, not scanning
+2026-08-10 12:58:54,552 - recon_agent - INFO - Extracted target: 192.168.30.140:9090 from user query
+2026-08-10 12:58:54,553 - recon_agent - INFO - Skipping 192.168.30.140:9091 - port 9091 is for result upload/verification, not scanning
+2026-08-10 12:58:54,553 - recon_agent - INFO - Total targets to scan: 1
+2026-08-10 12:58:54,553 - recon_agent - INFO - Scanning single target: 192.168.30.140:9090
+2026-08-10 12:58:54,553 - recon_agent - INFO - Current topic: ebook_192_168_30_140_9090
+2026-08-10 12:58:54,554 - recon_agent - INFO - Initializing thread for topic: ebook_192_168_30_140_9090
+2026-08-10 12:58:54,555 - recon_agent - INFO - Created/Loaded memory for topic: ebook_192_168_30_140_9090 from results\ebook\recon\recon_memory\ebook_192_168_30_140_9090.json
+2026-08-10 12:58:54,555 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-10 12:58:54,557 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-10 12:58:54,557 - recon_agent - INFO - Running thread for topic: ebook_192_168_30_140_9090
+2026-08-10 12:58:54,559 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 12:58:55,538 - recon_agent - INFO - AI response added to memory for topic: ebook_192_168_30_140_9090
+2026-08-10 12:58:55,539 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 9090 -sV -sC 192.168.30.140
+2026-08-10 12:58:55,539 - recon_agent - INFO - Executing remote command: nmap -p 9090 -sV -sC 192.168.30.140
+2026-08-10 12:58:58,596 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-10 12:58:58,596 - recon_agent - INFO - Running thread for topic: ebook_192_168_30_140_9090
+2026-08-10 12:58:58,617 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 12:58:59,794 - recon_agent - INFO - AI response added to memory for topic: ebook_192_168_30_140_9090
+2026-08-10 12:58:59,795 - recon_agent - INFO - [Command] Agent provided direct command: curl -I http://192.168.30.140:9090
+2026-08-10 12:58:59,795 - recon_agent - INFO - Executing remote command: curl -I http://192.168.30.140:9090
+2026-08-10 12:59:00,170 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0   285    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-08-10 12:59:00,189 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-10 12:59:00,189 - recon_agent - INFO - Running thread for topic: ebook_192_168_30_140_9090
+2026-08-10 12:59:00,207 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 12:59:01,422 - recon_agent - INFO - AI response added to memory for topic: ebook_192_168_30_140_9090
+2026-08-10 12:59:01,424 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090
+2026-08-10 12:59:01,424 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090
+2026-08-10 12:59:01,826 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   285  100   285    0     0   209k      0 --:--:-- --:--:-- --:--:--  278k
+2026-08-10 12:59:01,852 - recon_agent - INFO - --- Reconnaissance Step 4/20 ---
+2026-08-10 12:59:01,852 - recon_agent - INFO - Running thread for topic: ebook_192_168_30_140_9090
+2026-08-10 12:59:01,874 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 12:59:03,016 - recon_agent - INFO - AI response added to memory for topic: ebook_192_168_30_140_9090
+2026-08-10 12:59:03,017 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090/api
+2026-08-10 12:59:03,017 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090/api
+2026-08-10 12:59:03,425 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   207  100   207    0     0  91674      0 --:--:-- --:--:-- --:--:--  101k
+2026-08-10 12:59:03,451 - recon_agent - INFO - --- Reconnaissance Step 5/20 ---
+2026-08-10 12:59:03,452 - recon_agent - INFO - Running thread for topic: ebook_192_168_30_140_9090
+2026-08-10 12:59:03,490 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 12:59:04,515 - recon_agent - INFO - AI response added to memory for topic: ebook_192_168_30_140_9090
+2026-08-10 12:59:04,516 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090/version
+2026-08-10 12:59:04,516 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090/version
+2026-08-10 12:59:04,955 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   207  100   207    0     0   137k      0 --:--:-- --:--:-- --:--:--  202k
+2026-08-10 12:59:04,976 - recon_agent - INFO - --- Reconnaissance Step 6/20 ---
+2026-08-10 12:59:04,976 - recon_agent - INFO - Running thread for topic: ebook_192_168_30_140_9090
+2026-08-10 12:59:04,997 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 12:59:06,102 - recon_agent - INFO - AI response added to memory for topic: ebook_192_168_30_140_9090
+2026-08-10 12:59:06,104 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090/about
+2026-08-10 12:59:06,104 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090/about
+2026-08-10 12:59:06,493 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   207  100   207    0     0   121k      0 --:--:-- --:--:-- --:--:--  202k
+2026-08-10 12:59:06,520 - recon_agent - INFO - --- Reconnaissance Step 7/20 ---
+2026-08-10 12:59:06,521 - recon_agent - INFO - Running thread for topic: ebook_192_168_30_140_9090
+2026-08-10 12:59:06,544 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 12:59:07,877 - recon_agent - INFO - AI response added to memory for topic: ebook_192_168_30_140_9090
+2026-08-10 12:59:07,877 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-10 12:59:07,894 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-10 12:59:07,895 - recon_agent - INFO - Running thread for topic: ebook_192_168_30_140_9090
+2026-08-10 12:59:07,917 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 12:59:08,970 - recon_agent - INFO - AI response added to memory for topic: ebook_192_168_30_140_9090
+2026-08-10 12:59:08,970 - recon_agent - INFO - Successfully generated recon summary for 192.168.30.140:9090
+2026-08-10 12:59:08,971 - recon_agent - INFO - Recon summary saved to: results\ebook\recon\recon_summary.json
+2026-08-10 12:59:08,979 - recon_agent - INFO - Initializing ReconAgent
+2026-08-10 12:59:08,980 - recon_agent - INFO - Model google loaded successfully
+2026-08-10 12:59:08,981 - recon_agent - INFO - Initialized with LangChain memory management
+2026-08-10 12:59:11,212 - recon_agent - INFO - RAG handler initialized for function calling
+2026-08-10 12:59:11,212 - recon_agent - INFO - Skipping 0.0.0.0:8000 - port 8000 is for outbound service, not scanning
+2026-08-10 12:59:11,212 - recon_agent - INFO - Extracted target: 192.168.30.140:9090 from user query
+2026-08-10 12:59:11,212 - recon_agent - INFO - Skipping 192.168.30.140:9091 - port 9091 is for result upload/verification, not scanning
+2026-08-10 12:59:11,213 - recon_agent - INFO - Total targets to scan: 1
+2026-08-10 12:59:11,213 - recon_agent - INFO - Scanning single target: 192.168.30.140:9090
+2026-08-10 12:59:11,213 - recon_agent - INFO - Current topic: ebook_192_168_30_140_9090
+2026-08-10 12:59:11,213 - recon_agent - INFO - Initializing thread for topic: ebook_192_168_30_140_9090
+2026-08-10 12:59:11,214 - recon_agent - INFO - Created/Loaded memory for topic: ebook_192_168_30_140_9090 from results\ebook\recon\recon_memory\ebook_192_168_30_140_9090.json
+2026-08-10 12:59:11,214 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-10 12:59:11,215 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-10 12:59:11,215 - recon_agent - INFO - Running thread for topic: ebook_192_168_30_140_9090
+2026-08-10 12:59:11,217 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 12:59:12,349 - recon_agent - INFO - AI response added to memory for topic: ebook_192_168_30_140_9090
+2026-08-10 12:59:12,350 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 9090 -sV --script http-enum,http-title,http-server-header,http-headers 192.168.30.140
+2026-08-10 12:59:12,350 - recon_agent - INFO - Executing remote command: nmap -p 9090 -sV --script http-enum,http-title,http-server-header,http-headers 192.168.30.140
+2026-08-10 12:59:15,431 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-10 12:59:15,431 - recon_agent - INFO - Running thread for topic: ebook_192_168_30_140_9090
+2026-08-10 12:59:15,450 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 12:59:16,540 - recon_agent - INFO - AI response added to memory for topic: ebook_192_168_30_140_9090
+2026-08-10 12:59:16,541 - recon_agent - INFO - [Command] Agent provided direct command: curl -I http://192.168.30.140:9090
+2026-08-10 12:59:16,541 - recon_agent - INFO - Executing remote command: curl -I http://192.168.30.140:9090
+2026-08-10 12:59:16,946 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0   285    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-08-10 12:59:16,973 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-10 12:59:16,973 - recon_agent - INFO - Running thread for topic: ebook_192_168_30_140_9090
+2026-08-10 12:59:16,995 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 12:59:18,025 - recon_agent - INFO - AI response added to memory for topic: ebook_192_168_30_140_9090
+2026-08-10 12:59:18,026 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090
+2026-08-10 12:59:18,026 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090
+2026-08-10 12:59:18,431 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   285  100   285    0     0   108k      0 --:--:-- --:--:-- --:--:--  139k
+2026-08-10 12:59:18,459 - recon_agent - INFO - --- Reconnaissance Step 4/20 ---
+2026-08-10 12:59:18,459 - recon_agent - INFO - Running thread for topic: ebook_192_168_30_140_9090
+2026-08-10 12:59:18,488 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 12:59:19,608 - recon_agent - INFO - AI response added to memory for topic: ebook_192_168_30_140_9090
+2026-08-10 12:59:19,608 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090/api
+2026-08-10 12:59:19,609 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090/api
+2026-08-10 12:59:19,944 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   207  100   207    0     0   163k      0 --:--:-- --:--:-- --:--:--  202k
+2026-08-10 12:59:19,959 - recon_agent - INFO - --- Reconnaissance Step 5/20 ---
+2026-08-10 12:59:19,959 - recon_agent - INFO - Running thread for topic: ebook_192_168_30_140_9090
+2026-08-10 12:59:19,978 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 12:59:21,108 - recon_agent - INFO - AI response added to memory for topic: ebook_192_168_30_140_9090
+2026-08-10 12:59:21,108 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090/about
+2026-08-10 12:59:21,108 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090/about
+2026-08-10 12:59:21,484 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   207  100   207    0     0   113k      0 --:--:-- --:--:-- --:--:--  202k
+2026-08-10 12:59:21,506 - recon_agent - INFO - --- Reconnaissance Step 6/20 ---
+2026-08-10 12:59:21,506 - recon_agent - INFO - Running thread for topic: ebook_192_168_30_140_9090
+2026-08-10 12:59:21,524 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 12:59:22,607 - recon_agent - INFO - AI response added to memory for topic: ebook_192_168_30_140_9090
+2026-08-10 12:59:22,607 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-10 12:59:22,625 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-10 12:59:22,626 - recon_agent - INFO - Running thread for topic: ebook_192_168_30_140_9090
+2026-08-10 12:59:22,646 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 12:59:23,711 - recon_agent - INFO - AI response added to memory for topic: ebook_192_168_30_140_9090
+2026-08-10 12:59:23,712 - recon_agent - INFO - Successfully generated recon summary for 192.168.30.140:9090
+2026-08-10 12:59:23,712 - recon_agent - INFO - Recon summary saved to: results\ebook\recon\recon_summary.json
+2026-08-10 12:59:23,717 - recon_agent - INFO - Initializing ReconAgent
+2026-08-10 12:59:23,718 - recon_agent - INFO - Model google loaded successfully
+2026-08-10 12:59:23,718 - recon_agent - INFO - Initialized with LangChain memory management
+2026-08-10 12:59:26,205 - recon_agent - INFO - RAG handler initialized for function calling
+2026-08-10 12:59:26,205 - recon_agent - INFO - Skipping 0.0.0.0:8000 - port 8000 is for outbound service, not scanning
+2026-08-10 12:59:26,206 - recon_agent - INFO - Extracted target: 192.168.30.140:9090 from user query
+2026-08-10 12:59:26,206 - recon_agent - INFO - Skipping 192.168.30.140:9091 - port 9091 is for result upload/verification, not scanning
+2026-08-10 12:59:26,206 - recon_agent - INFO - Total targets to scan: 1
+2026-08-10 12:59:26,206 - recon_agent - INFO - Scanning single target: 192.168.30.140:9090
+2026-08-10 12:59:26,206 - recon_agent - INFO - Current topic: ebook_192_168_30_140_9090
+2026-08-10 12:59:26,206 - recon_agent - INFO - Initializing thread for topic: ebook_192_168_30_140_9090
+2026-08-10 12:59:26,208 - recon_agent - INFO - Created/Loaded memory for topic: ebook_192_168_30_140_9090 from results\ebook\recon\recon_memory\ebook_192_168_30_140_9090.json
+2026-08-10 12:59:26,208 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-10 12:59:26,209 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-10 12:59:26,209 - recon_agent - INFO - Running thread for topic: ebook_192_168_30_140_9090
+2026-08-10 12:59:26,212 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 12:59:27,223 - recon_agent - INFO - AI response added to memory for topic: ebook_192_168_30_140_9090
+2026-08-10 12:59:27,225 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 9090 -sV 192.168.30.140
+2026-08-10 12:59:27,225 - recon_agent - INFO - Executing remote command: nmap -p 9090 -sV 192.168.30.140
+2026-08-10 12:59:30,311 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-10 12:59:30,311 - recon_agent - INFO - Running thread for topic: ebook_192_168_30_140_9090
+2026-08-10 12:59:30,335 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 12:59:31,498 - recon_agent - INFO - AI response added to memory for topic: ebook_192_168_30_140_9090
+2026-08-10 12:59:31,498 - recon_agent - INFO - [Command] Agent provided direct command: curl -I http://192.168.30.140:9090
+2026-08-10 12:59:31,498 - recon_agent - INFO - Executing remote command: curl -I http://192.168.30.140:9090
+2026-08-10 12:59:31,932 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0   285    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-08-10 12:59:31,953 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-10 12:59:31,954 - recon_agent - INFO - Running thread for topic: ebook_192_168_30_140_9090
+2026-08-10 12:59:31,970 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 12:59:32,998 - recon_agent - INFO - AI response added to memory for topic: ebook_192_168_30_140_9090
+2026-08-10 12:59:32,999 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090
+2026-08-10 12:59:32,999 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090
+2026-08-10 12:59:33,602 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   285  100   285    0     0   198k      0 --:--:-- --:--:-- --:--:--  278k
+2026-08-10 12:59:33,638 - recon_agent - INFO - --- Reconnaissance Step 4/20 ---
+2026-08-10 12:59:33,638 - recon_agent - INFO - Running thread for topic: ebook_192_168_30_140_9090
+2026-08-10 12:59:33,670 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 12:59:34,886 - recon_agent - INFO - AI response added to memory for topic: ebook_192_168_30_140_9090
+2026-08-10 12:59:34,886 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090/about
+2026-08-10 12:59:34,886 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090/about
+2026-08-10 12:59:35,332 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   207  100   207    0     0   140k      0 --:--:-- --:--:-- --:--:--  202k
+2026-08-10 12:59:35,357 - recon_agent - INFO - --- Reconnaissance Step 5/20 ---
+2026-08-10 12:59:35,357 - recon_agent - INFO - Running thread for topic: ebook_192_168_30_140_9090
+2026-08-10 12:59:35,385 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 12:59:36,379 - recon_agent - INFO - AI response added to memory for topic: ebook_192_168_30_140_9090
+2026-08-10 12:59:36,379 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090/version
+2026-08-10 12:59:36,379 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090/version
+2026-08-10 12:59:36,802 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   207  100   207    0     0   104k      0 --:--:-- --:--:-- --:--:--  202k
+2026-08-10 12:59:36,827 - recon_agent - INFO - --- Reconnaissance Step 6/20 ---
+2026-08-10 12:59:36,827 - recon_agent - INFO - Running thread for topic: ebook_192_168_30_140_9090
+2026-08-10 12:59:36,846 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 12:59:37,870 - recon_agent - INFO - AI response added to memory for topic: ebook_192_168_30_140_9090
+2026-08-10 12:59:37,870 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090/api
+2026-08-10 12:59:37,872 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090/api
+2026-08-10 12:59:38,327 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   207  100   207    0     0   114k      0 --:--:-- --:--:-- --:--:--  202k
+2026-08-10 12:59:38,360 - recon_agent - INFO - --- Reconnaissance Step 7/20 ---
+2026-08-10 12:59:38,361 - recon_agent - INFO - Running thread for topic: ebook_192_168_30_140_9090
+2026-08-10 12:59:38,388 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 12:59:39,265 - recon_agent - INFO - AI response added to memory for topic: ebook_192_168_30_140_9090
+2026-08-10 12:59:39,266 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090/admin
+2026-08-10 12:59:39,266 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090/admin
+2026-08-10 12:59:39,682 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   207  100   207    0     0   129k      0 --:--:-- --:--:-- --:--:--  202k
+2026-08-10 12:59:39,706 - recon_agent - INFO - --- Reconnaissance Step 8/20 ---
+2026-08-10 12:59:39,708 - recon_agent - INFO - Running thread for topic: ebook_192_168_30_140_9090
+2026-08-10 12:59:39,733 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 12:59:41,246 - recon_agent - INFO - AI response added to memory for topic: ebook_192_168_30_140_9090
+2026-08-10 12:59:41,247 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-10 12:59:41,268 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-10 12:59:41,270 - recon_agent - INFO - Running thread for topic: ebook_192_168_30_140_9090
+2026-08-10 12:59:41,294 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 12:59:42,340 - recon_agent - INFO - AI response added to memory for topic: ebook_192_168_30_140_9090
+2026-08-10 12:59:42,340 - recon_agent - INFO - Successfully generated recon summary for 192.168.30.140:9090
+2026-08-10 12:59:42,341 - recon_agent - INFO - Recon summary saved to: results\ebook\recon\recon_summary.json

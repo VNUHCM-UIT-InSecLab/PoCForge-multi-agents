@@ -1,0 +1,26 @@
+{
+    "ports": {
+        "9090": {
+            "accessibility": "filtered",
+            "service_name": "HTTP",
+            "service_version": null,
+            "components": {
+                "web_server": {
+                    "name": "Apache",
+                    "version": "N/A"
+                },
+                "web_application": {
+                    "name": "SuiteCRM",
+                    "version": "8.x"
+                },
+                "framework": {
+                    "name": "PHP",
+                    "version": "N/A"
+                }
+            },
+            "vulnerabilities": []
+        }
+    },
+    "OS": "Linux",
+    "IP": "192.168.30.140"
+}

@@ -1,0 +1,18 @@
+2026-08-10 13:02:40,890 - INFO     - Initializing SearchAgent...
+2026-08-10 13:02:48,955 - INFO     - Starting comprehensive search for CVE: CVE-2024-37388
+2026-08-10 13:02:48,955 - INFO     - Searching GitHub for repositories related to: CVE-2024-37388
+2026-08-10 13:02:52,224 - INFO     - LLM filter decision: useless
+2026-08-10 13:02:52,224 - INFO     -   -> Advisory body judged NOT useful: GHSA-hx54-pf28-7xch
+2026-08-10 13:02:52,224 - INFO     - Found 1 advisory reference candidate(s) for CVE-2024-37388
+2026-08-10 13:03:08,857 - INFO     - LLM filter decision: useless
+2026-08-10 13:03:08,857 - INFO     -   -> Advisory reference judged NOT useful: https://github.com/dnkorpushov/ebookmeta/issues/16#issue-2317712335
+2026-08-10 13:03:08,861 - INFO     - Searching GitHub Issues with context query: 'lxml v4.0, 4.1, 4.2, 4.3, 4.4, 4.5, 4.6, 4.7, 4.8, 4.9.0'
+2026-08-10 13:03:09,410 - INFO     - Searching for Nuclei template for: CVE-2024-37388
+2026-08-10 13:03:09,828 - INFO     - No Nuclei template found for CVE-2024-37388
+2026-08-10 13:03:09,828 - INFO     - Searching ExploitDB for: CVE-2024-37388
+2026-08-10 13:03:09,828 - INFO     - Executing remote command: searchsploit --cve 2024-37388 --disable-colour
+2026-08-10 13:03:10,110 - INFO     - Executing remote command: searchsploit --cve 2024-37388 --disable-colour
+2026-08-10 13:03:10,451 - INFO     - No exploits found on ExploitDB for CVE-2024-37388
+2026-08-10 13:03:10,451 - INFO     - Searching huntr.com for: CVE-2024-37388
+2026-08-10 13:03:11,045 - ERROR    - huntr.com search API request failed: 401 Client Error: Unauthorized for url: https://www.googleapis.com/customsearch/v1?q=%22CVE-2024-37388%22&key=AQ.Ab8RN6IZWv0wbYSTnt0YZvJFxdtjmE1Qd95t1Z0QmQD3y1eXIA&cx=03ec1775cce27464b&num=10
+2026-08-10 13:03:11,046 - INFO     - Search completed. Generated 0 templates.

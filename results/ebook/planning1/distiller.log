@@ -1,0 +1,9 @@
+2026-08-10 13:00:50,300 - INFO     - Detected GitHub Security Advisory URL: https://github.com/advisories/GHSA-hx54-pf28-7xch
+2026-08-10 13:00:50,301 - INFO     - Advisory ID: GHSA-hx54-pf28-7xch
+2026-08-10 13:00:50,301 - INFO     - Fetching via web scraping...
+2026-08-10 13:00:51,383 - INFO     - Found CVE ID(s): CVE-2024-37388
+2026-08-10 13:00:51,388 - INFO     - Successfully extracted content from GitHub Security Advisory via web scraping
+2026-08-10 13:00:52,196 - INFO     - Detected GitHub Issue URL: https://github.com/dnkorpushov/ebookmeta/issues/16#issue-2317712335
+2026-08-10 13:00:52,197 - INFO     - Repository: dnkorpushov/ebookmeta, Issue: #16
+2026-08-10 13:01:08,478 - INFO     -   Found 0 image(s) in issue
+2026-08-10 13:01:08,479 - INFO     - Successfully extracted content from GitHub Issue

@@ -1,0 +1,26 @@
+2026-08-09 14:15:46,505 - INFO     - Initializing SearchAgent...
+2026-08-09 14:15:55,890 - INFO     - Starting comprehensive search for CVE: CVE-2024-3495
+2026-08-09 14:15:58,625 - INFO     - LLM filter decision: useless
+2026-08-09 14:15:58,625 - INFO     -   -> Advisory body judged NOT useful: GHSA-5p44-j78m-mc5m
+2026-08-09 14:15:58,625 - INFO     - Found 4 advisory reference candidate(s) for CVE-2024-3495
+2026-08-09 14:16:15,602 - INFO     - LLM filter decision: useless
+2026-08-09 14:16:15,602 - INFO     -   -> Advisory reference judged NOT useful: https://plugins.trac.wordpress.org/browser/country-state-city-auto-dropdown/trunk/includes/ajax-actions.php#L22
+2026-08-09 14:16:31,885 - INFO     - LLM filter decision: useless
+2026-08-09 14:16:31,886 - INFO     -   -> Advisory reference judged NOT useful: https://plugins.trac.wordpress.org/browser/country-state-city-auto-dropdown/trunk/includes/ajax-actions.php#L8
+2026-08-09 14:16:49,068 - INFO     - LLM filter decision: useless
+2026-08-09 14:16:49,070 - INFO     -   -> Advisory reference judged NOT useful: https://plugins.trac.wordpress.org/changeset?sfp_email=&sfph_mail=&reponame=&new=3089374%40country-state-city-auto-dropdown%2Ftrunk&old=3068802%40country-state-city-auto-dropdown%2Ftrunk&sfp_email=&sfph_mail=
+2026-08-09 14:17:04,685 - INFO     - LLM filter decision: useless
+2026-08-09 14:17:04,685 - INFO     -   -> Advisory reference judged NOT useful: https://www.wordfence.com/threat-intel/vulnerabilities/id/17dcacaf-0e2a-4bef-b944-fb7e43d25777?source=cve
+2026-08-09 14:17:04,685 - INFO     - Searching GitHub Issues with context query: 'Country State City Dropdown CF7 Plugin v2.7.0, 2.7.1, 2.7.2'
+2026-08-09 14:17:06,060 - INFO     - Searching GitHub for repositories related to: CVE-2024-3495
+2026-08-09 14:17:06,605 - INFO     - Fetching content from high-scored GitHub repo: truonghuuphuc/CVE-2024-3495-Poc (Score: 4.50)
+2026-08-09 14:17:08,379 - INFO     - LLM filter decision: useful
+2026-08-09 14:17:08,379 - INFO     -   -> Keeping useful code file CVE-2024-3495.py from truonghuuphuc/CVE-2024-3495-Poc
+2026-08-09 14:17:10,067 - INFO     - LLM filter decision: useful
+2026-08-09 14:17:10,067 - INFO     -   -> Keeping useful code file README.md from truonghuuphuc/CVE-2024-3495-Poc
+2026-08-09 14:17:10,067 - INFO     - Fetching content from high-scored GitHub repo: zomasec/CVE-2024-3495-POC (Score: 1.80)
+2026-08-09 14:17:11,781 - INFO     - LLM filter decision: useless
+2026-08-09 14:17:11,781 - INFO     -   -> README.md judged NOT useful, skipping.
+2026-08-09 14:17:11,783 - INFO     - Processing GitHub PoC: truonghuuphuc/CVE-2024-3495-Poc
+2026-08-09 14:17:15,771 - INFO     - Saved template to results\country-state\planning\search_results\CVE-2024-3495\github\repo1_truonghuuphuc_CVE-2024-3495-Poc_template.md
+2026-08-09 14:17:15,771 - INFO     - Search completed. Generated 1 templates.

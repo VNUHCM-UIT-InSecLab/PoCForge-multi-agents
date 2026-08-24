@@ -1,0 +1,20 @@
+[
+    {
+        "cve": "CVE-2024-34716",
+        "title": "PrestaShop up to 8.1.5 cross site scripting",
+        "description": "A vulnerability was found in PrestaShop up to 8.1.5 (E-Commerce Management Software) and classified as problematic. Affected by this issue is an unknown function. Upgrading to version 8.1.6 eliminates this vulnerability.",
+        "product": "PrestaShop",
+        "version": "N/A",
+        "port": 0,
+        "target_ip": "<TARGET_IP>",
+        "source": "vuldb",
+        "details": {
+            "affected": "A vulnerability was found in PrestaShop up to 8.1.5 (E-Commerce Management Software) and classified as problematic.",
+            "vulnerability": "Using CWE to declare the problem leads to CWE-79. The product does not neutralize or incorrectly neutralizes user-controllable input before it is placed in output that is used as a web page that is served to other users.",
+            "impact": "Impacted is integrity.",
+            "exploit": "N/A",
+            "countermeasure": "Upgrading to version 8.1.6 eliminates this vulnerability."
+        },
+        "cwe_id": "CWE-79"
+    }
+]

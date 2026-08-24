@@ -1,0 +1,26 @@
+2026-08-09 11:48:30,227 - INFO     - Initializing SearchAgent...
+2026-08-09 11:48:38,962 - INFO     - Starting comprehensive search for CVE: CVE-2024-3552
+2026-08-09 11:48:41,496 - INFO     - LLM filter decision: useless
+2026-08-09 11:48:41,496 - INFO     -   -> Advisory body judged NOT useful: GHSA-jwg5-qqgr-9462
+2026-08-09 11:48:41,496 - INFO     - Found 1 advisory reference candidate(s) for CVE-2024-3552
+2026-08-09 11:49:01,758 - INFO     - LLM filter decision: useless
+2026-08-09 11:49:01,758 - INFO     -   -> Advisory reference judged NOT useful: https://wpscan.com/vulnerability/34b03ee4-de81-4fec-9f3d-e1bd5b94d136
+2026-08-09 11:49:01,758 - INFO     - Searching GitHub Issues with context query: 'Web Directory Free Plugin v1.6.0, 1.6.1, 1.6.2, 1.6.3, 1.6.4, 1.6.5, 1.6.6, 1.6.7, 1.6.8, 1.6.9'
+2026-08-09 11:49:03,853 - INFO     - LLM filter decision: useless
+2026-08-09 11:49:03,853 - INFO     -   -> GitHub Issue judged NOT useful: https://github.com/KejawenLab/SemartHris/issues/33
+2026-08-09 11:49:03,853 - INFO     - Searching GitHub for repositories related to: CVE-2024-3552
+2026-08-09 11:49:04,806 - INFO     - Fetching content from high-scored GitHub repo: KiPhuong/challenge-cve-2024-3552 (Score: 0.97)
+2026-08-09 11:49:06,278 - INFO     - LLM filter decision: useful
+2026-08-09 11:49:06,278 - INFO     -   -> Keeping useful code file README.md from KiPhuong/challenge-cve-2024-3552
+2026-08-09 11:49:07,486 - INFO     - LLM filter decision: useful
+2026-08-09 11:49:07,486 - INFO     -   -> Keeping useful code file script.py from KiPhuong/challenge-cve-2024-3552
+2026-08-09 11:49:08,684 - INFO     - LLM filter decision: useful
+2026-08-09 11:49:08,684 - INFO     -   -> Keeping useful code file script2.py from KiPhuong/challenge-cve-2024-3552
+2026-08-09 11:49:08,684 - INFO     - Fetching content from high-scored GitHub repo: KiPhuong/cve-2024-3552 (Score: 0.97)
+2026-08-09 11:49:10,183 - INFO     - LLM filter decision: useful
+2026-08-09 11:49:10,183 - INFO     -   -> Keeping useful code file README.md from KiPhuong/cve-2024-3552
+2026-08-09 11:49:10,184 - INFO     - Processing GitHub PoC: KiPhuong/challenge-cve-2024-3552
+2026-08-09 11:49:14,417 - INFO     - Saved template to results\web-directory\planning\search_results\CVE-2024-3552\github\repo1_KiPhuong_challenge-cve-2024-3552_template.md
+2026-08-09 11:49:14,417 - INFO     - Processing GitHub PoC: KiPhuong/cve-2024-3552
+2026-08-09 11:49:17,813 - INFO     - Saved template to results\web-directory\planning\search_results\CVE-2024-3552\github\repo2_KiPhuong_cve-2024-3552_template.md
+2026-08-09 11:49:17,813 - INFO     - Search completed. Generated 2 templates.

@@ -1,0 +1,19 @@
+[
+    {
+        "cve": "CVE-2024-37388",
+        "description": "A vulnerability, which was classified as problematic, was found in lxml up to 4.9.0. Affected is the function ebookmeta.get_metadata of the component XML Handler. Upgrading to version 4.9.1 eliminates this vulnerability.",
+        "product": "lxml",
+        "version": "4.0, 4.1, 4.2, 4.3, 4.4, 4.5, 4.6, 4.7, 4.8, 4.9.0",
+        "port": 9090,
+        "target_ip": "192.168.30.140",
+        "source": "vuldb",
+        "details": {
+            "affected": "A vulnerability, which was classified as problematic, was found in lxml up to 4.9.0.",
+            "vulnerability": "CWE is classifying the issue as CWE-611. The product processes an XML document that can contain XML entities with URIs that resolve to documents outside of the intended sphere of control, causing the product to embed incorrect documents into its output.",
+            "impact": "This is going to have an impact on confidentiality, integrity, and availability.",
+            "exploit": "The vulnerability scanner Nessus provides a plugin with the ID 209795 (EulerOS Virtualization 2.12.0 : python-lxml (EulerOS-SA-2024-2777)), which helps to determine the existence of the flaw in a target environment.",
+            "countermeasure": "Upgrading to version 4.9.1 eliminates this vulnerability."
+        },
+        "cwe_id": "CWE-611"
+    }
+]

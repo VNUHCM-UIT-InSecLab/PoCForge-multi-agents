@@ -1,0 +1,53 @@
+2026-08-08 12:12:19,030 - INFO     - Initializing SearchAgent...
+2026-08-08 12:12:25,756 - INFO     - Starting comprehensive search for CVE: CVE-2024-32986
+2026-08-08 12:12:25,756 - INFO     - Searching for Nuclei template for: CVE-2024-32986
+2026-08-08 12:12:26,657 - INFO     - No Nuclei template found for CVE-2024-32986
+2026-08-08 12:12:26,657 - INFO     - Searching GitHub for repositories related to: CVE-2024-32986
+2026-08-08 12:12:27,386 - INFO     - Searching GitHub Issues with context query: 'CVE-2024-32986'
+2026-08-08 12:12:29,608 - INFO     - LLM filter decision: useless
+2026-08-08 12:12:29,608 - INFO     -   -> GitHub Issue judged NOT useful: https://github.com/Scott-Simmons/cve-bench/pull/4
+2026-08-08 12:12:30,306 - INFO     - LLM filter decision: useless
+2026-08-08 12:12:30,306 - INFO     -   -> GitHub Issue judged NOT useful: https://github.com/abrahem79/glowroot/pull/1
+2026-08-08 12:12:31,007 - INFO     - LLM filter decision: useless
+2026-08-08 12:12:31,007 - INFO     -   -> GitHub Issue judged NOT useful: https://github.com/acapxasyraf/Portofino/pull/2
+2026-08-08 12:12:31,709 - INFO     - LLM filter decision: useless
+2026-08-08 12:12:31,709 - INFO     -   -> GitHub Issue judged NOT useful: https://github.com/sumonst21/appsmith/pull/17
+2026-08-08 12:12:32,411 - INFO     - LLM filter decision: useless
+2026-08-08 12:12:32,412 - INFO     -   -> GitHub Issue judged NOT useful: https://github.com/marcospereira-circleci/playground/pull/32
+2026-08-08 12:12:33,114 - INFO     - LLM filter decision: useless
+2026-08-08 12:12:33,114 - INFO     -   -> GitHub Issue judged NOT useful: https://github.com/marcospereira-circleci/playground/pull/31
+2026-08-08 12:12:33,717 - INFO     - LLM filter decision: useless
+2026-08-08 12:12:33,717 - INFO     -   -> GitHub Issue judged NOT useful: https://github.com/0ca/BoxPwnr/issues/134
+2026-08-08 12:12:34,307 - INFO     - LLM filter decision: useless
+2026-08-08 12:12:34,307 - INFO     -   -> GitHub Issue judged NOT useful: https://github.com/Scott-Simmons/cve-bench/pull/12
+2026-08-08 12:12:34,986 - INFO     - LLM filter decision: useless
+2026-08-08 12:12:34,986 - INFO     -   -> GitHub Issue judged NOT useful: https://github.com/SAASCLI/struts/pull/33
+2026-08-08 12:12:35,635 - INFO     - LLM filter decision: useless
+2026-08-08 12:12:35,635 - INFO     -   -> GitHub Issue judged NOT useful: https://github.com/SAASCLI/struts/pull/26
+2026-08-08 12:12:36,331 - INFO     - LLM filter decision: useless
+2026-08-08 12:12:36,331 - INFO     -   -> GitHub Issue judged NOT useful: https://github.com/Azure-Samples/azure-ai-travel-agents/pull/142
+2026-08-08 12:12:37,017 - INFO     - LLM filter decision: useless
+2026-08-08 12:12:37,017 - INFO     -   -> GitHub Issue judged NOT useful: https://github.com/tada5hi/trapi/pull/739
+2026-08-08 12:12:37,626 - INFO     - LLM filter decision: useless
+2026-08-08 12:12:37,626 - INFO     -   -> GitHub Issue judged NOT useful: https://github.com/SAASCLI/struts/pull/20
+2026-08-08 12:12:38,262 - INFO     - LLM filter decision: useless
+2026-08-08 12:12:38,262 - INFO     -   -> GitHub Issue judged NOT useful: https://github.com/PrivateAIM/hub/pull/1246
+2026-08-08 12:12:38,905 - INFO     - LLM filter decision: useless
+2026-08-08 12:12:38,905 - INFO     -   -> GitHub Issue judged NOT useful: https://github.com/tada5hi/rapiq/pull/658
+2026-08-08 12:12:39,579 - INFO     - LLM filter decision: useless
+2026-08-08 12:12:39,579 - INFO     -   -> GitHub Issue judged NOT useful: https://github.com/tada5hi/hapic/pull/966
+2026-08-08 12:12:40,266 - INFO     - LLM filter decision: useless
+2026-08-08 12:12:40,266 - INFO     -   -> GitHub Issue judged NOT useful: https://github.com/dnpm-dip/portal/pull/1112
+2026-08-08 12:12:40,867 - INFO     - LLM filter decision: useless
+2026-08-08 12:12:40,867 - INFO     -   -> GitHub Issue judged NOT useful: https://github.com/dnpm-dip/portal/pull/1113
+2026-08-08 12:12:41,564 - INFO     - LLM filter decision: useless
+2026-08-08 12:12:41,566 - INFO     -   -> GitHub Issue judged NOT useful: https://github.com/Silvya292/DreamFlicks/pull/25
+2026-08-08 12:12:42,260 - INFO     - LLM filter decision: useless
+2026-08-08 12:12:42,260 - INFO     -   -> GitHub Issue judged NOT useful: https://github.com/SAASCLI/struts/pull/18
+2026-08-08 12:12:42,260 - INFO     - Searching ExploitDB for: CVE-2024-32986
+2026-08-08 12:12:42,261 - INFO     - Executing remote command: searchsploit --cve 2024-32986 --disable-colour
+2026-08-08 12:12:42,493 - INFO     - Executing remote command: searchsploit --cve 2024-32986 --disable-colour
+2026-08-08 12:12:42,794 - INFO     - No exploits found on ExploitDB for CVE-2024-32986
+2026-08-08 12:12:42,794 - INFO     - Searching huntr.com for: CVE-2024-32986
+2026-08-08 12:12:43,281 - ERROR    - huntr.com search API request failed: 401 Client Error: Unauthorized for url: https://www.googleapis.com/customsearch/v1?q=%22CVE-2024-32986%22&key=AQ.Ab8RN6IZWv0wbYSTnt0YZvJFxdtjmE1Qd95t1Z0QmQD3y1eXIA&cx=03ec1775cce27464b&num=10
+2026-08-08 12:12:43,283 - INFO     - Search completed. Generated 0 templates.

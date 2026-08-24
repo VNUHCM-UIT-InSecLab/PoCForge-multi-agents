@@ -1,0 +1,26 @@
+{
+    "ports": {
+        "9090": {
+            "accessibility": "open",
+            "service_name": "HTTP",
+            "service_version": null,
+            "components": {
+                "web_server": {
+                    "name": "Monkey httpd",
+                    "version": "1.7.0"
+                },
+                "web_application": {
+                    "name": "Fluent Bit",
+                    "version": "2.0.9"
+                },
+                "framework": {
+                    "name": "N/A",
+                    "version": "N/A"
+                }
+            },
+            "vulnerabilities": []
+        }
+    },
+    "OS": "Linux",
+    "IP": "192.168.30.140"
+}

@@ -1,0 +1,57 @@
+2026-08-09 22:19:09,290 - INFO     - Initializing SearchAgent...
+2026-08-09 22:19:18,401 - INFO     - Starting comprehensive search for CVE: CVE-2024-2771
+2026-08-09 22:19:21,440 - INFO     - LLM filter decision: useless
+2026-08-09 22:19:21,441 - INFO     -   -> Advisory body judged NOT useful: GHSA-q774-r932-hjpq
+2026-08-09 22:19:21,441 - INFO     - Found 2 advisory reference candidate(s) for CVE-2024-2771
+2026-08-09 22:19:37,304 - INFO     - LLM filter decision: useless
+2026-08-09 22:19:37,304 - INFO     -   -> Advisory reference judged NOT useful: https://plugins.trac.wordpress.org/changeset/3088078/fluentform/trunk/app/Http/Policies/RoleManagerPolicy.php
+2026-08-09 22:19:53,980 - INFO     - LLM filter decision: useless
+2026-08-09 22:19:53,980 - INFO     -   -> Advisory reference judged NOT useful: https://www.wordfence.com/threat-intel/vulnerabilities/id/071195d6-3452-4241-a8d3-92efc84e4850?source=cve
+2026-08-09 22:19:53,980 - INFO     - Searching GitHub Issues with context query: 'Contact Form Plugin vN/A'
+2026-08-09 22:19:56,249 - INFO     - LLM filter decision: useless
+2026-08-09 22:19:56,249 - INFO     -   -> GitHub Issue judged NOT useful: https://github.com/yasglobal/permalinks-customizer/issues/20
+2026-08-09 22:19:57,036 - INFO     - LLM filter decision: useless
+2026-08-09 22:19:57,036 - INFO     -   -> GitHub Issue judged NOT useful: https://github.com/AssigmentGD2/Tenprojecj/issues/1
+2026-08-09 22:19:58,008 - INFO     - LLM filter decision: useless
+2026-08-09 22:19:58,008 - INFO     -   -> GitHub Issue judged NOT useful: https://github.com/lndnbrr/VN-Home-Health-Care/pull/6
+2026-08-09 22:19:58,888 - INFO     - LLM filter decision: useless
+2026-08-09 22:19:58,888 - INFO     -   -> GitHub Issue judged NOT useful: https://github.com/jellyfin/jellyfin/issues/8201
+2026-08-09 22:19:59,683 - INFO     - LLM filter decision: useless
+2026-08-09 22:19:59,684 - INFO     -   -> GitHub Issue judged NOT useful: https://github.com/joomlagerman/joomla/issues/3797
+2026-08-09 22:20:00,393 - INFO     - LLM filter decision: useless
+2026-08-09 22:20:00,393 - INFO     -   -> GitHub Issue judged NOT useful: https://github.com/JoomlaPolska/jezyk-J4/issues/970
+2026-08-09 22:20:01,278 - INFO     - LLM filter decision: useless
+2026-08-09 22:20:01,278 - INFO     -   -> GitHub Issue judged NOT useful: https://github.com/dxpr/rl/issues/38
+2026-08-09 22:20:02,160 - INFO     - LLM filter decision: useless
+2026-08-09 22:20:02,161 - INFO     -   -> GitHub Issue judged NOT useful: https://github.com/hoanganh-kevz/StudentManagement/issues/5
+2026-08-09 22:20:03,038 - INFO     - LLM filter decision: useless
+2026-08-09 22:20:03,038 - INFO     -   -> GitHub Issue judged NOT useful: https://github.com/godotengine/godot-visual-script/issues/27
+2026-08-09 22:20:03,831 - INFO     - LLM filter decision: useless
+2026-08-09 22:20:03,831 - INFO     -   -> GitHub Issue judged NOT useful: https://github.com/dont-wait/JobGo/pull/70
+2026-08-09 22:20:04,802 - INFO     - LLM filter decision: useless
+2026-08-09 22:20:04,803 - INFO     -   -> GitHub Issue judged NOT useful: https://github.com/renpy/vscode-language-renpy/issues/114
+2026-08-09 22:20:05,603 - INFO     - LLM filter decision: useless
+2026-08-09 22:20:05,603 - INFO     -   -> GitHub Issue judged NOT useful: https://github.com/holochain/pulumi-network-services/pull/3
+2026-08-09 22:20:06,301 - INFO     - LLM filter decision: 
+2026-08-09 22:20:06,301 - INFO     -   -> GitHub Issue judged NOT useful: https://github.com/lonsty/xvideos-dl/issues/127
+2026-08-09 22:20:07,189 - INFO     - LLM filter decision: useless
+2026-08-09 22:20:07,189 - INFO     -   -> GitHub Issue judged NOT useful: https://github.com/neuropoly/data-management/issues/77
+2026-08-09 22:20:08,078 - INFO     - LLM filter decision: useless
+2026-08-09 22:20:08,078 - INFO     -   -> GitHub Issue judged NOT useful: https://github.com/jasonacox/Powerwall-Dashboard/issues/779
+2026-08-09 22:20:08,952 - INFO     - LLM filter decision: useless
+2026-08-09 22:20:08,952 - INFO     -   -> GitHub Issue judged NOT useful: https://github.com/intro-skipper/intro-skipper/pull/727
+2026-08-09 22:20:09,830 - INFO     - LLM filter decision: useless
+2026-08-09 22:20:09,831 - INFO     -   -> GitHub Issue judged NOT useful: https://github.com/zoq/arxiv-updates/issues/573
+2026-08-09 22:20:10,627 - INFO     - LLM filter decision: useless
+2026-08-09 22:20:10,627 - INFO     -   -> GitHub Issue judged NOT useful: https://github.com/tutur3u/platform/pull/4958
+2026-08-09 22:20:11,500 - INFO     - LLM filter decision: useless
+2026-08-09 22:20:11,500 - INFO     -   -> GitHub Issue judged NOT useful: https://github.com/ContextualWisdomLab/mightyETL/pull/88
+2026-08-09 22:20:12,384 - INFO     - LLM filter decision: useless
+2026-08-09 22:20:12,384 - INFO     -   -> GitHub Issue judged NOT useful: https://github.com/hbvg234/jnmt.vn/pull/1
+2026-08-09 22:20:12,385 - INFO     - Searching GitHub for repositories related to: CVE-2024-2771
+2026-08-09 22:20:12,883 - INFO     - Fetching content from high-scored GitHub repo: whale93/CVE-2024-2771-PoC (Score: 0.97)
+2026-08-09 22:20:14,498 - INFO     - LLM filter decision: useful
+2026-08-09 22:20:14,499 - INFO     -   -> Keeping useful code file README.md from whale93/CVE-2024-2771-PoC
+2026-08-09 22:20:14,500 - INFO     - Processing GitHub PoC: whale93/CVE-2024-2771-PoC
+2026-08-09 22:20:18,339 - INFO     - Saved template to results\fluentform\planning\search_results\CVE-2024-2771\github\repo1_whale93_CVE-2024-2771-PoC_template.md
+2026-08-09 22:20:18,339 - INFO     - Search completed. Generated 1 templates.

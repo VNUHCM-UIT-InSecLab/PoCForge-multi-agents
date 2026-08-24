@@ -1,0 +1,19 @@
+[
+    {
+        "cve": "CVE-2024-4701",
+        "description": "A vulnerability was found in genie web. It has been classified as critical. This affects some unknown functionality of the component File Upload. Upgrading to version 4.3.18 eliminates this vulnerability.",
+        "product": "web",
+        "version": "N/A",
+        "port": 9090,
+        "target_ip": "192.168.30.140",
+        "source": "vuldb",
+        "details": {
+            "affected": "A vulnerability was found in genie web. It has been classified as critical.",
+            "vulnerability": "CWE is classifying the issue as CWE-22. The product uses external input to construct a pathname that is intended to identify a file or directory that is located underneath a restricted parent directory, but the product does not properly neutralize special elements within the pathname that can cause the pathname to resolve to a location that is outside of the restricted directory.",
+            "impact": "This is going to have an impact on confidentiality, integrity, and availability.",
+            "exploit": "N/A",
+            "countermeasure": "Upgrading to version 4.3.18 eliminates this vulnerability."
+        },
+        "cwe_id": "CWE-22"
+    }
+]

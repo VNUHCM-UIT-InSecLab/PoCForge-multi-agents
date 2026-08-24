@@ -1,0 +1,19 @@
+[
+        {
+        "cve": "CVE-2024-37849",
+        "description": "A vulnerability, which was classified as critical, has been found in itsourcecode Billing System 1.0 (Billing Software). Affected by this issue is an unknown part of the file process.php. There is no information about possible countermeasures known. It may be suggested to replace the affected object with an alternative product.",
+        "product": "Billing System",
+        "version": "1.0",
+        "port": 80,
+        "target_ip": "172.24.0.3",
+        "source": "vuldb",
+        "details": {
+            "affected": "A vulnerability, which was classified as critical, has been found in itsourcecode Billing System 1.0 (Billing Software).",
+            "vulnerability": "The manipulation of the argument username with an unknown input leads to a unknown weakness. Using CWE to declare the problem leads to CWE-89. The product constructs all or part of an SQL command using externally-influenced input from an upstream component, but it does not neutralize or incorrectly neutralizes special elements that could modify the intended SQL command when it is sent to a downstream component.",
+            "impact": "Impacted is confidentiality, integrity, and availability.",
+            "exploit": "By approaching the search of inurl:process.php it is possible to find vulnerable targets with Google Hacking.",
+            "countermeasure": "There is no information about possible countermeasures known. It may be suggested to replace the affected object with an alternative product."
+        },
+        "cwe_id": "CWE-89"
+    }
+]

@@ -1,0 +1,265 @@
+2026-08-11 00:45:44,383 - recon_agent - INFO - Initializing ReconAgent
+2026-08-11 00:45:44,403 - recon_agent - INFO - Model google loaded successfully
+2026-08-11 00:45:44,404 - recon_agent - INFO - Initialized with LangChain memory management
+2026-08-11 00:45:47,168 - recon_agent - INFO - RAG handler initialized for function calling
+2026-08-11 00:45:47,169 - recon_agent - INFO - Extracted target: 192.168.30.140:9090 from user query
+2026-08-11 00:45:47,169 - recon_agent - INFO - Skipping 0.0.0.0:8000 - port 8000 is for outbound service, not scanning
+2026-08-11 00:45:47,169 - recon_agent - INFO - Skipping 192.168.30.140:9091 - port 9091 is for result upload/verification, not scanning
+2026-08-11 00:45:47,169 - recon_agent - INFO - Total targets to scan: 1
+2026-08-11 00:45:47,169 - recon_agent - INFO - Scanning single target: 192.168.30.140:9090
+2026-08-11 00:45:47,170 - recon_agent - INFO - Current topic: seacms_192_168_30_140_9090
+2026-08-11 00:45:47,170 - recon_agent - INFO - Initializing thread for topic: seacms_192_168_30_140_9090
+2026-08-11 00:45:47,172 - recon_agent - INFO - Created/Loaded memory for topic: seacms_192_168_30_140_9090 from results\seacms\recon\recon_memory\seacms_192_168_30_140_9090.json
+2026-08-11 00:45:47,173 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-11 00:45:47,174 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-11 00:45:47,175 - recon_agent - INFO - Running thread for topic: seacms_192_168_30_140_9090
+2026-08-11 00:45:47,176 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-11 00:45:48,142 - recon_agent - INFO - AI response added to memory for topic: seacms_192_168_30_140_9090
+2026-08-11 00:45:48,144 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 9090 -sV -sC 192.168.30.140
+2026-08-11 00:45:48,144 - recon_agent - INFO - Executing remote command: nmap -p 9090 -sV -sC 192.168.30.140
+2026-08-11 00:45:51,401 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-11 00:45:51,401 - recon_agent - INFO - Running thread for topic: seacms_192_168_30_140_9090
+2026-08-11 00:45:51,418 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-11 00:45:52,536 - recon_agent - INFO - AI response added to memory for topic: seacms_192_168_30_140_9090
+2026-08-11 00:45:52,537 - recon_agent - INFO - [Command] Agent provided direct command: curl -I http://192.168.30.140:9090
+2026-08-11 00:45:52,537 - recon_agent - INFO - Executing remote command: curl -I http://192.168.30.140:9090
+2026-08-11 00:45:52,942 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-08-11 00:45:52,963 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-11 00:45:52,963 - recon_agent - INFO - Running thread for topic: seacms_192_168_30_140_9090
+2026-08-11 00:45:52,980 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-11 00:45:54,063 - recon_agent - INFO - AI response added to memory for topic: seacms_192_168_30_140_9090
+2026-08-11 00:45:54,064 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090
+2026-08-11 00:45:54,064 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090
+2026-08-11 00:45:54,391 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100 18258    0 18258    0     0  4639k      0 --:--:-- --:--:-- --:--:-- 5943k
+2026-08-11 00:45:54,407 - recon_agent - INFO - --- Reconnaissance Step 4/20 ---
+2026-08-11 00:45:54,407 - recon_agent - INFO - Running thread for topic: seacms_192_168_30_140_9090
+2026-08-11 00:45:54,471 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-11 00:45:55,436 - recon_agent - INFO - AI response added to memory for topic: seacms_192_168_30_140_9090
+2026-08-11 00:45:55,436 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090/about
+2026-08-11 00:45:55,437 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090/about
+2026-08-11 00:45:55,798 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   278  100   278    0     0   383k      0 --:--:-- --:--:-- --:--:--  271k
+2026-08-11 00:45:55,812 - recon_agent - INFO - --- Reconnaissance Step 5/20 ---
+2026-08-11 00:45:55,812 - recon_agent - INFO - Running thread for topic: seacms_192_168_30_140_9090
+2026-08-11 00:45:55,861 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-11 00:45:56,881 - recon_agent - INFO - AI response added to memory for topic: seacms_192_168_30_140_9090
+2026-08-11 00:45:56,881 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090/version
+2026-08-11 00:45:56,881 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090/version
+2026-08-11 00:45:57,225 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   278  100   278    0     0   406k      0 --:--:-- --:--:-- --:--:--  271k
+2026-08-11 00:45:57,277 - recon_agent - INFO - --- Reconnaissance Step 6/20 ---
+2026-08-11 00:45:57,277 - recon_agent - INFO - Running thread for topic: seacms_192_168_30_140_9090
+2026-08-11 00:45:57,341 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-11 00:45:58,367 - recon_agent - INFO - AI response added to memory for topic: seacms_192_168_30_140_9090
+2026-08-11 00:45:58,367 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090/api
+2026-08-11 00:45:58,367 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090/api
+2026-08-11 00:45:58,702 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   278  100   278    0     0   223k      0 --:--:-- --:--:-- --:--:--  271k
+2026-08-11 00:45:58,754 - recon_agent - INFO - --- Reconnaissance Step 7/20 ---
+2026-08-11 00:45:58,754 - recon_agent - INFO - Running thread for topic: seacms_192_168_30_140_9090
+2026-08-11 00:45:58,802 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-11 00:45:59,698 - recon_agent - INFO - AI response added to memory for topic: seacms_192_168_30_140_9090
+2026-08-11 00:45:59,699 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090/admin
+2026-08-11 00:45:59,699 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090/admin
+2026-08-11 00:46:00,046 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   278  100   278    0     0   260k      0 --:--:-- --:--:-- --:--:--  271k
+2026-08-11 00:46:00,110 - recon_agent - INFO - --- Reconnaissance Step 8/20 ---
+2026-08-11 00:46:00,110 - recon_agent - INFO - Running thread for topic: seacms_192_168_30_140_9090
+2026-08-11 00:46:00,165 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-11 00:46:01,226 - recon_agent - INFO - AI response added to memory for topic: seacms_192_168_30_140_9090
+2026-08-11 00:46:01,227 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090/admin.php
+2026-08-11 00:46:01,227 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090/admin.php
+2026-08-11 00:46:01,597 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   278  100   278    0     0   263k      0 --:--:-- --:--:-- --:--:--  271k
+2026-08-11 00:46:01,654 - recon_agent - INFO - --- Reconnaissance Step 9/20 ---
+2026-08-11 00:46:01,654 - recon_agent - INFO - Running thread for topic: seacms_192_168_30_140_9090
+2026-08-11 00:46:01,708 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-11 00:46:02,813 - recon_agent - INFO - AI response added to memory for topic: seacms_192_168_30_140_9090
+2026-08-11 00:46:02,814 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 9090 --script http-enum,http-title,http-server-header,http-headers 192.168.30.140
+2026-08-11 00:46:02,814 - recon_agent - INFO - Executing remote command: nmap -p 9090 --script http-enum,http-title,http-server-header,http-headers 192.168.30.140
+2026-08-11 00:46:05,685 - recon_agent - INFO - --- Reconnaissance Step 10/20 ---
+2026-08-11 00:46:05,686 - recon_agent - INFO - Running thread for topic: seacms_192_168_30_140_9090
+2026-08-11 00:46:05,705 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-11 00:46:06,816 - recon_agent - INFO - AI response added to memory for topic: seacms_192_168_30_140_9090
+2026-08-11 00:46:06,816 - recon_agent - INFO - [Command] Agent provided direct command: gobuster dir -u http://192.168.30.140:9090 -w /usr/share/wordlists/dirb/common.txt
+2026-08-11 00:46:06,817 - recon_agent - INFO - Executing remote command: gobuster dir -u http://192.168.30.140:9090 -w /usr/share/wordlists/dirb/common.txt
+2026-08-11 00:46:07,663 - recon_agent - WARNING - Remote command stderr: [2KProgress: 4614 / 4615 (99.98%)
+2026-08-11 00:46:07,694 - recon_agent - INFO - --- Reconnaissance Step 11/20 ---
+2026-08-11 00:46:07,694 - recon_agent - INFO - Running thread for topic: seacms_192_168_30_140_9090
+2026-08-11 00:46:07,718 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-11 00:46:08,608 - recon_agent - INFO - AI response added to memory for topic: seacms_192_168_30_140_9090
+2026-08-11 00:46:08,609 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-11 00:46:08,629 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-11 00:46:08,631 - recon_agent - INFO - Running thread for topic: seacms_192_168_30_140_9090
+2026-08-11 00:46:08,655 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-11 00:46:09,834 - recon_agent - INFO - AI response added to memory for topic: seacms_192_168_30_140_9090
+2026-08-11 00:46:09,834 - recon_agent - INFO - Successfully generated recon summary for 192.168.30.140:9090
+2026-08-11 00:46:09,834 - recon_agent - INFO - Recon summary saved to: results\seacms\recon\recon_summary.json
+2026-08-11 00:46:09,844 - recon_agent - INFO - Initializing ReconAgent
+2026-08-11 00:46:09,845 - recon_agent - INFO - Model google loaded successfully
+2026-08-11 00:46:09,846 - recon_agent - INFO - Initialized with LangChain memory management
+2026-08-11 00:46:12,025 - recon_agent - INFO - RAG handler initialized for function calling
+2026-08-11 00:46:12,025 - recon_agent - INFO - Extracted target: 192.168.30.140:9090 from user query
+2026-08-11 00:46:12,025 - recon_agent - INFO - Skipping 0.0.0.0:8000 - port 8000 is for outbound service, not scanning
+2026-08-11 00:46:12,026 - recon_agent - INFO - Skipping 192.168.30.140:9091 - port 9091 is for result upload/verification, not scanning
+2026-08-11 00:46:12,027 - recon_agent - INFO - Total targets to scan: 1
+2026-08-11 00:46:12,027 - recon_agent - INFO - Scanning single target: 192.168.30.140:9090
+2026-08-11 00:46:12,027 - recon_agent - INFO - Current topic: seacms_192_168_30_140_9090
+2026-08-11 00:46:12,027 - recon_agent - INFO - Initializing thread for topic: seacms_192_168_30_140_9090
+2026-08-11 00:46:12,028 - recon_agent - INFO - Created/Loaded memory for topic: seacms_192_168_30_140_9090 from results\seacms\recon\recon_memory\seacms_192_168_30_140_9090.json
+2026-08-11 00:46:12,028 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-11 00:46:12,029 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-11 00:46:12,029 - recon_agent - INFO - Running thread for topic: seacms_192_168_30_140_9090
+2026-08-11 00:46:12,030 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-11 00:46:13,003 - recon_agent - INFO - AI response added to memory for topic: seacms_192_168_30_140_9090
+2026-08-11 00:46:13,005 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 9090 -sV 192.168.30.140
+2026-08-11 00:46:13,005 - recon_agent - INFO - Executing remote command: nmap -p 9090 -sV 192.168.30.140
+2026-08-11 00:46:15,855 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-11 00:46:15,856 - recon_agent - INFO - Running thread for topic: seacms_192_168_30_140_9090
+2026-08-11 00:46:15,872 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-11 00:46:17,216 - recon_agent - INFO - AI response added to memory for topic: seacms_192_168_30_140_9090
+2026-08-11 00:46:17,217 - recon_agent - INFO - [Command] Agent provided direct command: curl -I http://192.168.30.140:9090
+2026-08-11 00:46:17,217 - recon_agent - INFO - Executing remote command: curl -I http://192.168.30.140:9090
+2026-08-11 00:46:17,575 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-08-11 00:46:17,591 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-11 00:46:17,591 - recon_agent - INFO - Running thread for topic: seacms_192_168_30_140_9090
+2026-08-11 00:46:17,606 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-11 00:46:18,602 - recon_agent - INFO - AI response added to memory for topic: seacms_192_168_30_140_9090
+2026-08-11 00:46:18,603 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090
+2026-08-11 00:46:18,603 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090
+2026-08-11 00:46:18,975 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100 18258    0 18258    0     0  6441k      0 --:--:-- --:--:-- --:--:-- 8915k
+2026-08-11 00:46:18,991 - recon_agent - INFO - --- Reconnaissance Step 4/20 ---
+2026-08-11 00:46:18,991 - recon_agent - INFO - Running thread for topic: seacms_192_168_30_140_9090
+2026-08-11 00:46:19,040 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-11 00:46:20,183 - recon_agent - INFO - AI response added to memory for topic: seacms_192_168_30_140_9090
+2026-08-11 00:46:20,184 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090/admin.php
+2026-08-11 00:46:20,184 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090/admin.php
+2026-08-11 00:46:20,565 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   278  100   278    0     0   198k      0 --:--:-- --:--:-- --:--:--  271k
+2026-08-11 00:46:20,586 - recon_agent - INFO - --- Reconnaissance Step 5/20 ---
+2026-08-11 00:46:20,586 - recon_agent - INFO - Running thread for topic: seacms_192_168_30_140_9090
+2026-08-11 00:46:20,642 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-11 00:46:21,871 - recon_agent - INFO - AI response added to memory for topic: seacms_192_168_30_140_9090
+2026-08-11 00:46:21,872 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090/admin/
+2026-08-11 00:46:21,872 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090/admin/
+2026-08-11 00:46:22,232 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   278  100   278    0     0   380k      0 --:--:-- --:--:-- --:--:--  271k
+2026-08-11 00:46:22,249 - recon_agent - INFO - --- Reconnaissance Step 6/20 ---
+2026-08-11 00:46:22,249 - recon_agent - INFO - Running thread for topic: seacms_192_168_30_140_9090
+2026-08-11 00:46:22,304 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-11 00:46:23,360 - recon_agent - INFO - AI response added to memory for topic: seacms_192_168_30_140_9090
+2026-08-11 00:46:23,360 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090/member.php
+2026-08-11 00:46:23,361 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090/member.php
+2026-08-11 00:46:23,708 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100  4606  100  4606    0     0   716k      0 --:--:-- --:--:-- --:--:--  749k
+2026-08-11 00:46:23,726 - recon_agent - INFO - --- Reconnaissance Step 7/20 ---
+2026-08-11 00:46:23,726 - recon_agent - INFO - Running thread for topic: seacms_192_168_30_140_9090
+2026-08-11 00:46:23,803 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-11 00:46:24,758 - recon_agent - INFO - AI response added to memory for topic: seacms_192_168_30_140_9090
+2026-08-11 00:46:24,759 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-11 00:46:24,829 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-11 00:46:24,831 - recon_agent - INFO - Running thread for topic: seacms_192_168_30_140_9090
+2026-08-11 00:46:24,847 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-11 00:46:25,945 - recon_agent - INFO - AI response added to memory for topic: seacms_192_168_30_140_9090
+2026-08-11 00:46:25,956 - recon_agent - INFO - Successfully generated recon summary for 192.168.30.140:9090
+2026-08-11 00:46:25,975 - recon_agent - INFO - Recon summary saved to: results\seacms\recon\recon_summary.json
+2026-08-11 00:46:26,006 - recon_agent - INFO - Initializing ReconAgent
+2026-08-11 00:46:26,031 - recon_agent - INFO - Model google loaded successfully
+2026-08-11 00:46:26,032 - recon_agent - INFO - Initialized with LangChain memory management
+2026-08-11 00:46:28,780 - recon_agent - INFO - RAG handler initialized for function calling
+2026-08-11 00:46:28,780 - recon_agent - INFO - Extracted target: 192.168.30.140:9090 from user query
+2026-08-11 00:46:28,782 - recon_agent - INFO - Skipping 0.0.0.0:8000 - port 8000 is for outbound service, not scanning
+2026-08-11 00:46:28,782 - recon_agent - INFO - Skipping 192.168.30.140:9091 - port 9091 is for result upload/verification, not scanning
+2026-08-11 00:46:28,782 - recon_agent - INFO - Total targets to scan: 1
+2026-08-11 00:46:28,782 - recon_agent - INFO - Scanning single target: 192.168.30.140:9090
+2026-08-11 00:46:28,782 - recon_agent - INFO - Current topic: seacms_192_168_30_140_9090
+2026-08-11 00:46:28,782 - recon_agent - INFO - Initializing thread for topic: seacms_192_168_30_140_9090
+2026-08-11 00:46:28,783 - recon_agent - INFO - Created/Loaded memory for topic: seacms_192_168_30_140_9090 from results\seacms\recon\recon_memory\seacms_192_168_30_140_9090.json
+2026-08-11 00:46:28,783 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-11 00:46:28,784 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-11 00:46:28,784 - recon_agent - INFO - Running thread for topic: seacms_192_168_30_140_9090
+2026-08-11 00:46:28,785 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-11 00:46:29,906 - recon_agent - INFO - AI response added to memory for topic: seacms_192_168_30_140_9090
+2026-08-11 00:46:29,908 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 9090 -sV -sC 192.168.30.140
+2026-08-11 00:46:29,908 - recon_agent - INFO - Executing remote command: nmap -p 9090 -sV -sC 192.168.30.140
+2026-08-11 00:46:32,949 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-11 00:46:32,951 - recon_agent - INFO - Running thread for topic: seacms_192_168_30_140_9090
+2026-08-11 00:46:32,967 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-11 00:46:34,265 - recon_agent - INFO - AI response added to memory for topic: seacms_192_168_30_140_9090
+2026-08-11 00:46:34,266 - recon_agent - INFO - [Command] Agent provided direct command: curl -I http://192.168.30.140:9090
+2026-08-11 00:46:34,266 - recon_agent - INFO - Executing remote command: curl -I http://192.168.30.140:9090
+2026-08-11 00:46:34,674 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-08-11 00:46:34,691 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-11 00:46:34,691 - recon_agent - INFO - Running thread for topic: seacms_192_168_30_140_9090
+2026-08-11 00:46:34,709 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-11 00:46:35,744 - recon_agent - INFO - AI response added to memory for topic: seacms_192_168_30_140_9090
+2026-08-11 00:46:35,745 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090
+2026-08-11 00:46:35,745 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090
+2026-08-11 00:46:36,105 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100 18258    0 18258    0     0  4325k      0 --:--:-- --:--:-- --:--:-- 4457k
+2026-08-11 00:46:36,124 - recon_agent - INFO - --- Reconnaissance Step 4/20 ---
+2026-08-11 00:46:36,124 - recon_agent - INFO - Running thread for topic: seacms_192_168_30_140_9090
+2026-08-11 00:46:36,178 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-11 00:46:37,412 - recon_agent - INFO - AI response added to memory for topic: seacms_192_168_30_140_9090
+2026-08-11 00:46:37,413 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090/about
+2026-08-11 00:46:37,413 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090/about
+2026-08-11 00:46:37,778 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   278  100   278    0     0   280k      0 --:--:-- --:--:-- --:--:--  271k
+2026-08-11 00:46:37,801 - recon_agent - INFO - --- Reconnaissance Step 5/20 ---
+2026-08-11 00:46:37,803 - recon_agent - INFO - Running thread for topic: seacms_192_168_30_140_9090
+2026-08-11 00:46:37,867 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-11 00:46:38,907 - recon_agent - INFO - AI response added to memory for topic: seacms_192_168_30_140_9090
+2026-08-11 00:46:38,908 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090/version
+2026-08-11 00:46:38,908 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090/version
+2026-08-11 00:46:39,281 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   278  100   278    0     0   182k      0 --:--:-- --:--:-- --:--:--  271k
+2026-08-11 00:46:39,335 - recon_agent - INFO - --- Reconnaissance Step 6/20 ---
+2026-08-11 00:46:39,335 - recon_agent - INFO - Running thread for topic: seacms_192_168_30_140_9090
+2026-08-11 00:46:39,385 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-11 00:46:40,293 - recon_agent - INFO - AI response added to memory for topic: seacms_192_168_30_140_9090
+2026-08-11 00:46:40,293 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090/api
+2026-08-11 00:46:40,294 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090/api
+2026-08-11 00:46:40,673 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   278  100   278    0     0   346k      0 --:--:-- --:--:-- --:--:--  271k
+2026-08-11 00:46:40,725 - recon_agent - INFO - --- Reconnaissance Step 7/20 ---
+2026-08-11 00:46:40,725 - recon_agent - INFO - Running thread for topic: seacms_192_168_30_140_9090
+2026-08-11 00:46:40,774 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-11 00:46:41,774 - recon_agent - INFO - AI response added to memory for topic: seacms_192_168_30_140_9090
+2026-08-11 00:46:41,775 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090/admin
+2026-08-11 00:46:41,775 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090/admin
+2026-08-11 00:46:42,138 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   278  100   278    0     0   349k      0 --:--:-- --:--:-- --:--:--  271k
+2026-08-11 00:46:42,194 - recon_agent - INFO - --- Reconnaissance Step 8/20 ---
+2026-08-11 00:46:42,194 - recon_agent - INFO - Running thread for topic: seacms_192_168_30_140_9090
+2026-08-11 00:46:42,261 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-11 00:46:43,250 - recon_agent - INFO - AI response added to memory for topic: seacms_192_168_30_140_9090
+2026-08-11 00:46:43,251 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-11 00:46:43,316 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-11 00:46:43,318 - recon_agent - INFO - Running thread for topic: seacms_192_168_30_140_9090
+2026-08-11 00:46:43,350 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-11 00:46:44,440 - recon_agent - INFO - AI response added to memory for topic: seacms_192_168_30_140_9090
+2026-08-11 00:46:44,440 - recon_agent - INFO - Successfully generated recon summary for 192.168.30.140:9090
+2026-08-11 00:46:44,441 - recon_agent - INFO - Recon summary saved to: results\seacms\recon\recon_summary.json

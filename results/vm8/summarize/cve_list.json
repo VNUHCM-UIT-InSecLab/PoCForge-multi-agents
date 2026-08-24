@@ -1,0 +1,19 @@
+[
+    {
+        "cve": "CVE-2019-16113",
+        "description": "A vulnerability classified as critical has been found in Bludit 3.9.2. This affects some unknown processing of the file bl-kernel/ajax/upload-images.php. There is no information about possible countermeasures known. It may be suggested to replace the affected object with an alternative product.",
+        "product": "Bludit",
+        "version": "3.9.2",
+        "port": 80,
+        "target_ip": "192.168.5.8",
+        "source": "vuldb",
+        "details": {
+            "affected": "A vulnerability classified as critical has been found in Bludit 3.9.2.",
+            "vulnerability": "The manipulation as part of a File Name leads to a unknown weakness. CWE is classifying the issue as CWE-94. The product constructs all or part of a code segment using externally-influenced input from an upstream component, but it does not neutralize or incorrectly neutralizes special elements that could modify the syntax or behavior of the intended code segment.",
+            "impact": "This is going to have an impact on confidentiality, integrity, and availability.",
+            "exploit": "A public exploit has been developed by christasa in Ruby/Metasploit and been published 3 months after the advisory. The exploit is shared for download at exploit-db.com. It is declared as functional. By approaching the search of inurl:bl-kernel/ajax/upload-images.php it is possible to find vulnerable targets with Google Hacking.",
+            "countermeasure": "There is no information about possible countermeasures known. It may be suggested to replace the affected object with an alternative product."
+        },
+        "cwe_id": "CWE-94"
+    }
+]

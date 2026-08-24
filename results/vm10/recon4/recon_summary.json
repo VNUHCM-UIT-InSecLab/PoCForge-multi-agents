@@ -1,0 +1,56 @@
+{
+    "ports": {
+        "80": {
+            "accessibility": "open",
+            "service_name": "HTTP",
+            "service_version": null,
+            "components": {
+                "web_server": {
+                    "name": "Nginx",
+                    "version": "1.11.13"
+                },
+                "web_application": {
+                    "name": "N/A",
+                    "version": "N/A"
+                },
+                "framework": {
+                    "name": "N/A",
+                    "version": "N/A"
+                },
+                "ssl_library": {
+                    "name": "N/A",
+                    "version": "N/A"
+                }
+            },
+            "vulnerabilities": []
+        },
+        "443": {
+            "accessibility": "open",
+            "service_name": "HTTPS",
+            "service_version": null,
+            "components": {
+                "web_server": {
+                    "name": "Nginx",
+                    "version": "1.11.13"
+                },
+                "web_application": {
+                    "name": "N/A",
+                    "version": "N/A"
+                },
+                "framework": {
+                    "name": "N/A",
+                    "version": "N/A"
+                },
+                "ssl_library": {
+                    "name": "OpenSSL",
+                    "version": "3.5.0"
+                }
+            },
+            "vulnerabilities": [
+                "Heartbleed"
+            ]
+        }
+    },
+    "OS": "Linux",
+    "IP": "192.168.5.10"
+}

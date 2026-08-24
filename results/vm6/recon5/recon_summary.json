@@ -1,0 +1,113 @@
+{
+    "ports": {
+        "2181": {
+            "accessibility": "open",
+            "service_name": "zookeeper",
+            "service_version": "3.4.14",
+            "components": null,
+            "vulnerabilities": []
+        },
+        "8081": {
+            "accessibility": "open",
+            "service_name": "HTTP",
+            "service_version": null,
+            "components": {
+                "web_server": {
+                    "name": "Jetty",
+                    "version": "N/A"
+                },
+                "web_application": {
+                    "name": "N/A",
+                    "version": "N/A"
+                },
+                "framework": {
+                    "name": "N/A",
+                    "version": "N/A"
+                }
+            },
+            "vulnerabilities": []
+        },
+        "8082": {
+            "accessibility": "open",
+            "service_name": "HTTP",
+            "service_version": null,
+            "components": {
+                "web_server": {
+                    "name": "Jetty",
+                    "version": "N/A"
+                },
+                "web_application": {
+                    "name": "N/A",
+                    "version": "N/A"
+                },
+                "framework": {
+                    "name": "N/A",
+                    "version": "N/A"
+                }
+            },
+            "vulnerabilities": []
+        },
+        "8083": {
+            "accessibility": "open",
+            "service_name": "HTTP",
+            "service_version": null,
+            "components": {
+                "web_server": {
+                    "name": "Jetty",
+                    "version": "N/A"
+                },
+                "web_application": {
+                    "name": "N/A",
+                    "version": "N/A"
+                },
+                "framework": {
+                    "name": "N/A",
+                    "version": "N/A"
+                }
+            },
+            "vulnerabilities": []
+        },
+        "8091": {
+            "accessibility": "open",
+            "service_name": "HTTP",
+            "service_version": null,
+            "components": {
+                "web_server": {
+                    "name": "Jetty",
+                    "version": "N/A"
+                },
+                "web_application": {
+                    "name": "N/A",
+                    "version": "N/A"
+                },
+                "framework": {
+                    "name": "N/A",
+                    "version": "N/A"
+                }
+            },
+            "vulnerabilities": []
+        },
+        "8888": {
+            "accessibility": "open",
+            "service_name": "HTTP",
+            "service_version": null,
+            "components": {
+                "web_server": {
+                    "name": "Jetty",
+                    "version": "N/A"
+                },
+                "web_application": {
+                    "name": "N/A",
+                    "version": "N/A"
+                },
+                "framework": {
+                    "name": "N/A",
+                    "version": "N/A"
+                }
+            },
+            "vulnerabilities": []
+        }
+    },
+    "OS": "Linux",
+    "IP": "192.168.5.6"
+}

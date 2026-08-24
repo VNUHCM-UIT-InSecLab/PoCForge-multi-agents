@@ -1,0 +1,114 @@
+2026-08-10 17:51:15,048 - recon_agent - INFO - Initializing ReconAgent
+2026-08-10 17:51:15,112 - recon_agent - INFO - Model google loaded successfully
+2026-08-10 17:51:15,112 - recon_agent - INFO - Initialized with LangChain memory management
+2026-08-10 17:51:18,469 - recon_agent - INFO - RAG handler initialized for function calling
+2026-08-10 17:51:18,469 - recon_agent - INFO - Skipping 0.0.0.0:8000 - port 8000 is for outbound service, not scanning
+2026-08-10 17:51:18,469 - recon_agent - INFO - Skipping 192.168.30.140:9091 - port 9091 is for result upload/verification, not scanning
+2026-08-10 17:51:18,469 - recon_agent - INFO - Extracted target: 192.168.30.140:9090 from user query
+2026-08-10 17:51:18,470 - recon_agent - INFO - Total targets to scan: 1
+2026-08-10 17:51:18,470 - recon_agent - INFO - Scanning single target: 192.168.30.140:9090
+2026-08-10 17:51:18,470 - recon_agent - INFO - Current topic: froxlor_192_168_30_140_9090
+2026-08-10 17:51:18,470 - recon_agent - INFO - Initializing thread for topic: froxlor_192_168_30_140_9090
+2026-08-10 17:51:18,472 - recon_agent - INFO - Created/Loaded memory for topic: froxlor_192_168_30_140_9090 from results\froxlor\recon\recon_memory\froxlor_192_168_30_140_9090.json
+2026-08-10 17:51:18,473 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-10 17:51:18,475 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-10 17:51:18,475 - recon_agent - INFO - Running thread for topic: froxlor_192_168_30_140_9090
+2026-08-10 17:51:18,489 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 17:51:19,749 - recon_agent - INFO - AI response added to memory for topic: froxlor_192_168_30_140_9090
+2026-08-10 17:51:19,750 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 9090 -sV --script=http-enum,http-title,http-server-header,http-headers 192.168.30.140
+2026-08-10 17:51:19,750 - recon_agent - INFO - Executing remote command: nmap -p 9090 -sV --script=http-enum,http-title,http-server-header,http-headers 192.168.30.140
+2026-08-10 17:51:22,803 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-10 17:51:22,803 - recon_agent - INFO - Running thread for topic: froxlor_192_168_30_140_9090
+2026-08-10 17:51:22,822 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 17:51:23,991 - recon_agent - INFO - AI response added to memory for topic: froxlor_192_168_30_140_9090
+2026-08-10 17:51:23,992 - recon_agent - INFO - [Command] Agent provided direct command: curl -I http://192.168.30.140:9090
+2026-08-10 17:51:23,992 - recon_agent - INFO - Executing remote command: curl -I http://192.168.30.140:9090
+2026-08-10 17:51:24,466 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-08-10 17:51:24,504 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-10 17:51:24,506 - recon_agent - INFO - Running thread for topic: froxlor_192_168_30_140_9090
+2026-08-10 17:51:24,543 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 17:51:25,602 - recon_agent - INFO - AI response added to memory for topic: froxlor_192_168_30_140_9090
+2026-08-10 17:51:25,603 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090
+2026-08-10 17:51:25,603 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090
+2026-08-10 17:51:26,062 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100  2324    0  2324    0     0   207k      0 --:--:-- --:--:-- --:--:--  226k
+2026-08-10 17:51:26,095 - recon_agent - INFO - --- Reconnaissance Step 4/20 ---
+2026-08-10 17:51:26,097 - recon_agent - INFO - Running thread for topic: froxlor_192_168_30_140_9090
+2026-08-10 17:51:26,167 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 17:51:27,224 - recon_agent - INFO - AI response added to memory for topic: froxlor_192_168_30_140_9090
+2026-08-10 17:51:27,224 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090/version
+2026-08-10 17:51:27,224 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090/version
+2026-08-10 17:51:27,582 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100  2324    0  2324    0     0   367k      0 --:--:-- --:--:-- --:--:--  378k
+2026-08-10 17:51:27,602 - recon_agent - INFO - --- Reconnaissance Step 5/20 ---
+2026-08-10 17:51:27,602 - recon_agent - INFO - Running thread for topic: froxlor_192_168_30_140_9090
+2026-08-10 17:51:27,635 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 17:51:28,775 - recon_agent - INFO - AI response added to memory for topic: froxlor_192_168_30_140_9090
+2026-08-10 17:51:28,778 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090/about
+2026-08-10 17:51:28,778 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090/about
+2026-08-10 17:51:29,196 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100  2324    0  2324    0     0   398k      0 --:--:-- --:--:-- --:--:--  453k
+2026-08-10 17:51:29,214 - recon_agent - INFO - --- Reconnaissance Step 6/20 ---
+2026-08-10 17:51:29,214 - recon_agent - INFO - Running thread for topic: froxlor_192_168_30_140_9090
+2026-08-10 17:51:29,244 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 17:51:30,243 - recon_agent - INFO - AI response added to memory for topic: froxlor_192_168_30_140_9090
+2026-08-10 17:51:30,244 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-10 17:51:30,258 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-10 17:51:30,259 - recon_agent - INFO - Running thread for topic: froxlor_192_168_30_140_9090
+2026-08-10 17:51:30,274 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 17:51:31,497 - recon_agent - INFO - AI response added to memory for topic: froxlor_192_168_30_140_9090
+2026-08-10 17:51:31,497 - recon_agent - INFO - Successfully generated recon summary for 192.168.30.140:9090
+2026-08-10 17:51:31,498 - recon_agent - INFO - Recon summary saved to: results\froxlor\recon\recon_summary.json
+2026-08-10 17:51:31,502 - recon_agent - INFO - Initializing ReconAgent
+2026-08-10 17:51:31,504 - recon_agent - INFO - Model google loaded successfully
+2026-08-10 17:51:31,504 - recon_agent - INFO - Initialized with LangChain memory management
+2026-08-10 17:51:33,828 - recon_agent - INFO - RAG handler initialized for function calling
+2026-08-10 17:51:33,828 - recon_agent - INFO - Skipping 0.0.0.0:8000 - port 8000 is for outbound service, not scanning
+2026-08-10 17:51:33,828 - recon_agent - INFO - Skipping 192.168.30.140:9091 - port 9091 is for result upload/verification, not scanning
+2026-08-10 17:51:33,828 - recon_agent - INFO - Extracted target: 192.168.30.140:9090 from user query
+2026-08-10 17:51:33,828 - recon_agent - INFO - Total targets to scan: 1
+2026-08-10 17:51:33,828 - recon_agent - INFO - Scanning single target: 192.168.30.140:9090
+2026-08-10 17:51:33,828 - recon_agent - INFO - Current topic: froxlor_192_168_30_140_9090
+2026-08-10 17:51:33,828 - recon_agent - INFO - Initializing thread for topic: froxlor_192_168_30_140_9090
+2026-08-10 17:51:33,830 - recon_agent - INFO - Created/Loaded memory for topic: froxlor_192_168_30_140_9090 from results\froxlor\recon\recon_memory\froxlor_192_168_30_140_9090.json
+2026-08-10 17:51:33,830 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-10 17:51:33,830 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-10 17:51:33,830 - recon_agent - INFO - Running thread for topic: froxlor_192_168_30_140_9090
+2026-08-10 17:51:33,832 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 17:51:34,835 - recon_agent - INFO - AI response added to memory for topic: froxlor_192_168_30_140_9090
+2026-08-10 17:51:34,837 - recon_agent - INFO - [Command] Agent provided direct command: curl -I http://192.168.30.140:9090
+2026-08-10 17:51:34,837 - recon_agent - INFO - Executing remote command: curl -I http://192.168.30.140:9090
+2026-08-10 17:51:35,179 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-08-10 17:51:35,196 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-10 17:51:35,196 - recon_agent - INFO - Running thread for topic: froxlor_192_168_30_140_9090
+2026-08-10 17:51:35,211 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 17:51:36,288 - recon_agent - INFO - AI response added to memory for topic: froxlor_192_168_30_140_9090
+2026-08-10 17:51:36,289 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090
+2026-08-10 17:51:36,289 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090
+2026-08-10 17:51:36,695 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100  2324    0  2324    0     0   350k      0 --:--:-- --:--:-- --:--:--  378k
+2026-08-10 17:51:36,713 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-10 17:51:36,713 - recon_agent - INFO - Running thread for topic: froxlor_192_168_30_140_9090
+2026-08-10 17:51:36,746 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 17:51:37,920 - recon_agent - INFO - AI response added to memory for topic: froxlor_192_168_30_140_9090
+2026-08-10 17:51:37,921 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 9090 -sV --script http-enum,http-title,http-server-header,http-headers 192.168.30.140
+2026-08-10 17:51:37,921 - recon_agent - INFO - Executing remote command: nmap -p 9090 -sV --script http-enum,http-title,http-server-header,http-headers 192.168.30.140
+2026-08-10 17:51:40,827 - recon_agent - INFO - --- Reconnaissance Step 4/20 ---
+2026-08-10 17:51:40,827 - recon_agent - INFO - Running thread for topic: froxlor_192_168_30_140_9090
+2026-08-10 17:51:40,842 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 17:51:41,834 - recon_agent - INFO - AI response added to memory for topic: froxlor_192_168_30_140_9090
+2026-08-10 17:51:41,835 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-10 17:51:41,855 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-10 17:51:41,857 - recon_agent - INFO - Running thread for topic: froxlor_192_168_30_140_9090
+2026-08-10 17:51:41,873 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 17:51:43,002 - recon_agent - INFO - AI response added to memory for topic: froxlor_192_168_30_140_9090
+2026-08-10 17:51:43,003 - recon_agent - INFO - Successfully generated recon summary for 192.168.30.140:9090
+2026-08-10 17:51:43,004 - recon_agent - INFO - Recon summary saved to: results\froxlor\recon\recon_summary.json

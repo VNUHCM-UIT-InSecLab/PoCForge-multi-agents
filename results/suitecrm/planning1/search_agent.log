@@ -1,0 +1,12 @@
+2026-08-09 02:34:58,581 - INFO     - Initializing SearchAgent...
+2026-08-09 02:35:12,243 - INFO     - Starting comprehensive search for CVE: CVE-2024-36412
+2026-08-09 02:35:15,097 - INFO     - Found repo-level advisory for CVE-2024-36412 in SuiteCRM/SuiteCRM (not in global Advisory DB)
+2026-08-09 02:35:17,650 - INFO     - LLM filter decision: useless
+2026-08-09 02:35:17,651 - INFO     -   -> Advisory body judged NOT useful: GHSA-xjx2-38hv-5hh8
+2026-08-09 02:35:17,651 - INFO     - Searching GitHub Issues with context query: 'SuiteCRM v7.14.0, 7.14.1, 7.14.2, 7.14.3, 8.0, 8.1, 8.2, 8.3, 8.4, 8.5, 8.6.0'
+2026-08-09 02:35:18,589 - INFO     - Searching GitHub for repositories related to: CVE-2024-36412
+2026-08-09 02:35:19,039 - INFO     - Searching for Nuclei template for: CVE-2024-36412
+2026-08-09 02:35:19,505 - INFO     - Found Nuclei template: https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/e70dd0abd4b155493f0c401fe6c8323b710487cf/http/cves/2024/CVE-2024-36412.yaml
+2026-08-09 02:35:19,505 - INFO     - Processing Nuclei YAML: https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/e70dd0abd4b155493f0c401fe6c8323b710487cf/http/cves/2024/CVE-2024-36412.yaml
+2026-08-09 02:35:38,161 - INFO     - Saved template to results\suitecrm\planning\search_results\CVE-2024-36412\nuclei\template_template.md
+2026-08-09 02:35:38,161 - INFO     - Search completed. Generated 1 templates.

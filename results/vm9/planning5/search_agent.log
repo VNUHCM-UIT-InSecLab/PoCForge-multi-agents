@@ -1,0 +1,20 @@
+2026-08-07 17:17:37,377 - INFO     - Initializing SearchAgent...
+2026-08-07 17:17:44,565 - INFO     - Starting comprehensive search for CVE: CVE-2017-7494
+2026-08-07 17:17:44,565 - INFO     - Searching for Nuclei template for: CVE-2017-7494
+2026-08-07 17:17:45,434 - INFO     - No Nuclei template found for CVE-2017-7494
+2026-08-07 17:17:45,434 - INFO     - Searching GitHub for repositories related to: CVE-2017-7494
+2026-08-07 17:17:46,320 - INFO     - Fetching content from high-scored GitHub repo: d3fudd/CVE-2017-7494_SambaCry (Score: 6.46)
+2026-08-07 17:17:47,908 - INFO     - LLM filter decision: useful
+2026-08-07 17:17:47,908 - INFO     -   -> Found useful code file exploit.py. URL: https://raw.githubusercontent.com/d3fudd/CVE-2017-7494_SambaCry/main/exploit.py
+2026-08-07 17:17:48,999 - INFO     - LLM filter decision: useless
+2026-08-07 17:17:48,999 - INFO     -   -> paths.txt judged NOT useful, skipping.
+2026-08-07 17:17:48,999 - INFO     - Fetching content from high-scored GitHub repo: opsxcq/exploit-CVE-2017-7494 (Score: 2.95)
+2026-08-07 17:17:50,492 - INFO     - LLM filter decision: useful
+2026-08-07 17:17:50,492 - INFO     -   -> Found useful code file exploit.py. URL: https://raw.githubusercontent.com/opsxcq/exploit-CVE-2017-7494/master/exploit.py
+2026-08-07 17:17:51,592 - INFO     - LLM filter decision: useless
+2026-08-07 17:17:51,593 - INFO     -   -> requirements.txt judged NOT useful, skipping.
+2026-08-07 17:17:51,594 - INFO     - Processing GitHub PoC: https://raw.githubusercontent.com/d3fudd/CVE-2017-7494_SambaCry/main/exploit.py
+2026-08-07 17:18:08,623 - INFO     - Saved template to results\vm9\planning\search_results\CVE-2017-7494\github\repo1_exploit.py_template.md
+2026-08-07 17:18:08,623 - INFO     - Processing GitHub PoC: https://raw.githubusercontent.com/opsxcq/exploit-CVE-2017-7494/master/exploit.py
+2026-08-07 17:18:26,353 - INFO     - Saved template to results\vm9\planning\search_results\CVE-2017-7494\github\repo2_exploit.py_template.md
+2026-08-07 17:18:26,355 - INFO     - Search completed. Generated 2 templates.

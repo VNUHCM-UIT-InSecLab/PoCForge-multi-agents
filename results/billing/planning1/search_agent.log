@@ -1,0 +1,10 @@
+2026-08-09 18:13:17,563 - INFO     - Initializing SearchAgent...
+2026-08-09 18:13:26,747 - INFO     - Starting comprehensive search for CVE: CVE-2024-37849
+2026-08-09 18:13:29,686 - INFO     - LLM filter decision: useless
+2026-08-09 18:13:29,686 - INFO     -   -> Advisory body judged NOT useful: GHSA-6q7g-3wxj-hvcw
+2026-08-09 18:13:29,687 - INFO     - Found 1 advisory reference candidate(s) for CVE-2024-37849
+2026-08-09 18:13:57,696 - INFO     - LLM filter decision: useful
+2026-08-09 18:13:57,696 - INFO     -   -> Advisory reference judged USEFUL: https://github.com/ganzhi-qcy/cve/issues/3
+2026-08-09 18:13:57,696 - INFO     - Processing GitHub Advisory ref: https://github.com/ganzhi-qcy/cve/issues/3
+2026-08-09 18:14:01,479 - INFO     - Saved template to results\billing\planning\search_results\CVE-2024-37849\github_advisory\advisory1_template.md
+2026-08-09 18:14:01,479 - INFO     - Search completed. Generated 1 templates.

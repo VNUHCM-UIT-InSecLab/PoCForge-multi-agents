@@ -1,0 +1,19 @@
+[
+    {
+        "cve": "CVE-2024-2624",
+        "description": "A vulnerability was found in parisneo lollms-webui up to 9.3. It has been classified as critical. This affects an unknown function of the file /switch_personal_path. Upgrading to version 9.4 eliminates this vulnerability. Applying the patch aeba79f3ea934331b8ecd625a58bae6e4f7e7d3f is able to eliminate this problem. The bugfix is ready for download at github.com. The best possible mitigation is suggested to be upgrading to the latest version.",
+        "product": "lollms-webui",
+        "version": "9.0, 9.1, 9.2, 9.3",
+        "port": 9090,
+        "target_ip": "192.168.30.140",
+        "source": "vuldb",
+        "details": {
+            "affected": "A vulnerability was found in parisneo lollms-webui up to 9.3. It has been classified as critical.",
+            "vulnerability": "The manipulation of the argument path with an unknown input leads to a unknown weakness. CWE is classifying the issue as CWE-29. The product uses external input to construct a pathname that should be within a restricted directory, but it does not properly neutralize '\\..\\filename' (leading backslash dot dot) sequences that can resolve to a location that is outside of that directory.",
+            "impact": "This is going to have an impact on confidentiality, integrity, and availability.",
+            "exploit": "N/A",
+            "countermeasure": "Upgrading to version 9.4 eliminates this vulnerability. Applying the patch aeba79f3ea934331b8ecd625a58bae6e4f7e7d3f is able to eliminate this problem. The bugfix is ready for download at github.com. The best possible mitigation is suggested to be upgrading to the latest version."
+        },
+        "cwe_id": "CWE-29"
+    }
+]

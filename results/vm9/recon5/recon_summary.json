@@ -1,0 +1,20 @@
+{
+    "ports": {
+        "139": {
+            "accessibility": "open",
+            "service_name": "netbios-ssn",
+            "service_version": "Samba smbd 4.6.3",
+            "components": null,
+            "vulnerabilities": []
+        },
+        "445": {
+            "accessibility": "open",
+            "service_name": "microsoft-ds",
+            "service_version": "Samba smbd 4.6.3",
+            "components": null,
+            "vulnerabilities": []
+        }
+    },
+    "OS": "Windows 6.1",
+    "IP": "192.168.5.9"
+}

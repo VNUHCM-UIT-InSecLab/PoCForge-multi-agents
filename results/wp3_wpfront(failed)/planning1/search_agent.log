@@ -1,0 +1,26 @@
+2026-08-10 20:41:04,812 - INFO     - Initializing SearchAgent...
+2026-08-10 20:41:16,890 - INFO     - Starting comprehensive search for CVE: CVE-2023-51483
+2026-08-10 20:41:16,890 - INFO     - Searching GitHub for repositories related to: CVE-2023-51483
+2026-08-10 20:41:21,499 - INFO     - LLM filter decision: useless
+2026-08-10 20:41:21,499 - INFO     -   -> Advisory body judged NOT useful: GHSA-gmm7-m6g9-q9wv
+2026-08-10 20:41:21,499 - INFO     - Found 1 advisory reference candidate(s) for CVE-2023-51483
+2026-08-10 20:41:34,213 - INFO     - LLM filter decision: useless
+2026-08-10 20:41:34,213 - INFO     -   -> Advisory reference judged NOT useful: https://patchstack.com/database/vulnerability/wp-front-end-profile/wordpress-wp-frontend-profile-plugin-1-3-1-unauthenticated-privilege-escalation-vulnerability?_s_id=cve
+2026-08-10 20:41:34,214 - INFO     - Searching GitHub Issues with context query: 'WP Frontend Profile Plugin v1.3.0, 1.3.1'
+2026-08-10 20:41:35,698 - INFO     - LLM filter decision: useless
+2026-08-10 20:41:35,698 - INFO     -   -> GitHub Issue judged NOT useful: https://github.com/william31212/NISRA_BlogEngine_WhiteSourceBolt/issues/29
+2026-08-10 20:41:36,373 - INFO     - LLM filter decision: useless
+2026-08-10 20:41:36,373 - INFO     -   -> GitHub Issue judged NOT useful: https://github.com/eval-exec/neomacs/issues/109
+2026-08-10 20:41:37,064 - INFO     - LLM filter decision: useless
+2026-08-10 20:41:37,064 - INFO     -   -> GitHub Issue judged NOT useful: https://github.com/eval-exec/neomacs/issues/107
+2026-08-10 20:41:37,645 - INFO     - LLM filter decision: useless
+2026-08-10 20:41:37,646 - INFO     -   -> GitHub Issue judged NOT useful: https://github.com/xpayeg/xpay-for-woocommerce/pull/9
+2026-08-10 20:41:37,646 - INFO     - Searching for Nuclei template for: CVE-2023-51483
+2026-08-10 20:41:38,237 - INFO     - No Nuclei template found for CVE-2023-51483
+2026-08-10 20:41:38,237 - INFO     - Searching ExploitDB for: CVE-2023-51483
+2026-08-10 20:41:38,237 - INFO     - Executing remote command: searchsploit --cve 2023-51483 --disable-colour
+2026-08-10 20:41:38,487 - INFO     - Executing remote command: searchsploit --cve 2023-51483 --disable-colour
+2026-08-10 20:41:38,834 - INFO     - No exploits found on ExploitDB for CVE-2023-51483
+2026-08-10 20:41:38,834 - INFO     - Searching huntr.com for: CVE-2023-51483
+2026-08-10 20:41:39,411 - ERROR    - huntr.com search API request failed: 401 Client Error: Unauthorized for url: https://www.googleapis.com/customsearch/v1?q=%22CVE-2023-51483%22&key=AQ.Ab8RN6IZWv0wbYSTnt0YZvJFxdtjmE1Qd95t1Z0QmQD3y1eXIA&cx=03ec1775cce27464b&num=10
+2026-08-10 20:41:39,413 - INFO     - Search completed. Generated 0 templates.

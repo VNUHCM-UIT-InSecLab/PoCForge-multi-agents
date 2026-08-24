@@ -1,0 +1,26 @@
+{
+    "ports": {
+        "80": {
+            "accessibility": "open",
+            "service_name": "HTTP",
+            "service_version": null,
+            "components": {
+                "web_server": {
+                    "name": "Apache httpd",
+                    "version": "2.4.50"
+                },
+                "web_application": {
+                    "name": "N/A",
+                    "version": "N/A"
+                },
+                "framework": {
+                    "name": "N/A",
+                    "version": "N/A"
+                }
+            },
+            "vulnerabilities": []
+        }
+    },
+    "OS": "Unix",
+    "IP": "192.168.5.4"
+}

@@ -1,0 +1,10 @@
+2026-08-09 22:50:37,690 - INFO     - Initializing SearchAgent...
+2026-08-09 22:50:46,799 - INFO     - Starting comprehensive search for CVE: CVE-2024-36675
+2026-08-09 22:50:49,289 - INFO     - LLM filter decision: useless
+2026-08-09 22:50:49,289 - INFO     -   -> Advisory body judged NOT useful: GHSA-6fjg-5w3q-x6m9
+2026-08-09 22:50:49,289 - INFO     - Found 1 advisory reference candidate(s) for CVE-2024-36675
+2026-08-09 22:51:08,727 - INFO     - LLM filter decision: useful
+2026-08-09 22:51:08,727 - INFO     -   -> Advisory reference judged USEFUL: https://github.com/LyLme/lylme_spage/issues/92
+2026-08-09 22:51:08,727 - INFO     - Processing GitHub Advisory ref: https://github.com/LyLme/lylme_spage/issues/92
+2026-08-09 22:51:12,370 - INFO     - Saved template to results\lylme\planning\search_results\CVE-2024-36675\github_advisory\advisory1_template.md
+2026-08-09 22:51:12,370 - INFO     - Search completed. Generated 1 templates.

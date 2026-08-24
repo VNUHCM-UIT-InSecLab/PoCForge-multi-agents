@@ -1,0 +1,267 @@
+2026-08-10 18:25:12,068 - recon_agent - INFO - Initializing ReconAgent
+2026-08-10 18:25:12,144 - recon_agent - INFO - Model google loaded successfully
+2026-08-10 18:25:12,144 - recon_agent - INFO - Initialized with LangChain memory management
+2026-08-10 18:25:16,817 - recon_agent - INFO - RAG handler initialized for function calling
+2026-08-10 18:25:16,818 - recon_agent - INFO - Skipping 0.0.0.0:8000 - port 8000 is for outbound service, not scanning
+2026-08-10 18:25:16,818 - recon_agent - INFO - Extracted target: 192.168.30.140:9090 from user query
+2026-08-10 18:25:16,818 - recon_agent - INFO - Skipping 192.168.30.140:9091 - port 9091 is for result upload/verification, not scanning
+2026-08-10 18:25:16,819 - recon_agent - INFO - Total targets to scan: 1
+2026-08-10 18:25:16,819 - recon_agent - INFO - Scanning single target: 192.168.30.140:9090
+2026-08-10 18:25:16,820 - recon_agent - INFO - Current topic: genie_192_168_30_140_9090
+2026-08-10 18:25:16,820 - recon_agent - INFO - Initializing thread for topic: genie_192_168_30_140_9090
+2026-08-10 18:25:16,837 - recon_agent - INFO - Created/Loaded memory for topic: genie_192_168_30_140_9090 from results\genie\recon\recon_memory\genie_192_168_30_140_9090.json
+2026-08-10 18:25:16,838 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-10 18:25:16,839 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-10 18:25:16,839 - recon_agent - INFO - Running thread for topic: genie_192_168_30_140_9090
+2026-08-10 18:25:16,842 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 18:25:18,241 - recon_agent - INFO - AI response added to memory for topic: genie_192_168_30_140_9090
+2026-08-10 18:25:18,243 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 9090 -sV 192.168.30.140
+2026-08-10 18:25:18,243 - recon_agent - INFO - Executing remote command: nmap -p 9090 -sV 192.168.30.140
+2026-08-10 18:25:21,438 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-10 18:25:21,439 - recon_agent - INFO - Running thread for topic: genie_192_168_30_140_9090
+2026-08-10 18:25:21,462 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 18:25:22,700 - recon_agent - INFO - AI response added to memory for topic: genie_192_168_30_140_9090
+2026-08-10 18:25:22,701 - recon_agent - INFO - [Command] Agent provided direct command: curl -I http://192.168.30.140:9090
+2026-08-10 18:25:22,701 - recon_agent - INFO - Executing remote command: curl -I http://192.168.30.140:9090
+2026-08-10 18:25:23,147 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0   295    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-08-10 18:25:23,169 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-10 18:25:23,169 - recon_agent - INFO - Running thread for topic: genie_192_168_30_140_9090
+2026-08-10 18:25:23,191 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 18:25:24,354 - recon_agent - INFO - AI response added to memory for topic: genie_192_168_30_140_9090
+2026-08-10 18:25:24,355 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090
+2026-08-10 18:25:24,355 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090
+2026-08-10 18:25:24,761 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   295    0   295    0     0  32342      0 --:--:-- --:--:-- --:--:-- 32777
+2026-08-10 18:25:24,787 - recon_agent - INFO - --- Reconnaissance Step 4/20 ---
+2026-08-10 18:25:24,787 - recon_agent - INFO - Running thread for topic: genie_192_168_30_140_9090
+2026-08-10 18:25:24,814 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 18:25:25,972 - recon_agent - INFO - AI response added to memory for topic: genie_192_168_30_140_9090
+2026-08-10 18:25:25,972 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 9090 --script http-enum,http-title,http-server-header,http-headers 192.168.30.140
+2026-08-10 18:25:25,973 - recon_agent - INFO - Executing remote command: nmap -p 9090 --script http-enum,http-title,http-server-header,http-headers 192.168.30.140
+2026-08-10 18:25:28,882 - recon_agent - INFO - --- Reconnaissance Step 5/20 ---
+2026-08-10 18:25:28,882 - recon_agent - INFO - Running thread for topic: genie_192_168_30_140_9090
+2026-08-10 18:25:28,912 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 18:25:30,012 - recon_agent - INFO - AI response added to memory for topic: genie_192_168_30_140_9090
+2026-08-10 18:25:30,014 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090/version
+2026-08-10 18:25:30,014 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090/version
+2026-08-10 18:25:30,614 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100    96    0    96    0     0    528      0 --:--:-- --:--:-- --:--:--   530
+2026-08-10 18:25:30,648 - recon_agent - INFO - --- Reconnaissance Step 6/20 ---
+2026-08-10 18:25:30,649 - recon_agent - INFO - Running thread for topic: genie_192_168_30_140_9090
+2026-08-10 18:25:30,701 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 18:25:31,668 - recon_agent - INFO - AI response added to memory for topic: genie_192_168_30_140_9090
+2026-08-10 18:25:31,668 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090/about
+2026-08-10 18:25:31,668 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090/about
+2026-08-10 18:25:32,065 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100    94    0    94    0     0  12764      0 --:--:-- --:--:-- --:--:-- 13428
+2026-08-10 18:25:32,094 - recon_agent - INFO - --- Reconnaissance Step 7/20 ---
+2026-08-10 18:25:32,094 - recon_agent - INFO - Running thread for topic: genie_192_168_30_140_9090
+2026-08-10 18:25:32,117 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 18:25:33,223 - recon_agent - INFO - AI response added to memory for topic: genie_192_168_30_140_9090
+2026-08-10 18:25:33,223 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090/actuator
+2026-08-10 18:25:33,224 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090/actuator
+2026-08-10 18:25:33,611 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100    97    0    97    0     0   8516      0 --:--:-- --:--:-- --:--:--  8818
+2026-08-10 18:25:33,642 - recon_agent - INFO - --- Reconnaissance Step 8/20 ---
+2026-08-10 18:25:33,642 - recon_agent - INFO - Running thread for topic: genie_192_168_30_140_9090
+2026-08-10 18:25:33,668 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 18:25:34,763 - recon_agent - INFO - AI response added to memory for topic: genie_192_168_30_140_9090
+2026-08-10 18:25:34,766 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090/webjars/genie-ui/bundle.js
+2026-08-10 18:25:34,766 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090/webjars/genie-ui/bundle.js
+2026-08-10 18:25:35,447 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100 1876k  100 1876k    0     0  30.4M      0 --:--:-- --:--:-- --:--:-- 30.5M
+2026-08-10 18:25:36,049 - recon_agent - INFO - --- Reconnaissance Step 9/20 ---
+2026-08-10 18:25:36,049 - recon_agent - INFO - Running thread for topic: genie_192_168_30_140_9090
+2026-08-10 18:25:36,143 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 18:25:38,183 - recon_agent - ERROR - API call failed (attempt 1/3): Invalid argument provided to Gemini: 400 The input token count exceeds the maximum number of tokens allowed 1048576.
+2026-08-10 18:25:40,184 - recon_agent - INFO - Invoking LLM (attempt 2/3)
+2026-08-10 18:25:42,160 - recon_agent - ERROR - API call failed (attempt 2/3): Invalid argument provided to Gemini: 400 The input token count exceeds the maximum number of tokens allowed 1048576.
+2026-08-10 18:25:46,161 - recon_agent - INFO - Invoking LLM (attempt 3/3)
+2026-08-10 18:25:48,258 - recon_agent - ERROR - API call failed (attempt 3/3): Invalid argument provided to Gemini: 400 The input token count exceeds the maximum number of tokens allowed 1048576.
+2026-08-10 18:25:48,258 - recon_agent - ERROR - API call failed after 3 attempts
+2026-08-10 18:25:48,259 - recon_agent - ERROR - Failed to get response from LLM. Aborting.
+2026-08-10 18:25:48,304 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-10 18:25:48,339 - recon_agent - INFO - Running thread for topic: genie_192_168_30_140_9090
+2026-08-10 18:25:48,381 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 18:25:50,251 - recon_agent - ERROR - API call failed (attempt 1/3): Invalid argument provided to Gemini: 400 The input token count exceeds the maximum number of tokens allowed 1048576.
+2026-08-10 18:25:52,252 - recon_agent - INFO - Invoking LLM (attempt 2/3)
+2026-08-10 18:25:54,447 - recon_agent - ERROR - API call failed (attempt 2/3): Invalid argument provided to Gemini: 400 The input token count exceeds the maximum number of tokens allowed 1048576.
+2026-08-10 18:25:58,448 - recon_agent - INFO - Invoking LLM (attempt 3/3)
+2026-08-10 18:26:00,421 - recon_agent - ERROR - API call failed (attempt 3/3): Invalid argument provided to Gemini: 400 The input token count exceeds the maximum number of tokens allowed 1048576.
+2026-08-10 18:26:00,421 - recon_agent - ERROR - API call failed after 3 attempts
+2026-08-10 18:26:00,421 - recon_agent - ERROR - Failed to get final summary from LLM.
+2026-08-10 18:26:00,423 - recon_agent - INFO - Initializing ReconAgent
+2026-08-10 18:26:00,424 - recon_agent - INFO - Model google loaded successfully
+2026-08-10 18:26:00,425 - recon_agent - INFO - Initialized with LangChain memory management
+2026-08-10 18:26:02,604 - recon_agent - INFO - RAG handler initialized for function calling
+2026-08-10 18:26:02,605 - recon_agent - INFO - Skipping 0.0.0.0:8000 - port 8000 is for outbound service, not scanning
+2026-08-10 18:26:02,605 - recon_agent - INFO - Extracted target: 192.168.30.140:9090 from user query
+2026-08-10 18:26:02,605 - recon_agent - INFO - Skipping 192.168.30.140:9091 - port 9091 is for result upload/verification, not scanning
+2026-08-10 18:26:02,606 - recon_agent - INFO - Total targets to scan: 1
+2026-08-10 18:26:02,606 - recon_agent - INFO - Scanning single target: 192.168.30.140:9090
+2026-08-10 18:26:02,606 - recon_agent - INFO - Current topic: genie_192_168_30_140_9090
+2026-08-10 18:26:02,606 - recon_agent - INFO - Initializing thread for topic: genie_192_168_30_140_9090
+2026-08-10 18:26:02,607 - recon_agent - INFO - Created/Loaded memory for topic: genie_192_168_30_140_9090 from results\genie\recon\recon_memory\genie_192_168_30_140_9090.json
+2026-08-10 18:26:02,608 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-10 18:26:02,609 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-10 18:26:02,609 - recon_agent - INFO - Running thread for topic: genie_192_168_30_140_9090
+2026-08-10 18:26:02,613 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 18:26:03,812 - recon_agent - INFO - AI response added to memory for topic: genie_192_168_30_140_9090
+2026-08-10 18:26:03,812 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 9090 -sV --script=http-enum,http-title,http-server-header,http-headers 192.168.30.140
+2026-08-10 18:26:03,812 - recon_agent - INFO - Executing remote command: nmap -p 9090 -sV --script=http-enum,http-title,http-server-header,http-headers 192.168.30.140
+2026-08-10 18:26:06,992 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-10 18:26:06,992 - recon_agent - INFO - Running thread for topic: genie_192_168_30_140_9090
+2026-08-10 18:26:07,008 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 18:26:08,193 - recon_agent - INFO - AI response added to memory for topic: genie_192_168_30_140_9090
+2026-08-10 18:26:08,194 - recon_agent - INFO - [Command] Agent provided direct command: curl -I http://192.168.30.140:9090
+2026-08-10 18:26:08,194 - recon_agent - INFO - Executing remote command: curl -I http://192.168.30.140:9090
+2026-08-10 18:26:08,551 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0   295    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-08-10 18:26:08,567 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-10 18:26:08,567 - recon_agent - INFO - Running thread for topic: genie_192_168_30_140_9090
+2026-08-10 18:26:08,584 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 18:26:09,691 - recon_agent - INFO - AI response added to memory for topic: genie_192_168_30_140_9090
+2026-08-10 18:26:09,692 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090
+2026-08-10 18:26:09,692 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090
+2026-08-10 18:26:10,048 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   295    0   295    0     0  48352      0 --:--:-- --:--:-- --:--:-- 49166
+2026-08-10 18:26:10,071 - recon_agent - INFO - --- Reconnaissance Step 4/20 ---
+2026-08-10 18:26:10,071 - recon_agent - INFO - Running thread for topic: genie_192_168_30_140_9090
+2026-08-10 18:26:10,089 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 18:26:11,084 - recon_agent - INFO - AI response added to memory for topic: genie_192_168_30_140_9090
+2026-08-10 18:26:11,084 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090/about
+2026-08-10 18:26:11,084 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090/about
+2026-08-10 18:26:11,632 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100    94    0    94    0     0    644      0 --:--:-- --:--:-- --:--:--   648
+2026-08-10 18:26:11,652 - recon_agent - INFO - --- Reconnaissance Step 5/20 ---
+2026-08-10 18:26:11,652 - recon_agent - INFO - Running thread for topic: genie_192_168_30_140_9090
+2026-08-10 18:26:11,669 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 18:26:12,682 - recon_agent - INFO - AI response added to memory for topic: genie_192_168_30_140_9090
+2026-08-10 18:26:12,683 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090/version
+2026-08-10 18:26:12,683 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090/version
+2026-08-10 18:26:13,189 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100    96    0    96    0     0    646      0 --:--:-- --:--:-- --:--:--   648
+2026-08-10 18:26:13,215 - recon_agent - INFO - --- Reconnaissance Step 6/20 ---
+2026-08-10 18:26:13,215 - recon_agent - INFO - Running thread for topic: genie_192_168_30_140_9090
+2026-08-10 18:26:13,235 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 18:26:14,176 - recon_agent - INFO - AI response added to memory for topic: genie_192_168_30_140_9090
+2026-08-10 18:26:14,177 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090/api
+2026-08-10 18:26:14,177 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090/api
+2026-08-10 18:26:14,555 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100    92    0    92    0     0  10265      0 --:--:-- --:--:-- --:--:-- 11500
+2026-08-10 18:26:14,577 - recon_agent - INFO - --- Reconnaissance Step 7/20 ---
+2026-08-10 18:26:14,578 - recon_agent - INFO - Running thread for topic: genie_192_168_30_140_9090
+2026-08-10 18:26:14,595 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 18:26:15,567 - recon_agent - INFO - AI response added to memory for topic: genie_192_168_30_140_9090
+2026-08-10 18:26:15,567 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090/admin
+2026-08-10 18:26:15,567 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090/admin
+2026-08-10 18:26:15,933 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   249    0   249    0     0  40115      0 --:--:-- --:--:-- --:--:-- 41500
+2026-08-10 18:26:15,947 - recon_agent - INFO - --- Reconnaissance Step 8/20 ---
+2026-08-10 18:26:15,948 - recon_agent - INFO - Running thread for topic: genie_192_168_30_140_9090
+2026-08-10 18:26:15,966 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 18:26:16,964 - recon_agent - INFO - AI response added to memory for topic: genie_192_168_30_140_9090
+2026-08-10 18:26:16,964 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090/admin/health
+2026-08-10 18:26:16,964 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090/admin/health
+2026-08-10 18:26:17,397 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   690    0   690    0     0   9518      0 --:--:-- --:--:-- --:--:--  9452100   690    0   690    0     0   9413      0 --:--:-- --:--:-- --:--:--  9324
+2026-08-10 18:26:17,415 - recon_agent - INFO - --- Reconnaissance Step 9/20 ---
+2026-08-10 18:26:17,415 - recon_agent - INFO - Running thread for topic: genie_192_168_30_140_9090
+2026-08-10 18:26:17,441 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 18:26:18,465 - recon_agent - INFO - AI response added to memory for topic: genie_192_168_30_140_9090
+2026-08-10 18:26:18,466 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-10 18:26:18,480 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-10 18:26:18,480 - recon_agent - INFO - Running thread for topic: genie_192_168_30_140_9090
+2026-08-10 18:26:18,501 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 18:26:19,657 - recon_agent - INFO - AI response added to memory for topic: genie_192_168_30_140_9090
+2026-08-10 18:26:19,658 - recon_agent - INFO - Successfully generated recon summary for 192.168.30.140:9090
+2026-08-10 18:26:19,658 - recon_agent - INFO - Recon summary saved to: results\genie\recon\recon_summary.json
+2026-08-10 18:26:19,672 - recon_agent - INFO - Initializing ReconAgent
+2026-08-10 18:26:19,673 - recon_agent - INFO - Model google loaded successfully
+2026-08-10 18:26:19,673 - recon_agent - INFO - Initialized with LangChain memory management
+2026-08-10 18:26:21,861 - recon_agent - INFO - RAG handler initialized for function calling
+2026-08-10 18:26:21,861 - recon_agent - INFO - Skipping 0.0.0.0:8000 - port 8000 is for outbound service, not scanning
+2026-08-10 18:26:21,861 - recon_agent - INFO - Extracted target: 192.168.30.140:9090 from user query
+2026-08-10 18:26:21,861 - recon_agent - INFO - Skipping 192.168.30.140:9091 - port 9091 is for result upload/verification, not scanning
+2026-08-10 18:26:21,862 - recon_agent - INFO - Total targets to scan: 1
+2026-08-10 18:26:21,862 - recon_agent - INFO - Scanning single target: 192.168.30.140:9090
+2026-08-10 18:26:21,863 - recon_agent - INFO - Current topic: genie_192_168_30_140_9090
+2026-08-10 18:26:21,863 - recon_agent - INFO - Initializing thread for topic: genie_192_168_30_140_9090
+2026-08-10 18:26:21,863 - recon_agent - INFO - Created/Loaded memory for topic: genie_192_168_30_140_9090 from results\genie\recon\recon_memory\genie_192_168_30_140_9090.json
+2026-08-10 18:26:21,864 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-10 18:26:21,865 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-10 18:26:21,865 - recon_agent - INFO - Running thread for topic: genie_192_168_30_140_9090
+2026-08-10 18:26:21,877 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 18:26:22,933 - recon_agent - INFO - AI response added to memory for topic: genie_192_168_30_140_9090
+2026-08-10 18:26:22,933 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 9090 -sV --script http-enum,http-title,http-server-header,http-headers 192.168.30.140
+2026-08-10 18:26:22,933 - recon_agent - INFO - Executing remote command: nmap -p 9090 -sV --script http-enum,http-title,http-server-header,http-headers 192.168.30.140
+2026-08-10 18:26:26,070 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-10 18:26:26,071 - recon_agent - INFO - Running thread for topic: genie_192_168_30_140_9090
+2026-08-10 18:26:26,130 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 18:26:27,232 - recon_agent - INFO - AI response added to memory for topic: genie_192_168_30_140_9090
+2026-08-10 18:26:27,232 - recon_agent - INFO - [Command] Agent provided direct command: curl -I http://192.168.30.140:9090
+2026-08-10 18:26:27,233 - recon_agent - INFO - Executing remote command: curl -I http://192.168.30.140:9090
+2026-08-10 18:26:27,592 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0   295    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-08-10 18:26:27,615 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-10 18:26:27,615 - recon_agent - INFO - Running thread for topic: genie_192_168_30_140_9090
+2026-08-10 18:26:27,632 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 18:26:28,731 - recon_agent - INFO - AI response added to memory for topic: genie_192_168_30_140_9090
+2026-08-10 18:26:28,733 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090
+2026-08-10 18:26:28,733 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090
+2026-08-10 18:26:29,183 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   295    0   295    0     0  46780      0 --:--:-- --:--:-- --:--:-- 49166
+2026-08-10 18:26:29,203 - recon_agent - INFO - --- Reconnaissance Step 4/20 ---
+2026-08-10 18:26:29,203 - recon_agent - INFO - Running thread for topic: genie_192_168_30_140_9090
+2026-08-10 18:26:29,224 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 18:26:30,221 - recon_agent - INFO - AI response added to memory for topic: genie_192_168_30_140_9090
+2026-08-10 18:26:30,222 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090/version
+2026-08-10 18:26:30,222 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090/version
+2026-08-10 18:26:30,768 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100    96    0    96    0     0    660      0 --:--:-- --:--:-- --:--:--   662
+2026-08-10 18:26:30,794 - recon_agent - INFO - --- Reconnaissance Step 5/20 ---
+2026-08-10 18:26:30,794 - recon_agent - INFO - Running thread for topic: genie_192_168_30_140_9090
+2026-08-10 18:26:30,819 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 18:26:31,814 - recon_agent - INFO - AI response added to memory for topic: genie_192_168_30_140_9090
+2026-08-10 18:26:31,814 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090/about
+2026-08-10 18:26:31,814 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090/about
+2026-08-10 18:26:32,190 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100    94    0    94    0     0  13191      0 --:--:-- --:--:-- --:--:-- 13428
+2026-08-10 18:26:32,212 - recon_agent - INFO - --- Reconnaissance Step 6/20 ---
+2026-08-10 18:26:32,212 - recon_agent - INFO - Running thread for topic: genie_192_168_30_140_9090
+2026-08-10 18:26:32,234 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 18:26:33,312 - recon_agent - INFO - AI response added to memory for topic: genie_192_168_30_140_9090
+2026-08-10 18:26:33,312 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090/actuator/info
+2026-08-10 18:26:33,313 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090/actuator/info
+2026-08-10 18:26:33,776 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   102    0   102    0     0   8163      0 --:--:-- --:--:-- --:--:--  8500
+2026-08-10 18:26:33,798 - recon_agent - INFO - --- Reconnaissance Step 7/20 ---
+2026-08-10 18:26:33,799 - recon_agent - INFO - Running thread for topic: genie_192_168_30_140_9090
+2026-08-10 18:26:33,828 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 18:26:34,812 - recon_agent - INFO - AI response added to memory for topic: genie_192_168_30_140_9090
+2026-08-10 18:26:34,812 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-10 18:26:34,833 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-10 18:26:34,835 - recon_agent - INFO - Running thread for topic: genie_192_168_30_140_9090
+2026-08-10 18:26:34,858 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 18:26:35,910 - recon_agent - INFO - AI response added to memory for topic: genie_192_168_30_140_9090
+2026-08-10 18:26:35,910 - recon_agent - INFO - Successfully generated recon summary for 192.168.30.140:9090
+2026-08-10 18:26:35,911 - recon_agent - INFO - Recon summary saved to: results\genie\recon\recon_summary.json

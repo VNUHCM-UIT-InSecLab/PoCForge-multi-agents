@@ -1,0 +1,7 @@
+2026-08-10 13:25:04,162 - INFO     - Detected GitHub Security Advisory URL: https://github.com/advisories/GHSA-c3h9-q3jx-w7fc
+2026-08-10 13:25:04,163 - INFO     - Advisory ID: GHSA-c3h9-q3jx-w7fc
+2026-08-10 13:25:04,164 - INFO     - Fetching via web scraping...
+2026-08-10 13:25:05,669 - INFO     - Found CVE ID(s): CVE-2024-5314
+2026-08-10 13:25:05,670 - INFO     - Successfully extracted content from GitHub Security Advisory via web scraping
+2026-08-10 13:25:06,687 - INFO     - Fetching content from URL using undetected-chromedriver: https://www.incibe.es/en/incibe-cert/notices/aviso/multiple-vulnerabilities-dolibarrs-erp-cms...
+2026-08-10 13:25:30,056 - INFO     - Found CVE ID(s): CVE-2024-5314, CVE-2024-5315

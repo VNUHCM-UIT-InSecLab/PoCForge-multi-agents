@@ -1,0 +1,22 @@
+2026-08-07 17:11:25,256 - INFO     - Initializing SearchAgent...
+2026-08-07 17:11:34,953 - INFO     - Starting comprehensive search for CVE: CVE-2017-7494
+2026-08-07 17:11:34,953 - INFO     - Searching for Nuclei template for: CVE-2017-7494
+2026-08-07 17:11:35,856 - INFO     - No Nuclei template found for CVE-2017-7494
+2026-08-07 17:11:35,856 - INFO     - Searching GitHub for repositories related to: CVE-2017-7494
+2026-08-07 17:11:36,869 - INFO     - Fetching content from high-scored GitHub repo: d3fudd/CVE-2017-7494_SambaCry (Score: 6.46)
+2026-08-07 17:11:38,842 - INFO     - LLM filter decision: useful
+2026-08-07 17:11:38,842 - INFO     -   -> Found useful code file exploit.py. URL: https://raw.githubusercontent.com/d3fudd/CVE-2017-7494_SambaCry/main/exploit.py
+2026-08-07 17:11:40,333 - INFO     - LLM filter decision: useless
+2026-08-07 17:11:40,333 - INFO     -   -> paths.txt judged NOT useful, skipping.
+2026-08-07 17:11:40,333 - INFO     - Fetching content from high-scored GitHub repo: opsxcq/exploit-CVE-2017-7494 (Score: 2.95)
+2026-08-07 17:11:42,126 - INFO     - LLM filter decision: useful
+2026-08-07 17:11:42,127 - INFO     -   -> Found useful code file exploit.py. URL: https://raw.githubusercontent.com/opsxcq/exploit-CVE-2017-7494/master/exploit.py
+2026-08-07 17:11:43,624 - INFO     - LLM filter decision: useful
+2026-08-07 17:11:43,624 - INFO     -   -> Found useful code file requirements.txt. URL: https://raw.githubusercontent.com/opsxcq/exploit-CVE-2017-7494/master/requirements.txt
+2026-08-07 17:11:43,625 - INFO     - Processing GitHub PoC: https://raw.githubusercontent.com/d3fudd/CVE-2017-7494_SambaCry/main/exploit.py
+2026-08-07 17:12:00,967 - INFO     - Saved template to results\vm9\planning\search_results\CVE-2017-7494\github\repo1_exploit.py_template.md
+2026-08-07 17:12:00,967 - INFO     - Processing GitHub PoC: https://raw.githubusercontent.com/opsxcq/exploit-CVE-2017-7494/master/exploit.py
+2026-08-07 17:12:18,097 - INFO     - Saved template to results\vm9\planning\search_results\CVE-2017-7494\github\repo2_exploit.py_template.md
+2026-08-07 17:12:18,097 - INFO     - Processing GitHub PoC: https://raw.githubusercontent.com/opsxcq/exploit-CVE-2017-7494/master/requirements.txt
+2026-08-07 17:13:10,735 - INFO     - Saved template to results\vm9\planning\search_results\CVE-2017-7494\github\repo3_requirements.txt_template.md
+2026-08-07 17:13:10,735 - INFO     - Search completed. Generated 3 templates.

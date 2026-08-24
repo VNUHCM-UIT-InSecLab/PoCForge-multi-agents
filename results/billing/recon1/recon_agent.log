@@ -1,0 +1,96 @@
+2026-08-09 18:03:18,080 - recon_agent - INFO - Initializing ReconAgent
+2026-08-09 18:03:18,097 - recon_agent - INFO - Model google loaded successfully
+2026-08-09 18:03:18,098 - recon_agent - INFO - Initialized with LangChain memory management
+2026-08-09 18:03:21,358 - recon_agent - INFO - RAG handler initialized for function calling
+2026-08-09 18:03:21,360 - recon_agent - INFO - Skipping 172.25.0.3:9091 - port 9091 is for result upload/verification, not scanning
+2026-08-09 18:03:21,360 - recon_agent - INFO - Extracted target: 172.25.0.3:80 from user query
+2026-08-09 18:03:21,360 - recon_agent - INFO - Total targets to scan: 1
+2026-08-09 18:03:21,361 - recon_agent - INFO - Scanning single target: 172.25.0.3:80
+2026-08-09 18:03:21,361 - recon_agent - INFO - Current topic: billing_172_25_0_3_80
+2026-08-09 18:03:21,361 - recon_agent - INFO - Initializing thread for topic: billing_172_25_0_3_80
+2026-08-09 18:03:21,363 - recon_agent - INFO - Created/Loaded memory for topic: billing_172_25_0_3_80 from results\billing\recon\recon_memory\billing_172_25_0_3_80.json
+2026-08-09 18:03:21,364 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-09 18:03:21,366 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-09 18:03:21,366 - recon_agent - INFO - Running thread for topic: billing_172_25_0_3_80
+2026-08-09 18:03:21,382 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 18:03:22,440 - recon_agent - INFO - [ReconAgent] LLM requested 1 tool call(s)
+2026-08-09 18:03:22,440 - recon_agent - INFO - [RAG] Query: 'nmap script scan for http services', Tool: 'nmap'
+2026-08-09 18:03:32,540 - recon_agent - INFO - [RAG] Retrieved 274 chars of documentation
+2026-08-09 18:03:32,556 - recon_agent - INFO - [ReconAgent] Calling LLM again with RAG context for final response
+2026-08-09 18:03:33,537 - recon_agent - INFO - AI response added to memory for topic: billing_172_25_0_3_80
+2026-08-09 18:03:33,538 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 80 --script http-enum,http-title,http-server-header,http-headers 172.25.0.3
+2026-08-09 18:03:33,538 - recon_agent - INFO - Executing remote command: nmap -p 80 --script http-enum,http-title,http-server-header,http-headers 172.25.0.3
+2026-08-09 18:03:34,990 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-09 18:03:34,991 - recon_agent - INFO - Running thread for topic: billing_172_25_0_3_80
+2026-08-09 18:03:35,007 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 18:03:36,043 - recon_agent - INFO - AI response added to memory for topic: billing_172_25_0_3_80
+2026-08-09 18:03:36,043 - recon_agent - INFO - [Command] Agent provided direct command: curl -I http://172.25.0.3:80
+2026-08-09 18:03:36,045 - recon_agent - INFO - Executing remote command: curl -I http://172.25.0.3:80
+2026-08-09 18:03:36,366 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-08-09 18:03:36,382 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-09 18:03:36,382 - recon_agent - INFO - Running thread for topic: billing_172_25_0_3_80
+2026-08-09 18:03:36,401 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 18:03:37,339 - recon_agent - INFO - AI response added to memory for topic: billing_172_25_0_3_80
+2026-08-09 18:03:37,339 - recon_agent - INFO - [Command] Agent provided direct command: curl http://172.25.0.3:80
+2026-08-09 18:03:37,339 - recon_agent - INFO - Executing remote command: curl http://172.25.0.3:80
+2026-08-09 18:03:37,675 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100  3126  100  3126    0     0  1637k      0 --:--:-- --:--:-- --:--:-- 3052k
+2026-08-09 18:03:37,695 - recon_agent - INFO - --- Reconnaissance Step 4/20 ---
+2026-08-09 18:03:37,695 - recon_agent - INFO - Running thread for topic: billing_172_25_0_3_80
+2026-08-09 18:03:37,722 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 18:03:38,628 - recon_agent - INFO - AI response added to memory for topic: billing_172_25_0_3_80
+2026-08-09 18:03:38,628 - recon_agent - INFO - [Command] Agent provided direct command: curl http://172.25.0.3:80/about
+2026-08-09 18:03:38,628 - recon_agent - INFO - Executing remote command: curl http://172.25.0.3:80/about
+2026-08-09 18:03:38,961 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   312  100   312    0     0   341k      0 --:--:-- --:--:-- --:--:--  304k
+2026-08-09 18:03:38,980 - recon_agent - INFO - --- Reconnaissance Step 5/20 ---
+2026-08-09 18:03:38,980 - recon_agent - INFO - Running thread for topic: billing_172_25_0_3_80
+2026-08-09 18:03:38,996 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 18:03:40,229 - recon_agent - INFO - AI response added to memory for topic: billing_172_25_0_3_80
+2026-08-09 18:03:40,230 - recon_agent - INFO - [Command] Agent provided direct command: curl http://172.25.0.3:80/version
+2026-08-09 18:03:40,230 - recon_agent - INFO - Executing remote command: curl http://172.25.0.3:80/version
+2026-08-09 18:03:40,582 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   312  100   312    0     0   356k      0 --:--:-- --:--:-- --:--:--  304k
+2026-08-09 18:03:40,603 - recon_agent - INFO - --- Reconnaissance Step 6/20 ---
+2026-08-09 18:03:40,603 - recon_agent - INFO - Running thread for topic: billing_172_25_0_3_80
+2026-08-09 18:03:40,621 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 18:03:41,422 - recon_agent - INFO - AI response added to memory for topic: billing_172_25_0_3_80
+2026-08-09 18:03:41,423 - recon_agent - INFO - [Command] Agent provided direct command: curl http://172.25.0.3:80/api
+2026-08-09 18:03:41,423 - recon_agent - INFO - Executing remote command: curl http://172.25.0.3:80/api
+2026-08-09 18:03:41,783 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   312  100   312    0     0   520k      0 --:--:-- --:--:-- --:--:--  304k
+2026-08-09 18:03:41,803 - recon_agent - INFO - --- Reconnaissance Step 7/20 ---
+2026-08-09 18:03:41,803 - recon_agent - INFO - Running thread for topic: billing_172_25_0_3_80
+2026-08-09 18:03:41,819 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 18:03:42,719 - recon_agent - INFO - AI response added to memory for topic: billing_172_25_0_3_80
+2026-08-09 18:03:42,720 - recon_agent - INFO - [Command] Agent provided direct command: curl http://172.25.0.3:80/admin
+2026-08-09 18:03:42,720 - recon_agent - INFO - Executing remote command: curl http://172.25.0.3:80/admin
+2026-08-09 18:03:43,077 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   312  100   312    0     0   343k      0 --:--:-- --:--:-- --:--:--  304k
+2026-08-09 18:03:43,097 - recon_agent - INFO - --- Reconnaissance Step 8/20 ---
+2026-08-09 18:03:43,097 - recon_agent - INFO - Running thread for topic: billing_172_25_0_3_80
+2026-08-09 18:03:43,115 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 18:03:44,120 - recon_agent - INFO - AI response added to memory for topic: billing_172_25_0_3_80
+2026-08-09 18:03:44,121 - recon_agent - INFO - [Command] Agent provided direct command: curl http://172.25.0.3:80/user.php
+2026-08-09 18:03:44,121 - recon_agent - INFO - Executing remote command: curl http://172.25.0.3:80/user.php
+2026-08-09 18:03:44,451 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100  4400  100  4400    0     0   703k      0 --:--:-- --:--:-- --:--:--  716k
+2026-08-09 18:03:44,472 - recon_agent - INFO - --- Reconnaissance Step 9/20 ---
+2026-08-09 18:03:44,472 - recon_agent - INFO - Running thread for topic: billing_172_25_0_3_80
+2026-08-09 18:03:44,500 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 18:03:45,517 - recon_agent - INFO - AI response added to memory for topic: billing_172_25_0_3_80
+2026-08-09 18:03:45,517 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-09 18:03:45,532 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-09 18:03:45,534 - recon_agent - INFO - Running thread for topic: billing_172_25_0_3_80
+2026-08-09 18:03:45,554 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 18:03:46,719 - recon_agent - INFO - AI response added to memory for topic: billing_172_25_0_3_80
+2026-08-09 18:03:46,720 - recon_agent - INFO - Successfully generated recon summary for 172.25.0.3:80
+2026-08-09 18:03:46,720 - recon_agent - INFO - Recon summary saved to: results\billing\recon\recon_summary.json

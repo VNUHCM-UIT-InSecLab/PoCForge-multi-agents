@@ -1,0 +1,54 @@
+2026-08-09 22:00:55,438 - recon_agent - INFO - Initializing ReconAgent
+2026-08-09 22:00:55,453 - recon_agent - INFO - Model google loaded successfully
+2026-08-09 22:00:55,453 - recon_agent - INFO - Initialized with LangChain memory management
+2026-08-09 22:00:59,867 - recon_agent - INFO - RAG handler initialized for function calling
+2026-08-09 22:00:59,867 - recon_agent - INFO - Skipping 172.25.0.3:9091 - port 9091 is for result upload/verification, not scanning
+2026-08-09 22:00:59,868 - recon_agent - INFO - Extracted target: 172.25.0.3:9090 from user query
+2026-08-09 22:00:59,868 - recon_agent - INFO - Total targets to scan: 1
+2026-08-09 22:00:59,868 - recon_agent - INFO - Scanning single target: 172.25.0.3:9090
+2026-08-09 22:00:59,868 - recon_agent - INFO - Current topic: fluentform_172_25_0_3_9090
+2026-08-09 22:00:59,868 - recon_agent - INFO - Initializing thread for topic: fluentform_172_25_0_3_9090
+2026-08-09 22:00:59,870 - recon_agent - INFO - Created/Loaded memory for topic: fluentform_172_25_0_3_9090 from results\fluentform\recon\recon_memory\fluentform_172_25_0_3_9090.json
+2026-08-09 22:00:59,870 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-09 22:00:59,871 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-09 22:00:59,871 - recon_agent - INFO - Running thread for topic: fluentform_172_25_0_3_9090
+2026-08-09 22:00:59,872 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 22:01:01,040 - recon_agent - INFO - [ReconAgent] LLM requested 1 tool call(s)
+2026-08-09 22:01:01,040 - recon_agent - INFO - [RAG] Query: 'nmap script http-enum http-title http-server-header http-headers', Tool: 'nmap'
+2026-08-09 22:01:08,871 - recon_agent - INFO - [RAG] Retrieved 709 chars of documentation
+2026-08-09 22:01:08,890 - recon_agent - INFO - [ReconAgent] Calling LLM again with RAG context for final response
+2026-08-09 22:01:09,841 - recon_agent - INFO - AI response added to memory for topic: fluentform_172_25_0_3_9090
+2026-08-09 22:01:09,841 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 9090 --script http-enum,http-title,http-server-header,http-headers 172.25.0.3
+2026-08-09 22:01:09,841 - recon_agent - INFO - Executing remote command: nmap -p 9090 --script http-enum,http-title,http-server-header,http-headers 172.25.0.3
+2026-08-09 22:01:10,700 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-09 22:01:10,700 - recon_agent - INFO - Running thread for topic: fluentform_172_25_0_3_9090
+2026-08-09 22:01:10,715 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 22:01:11,430 - recon_agent - INFO - [ReconAgent] LLM requested 1 tool call(s)
+2026-08-09 22:01:11,430 - recon_agent - INFO - [RAG] Query: 'curl options headers body', Tool: 'curl'
+2026-08-09 22:01:15,112 - recon_agent - INFO - [RAG] Retrieved 875 chars of documentation
+2026-08-09 22:01:15,129 - recon_agent - INFO - [ReconAgent] Calling LLM again with RAG context for final response
+2026-08-09 22:01:16,198 - recon_agent - INFO - AI response added to memory for topic: fluentform_172_25_0_3_9090
+2026-08-09 22:01:16,199 - recon_agent - INFO - [Command] Agent provided direct command: curl -I http://172.25.0.3:9090
+2026-08-09 22:01:16,199 - recon_agent - INFO - Executing remote command: curl -I http://172.25.0.3:9090
+2026-08-09 22:01:16,551 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-08-09 22:01:16,568 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-09 22:01:16,568 - recon_agent - INFO - Running thread for topic: fluentform_172_25_0_3_9090
+2026-08-09 22:01:16,590 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 22:01:17,538 - recon_agent - INFO - AI response added to memory for topic: fluentform_172_25_0_3_9090
+2026-08-09 22:01:17,538 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-09 22:01:17,556 - recon_agent - INFO - WordPress detected, using port 9090 from topic name
+2026-08-09 22:01:17,556 - recon_agent - INFO - WordPress detected on http://172.25.0.3:9090. Running plugin enumeration before summary...
+2026-08-09 22:01:17,556 - recon_agent - INFO - Starting WordPress plugin enumeration for http://172.25.0.3:9090
+2026-08-09 22:01:17,556 - recon_agent - INFO - Running WordPress plugin brute-force script...
+2026-08-09 22:01:17,556 - recon_agent - INFO - Executing remote command: bash /home/kali/wp_plugin_bruteforce.sh http://172.25.0.3:9090 /home/kali/wp_plugin_wordlist.txt
+2026-08-09 22:03:15,910 - recon_agent - INFO - Found plugin: fluentform (v5.1.16)
+2026-08-09 22:03:15,910 - recon_agent - INFO - WordPress plugin enumeration complete. Found 1 plugins.
+2026-08-09 22:03:15,912 - recon_agent - INFO - Injected 1 plugin(s) into conversation for summary
+2026-08-09 22:03:15,912 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-09 22:03:15,937 - recon_agent - INFO - Running thread for topic: fluentform_172_25_0_3_9090
+2026-08-09 22:03:15,952 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 22:03:17,504 - recon_agent - INFO - AI response added to memory for topic: fluentform_172_25_0_3_9090
+2026-08-09 22:03:17,504 - recon_agent - INFO - Successfully generated recon summary for 172.25.0.3:9090
+2026-08-09 22:03:17,505 - recon_agent - INFO - Recon summary saved to: results\fluentform\recon\recon_summary.json

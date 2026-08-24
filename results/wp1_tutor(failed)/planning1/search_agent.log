@@ -1,0 +1,20 @@
+2026-08-10 20:07:49,998 - INFO     - Initializing SearchAgent...
+2026-08-10 20:08:01,156 - INFO     - Starting comprehensive search for CVE: CVE-2024-4223
+2026-08-10 20:08:01,156 - INFO     - Searching GitHub for repositories related to: CVE-2024-4223
+2026-08-10 20:08:04,594 - INFO     - LLM filter decision: useless
+2026-08-10 20:08:04,594 - INFO     -   -> Advisory body judged NOT useful: GHSA-xmv2-92jh-84fp
+2026-08-10 20:08:04,595 - INFO     - Found 2 advisory reference candidate(s) for CVE-2024-4223
+2026-08-10 20:08:20,916 - INFO     - LLM filter decision: useless
+2026-08-10 20:08:20,916 - INFO     -   -> Advisory reference judged NOT useful: https://plugins.trac.wordpress.org/changeset/3086489
+2026-08-10 20:08:33,708 - INFO     - LLM filter decision: useless
+2026-08-10 20:08:33,708 - INFO     -   -> Advisory reference judged NOT useful: https://www.wordfence.com/threat-intel/vulnerabilities/id/ce4c4395-6d1a-4d5f-885f-383e5c44c0f8?source=cve
+2026-08-10 20:08:33,708 - INFO     - Searching GitHub Issues with context query: 'Tutor LMS Plugin v2.0, 2.1, 2.2, 2.3, 2.4, 2.5, 2.6, 2.7.0'
+2026-08-10 20:08:34,744 - INFO     - Searching for Nuclei template for: CVE-2024-4223
+2026-08-10 20:08:35,267 - INFO     - No Nuclei template found for CVE-2024-4223
+2026-08-10 20:08:35,267 - INFO     - Searching ExploitDB for: CVE-2024-4223
+2026-08-10 20:08:35,268 - INFO     - Executing remote command: searchsploit --cve 2024-4223 --disable-colour
+2026-08-10 20:08:35,615 - INFO     - Executing remote command: searchsploit --cve 2024-4223 --disable-colour
+2026-08-10 20:08:36,035 - INFO     - No exploits found on ExploitDB for CVE-2024-4223
+2026-08-10 20:08:36,035 - INFO     - Searching huntr.com for: CVE-2024-4223
+2026-08-10 20:08:37,547 - ERROR    - huntr.com search API request failed: 401 Client Error: Unauthorized for url: https://www.googleapis.com/customsearch/v1?q=%22CVE-2024-4223%22&key=AQ.Ab8RN6IZWv0wbYSTnt0YZvJFxdtjmE1Qd95t1Z0QmQD3y1eXIA&cx=03ec1775cce27464b&num=10
+2026-08-10 20:08:37,549 - INFO     - Search completed. Generated 0 templates.

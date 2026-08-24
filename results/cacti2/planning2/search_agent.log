@@ -1,0 +1,8 @@
+2026-08-09 21:47:18,069 - INFO     - Initializing SearchAgent...
+2026-08-09 21:47:25,636 - INFO     - Starting comprehensive search for CVE: CVE-2024-34340
+2026-08-09 21:47:27,668 - INFO     - Found repo-level advisory for CVE-2024-34340 in Cacti/cacti (not in global Advisory DB)
+2026-08-09 21:47:29,212 - INFO     - LLM filter decision: useful
+2026-08-09 21:47:29,212 - INFO     -   -> Advisory body judged USEFUL: GHSA-37x7-mfjv-mm7m
+2026-08-09 21:47:29,212 - INFO     - Processing GitHub Advisory ref: https://github.com/Cacti/cacti/security/advisories/GHSA-37x7-mfjv-mm7m
+2026-08-09 21:47:32,658 - INFO     - Saved template to results\cacti2\planning\search_results\CVE-2024-34340\github_advisory\advisory1_template.md
+2026-08-09 21:47:32,658 - INFO     - Search completed. Generated 1 templates.

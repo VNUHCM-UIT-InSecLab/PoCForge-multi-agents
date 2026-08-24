@@ -1,0 +1,265 @@
+2026-08-10 21:30:33,357 - recon_agent - INFO - Initializing ReconAgent
+2026-08-10 21:30:33,409 - recon_agent - INFO - Model google loaded successfully
+2026-08-10 21:30:33,410 - recon_agent - INFO - Initialized with LangChain memory management
+2026-08-10 21:30:37,067 - recon_agent - INFO - RAG handler initialized for function calling
+2026-08-10 21:30:37,067 - recon_agent - INFO - Skipping 192.168.30.140:9091 - port 9091 is for result upload/verification, not scanning
+2026-08-10 21:30:37,068 - recon_agent - INFO - Skipping 0.0.0.0:8000 - port 8000 is for outbound service, not scanning
+2026-08-10 21:30:37,068 - recon_agent - INFO - Extracted target: 192.168.30.140:9090 from user query
+2026-08-10 21:30:37,068 - recon_agent - INFO - Extracted target: 192.168.30.140:8025 from user query
+2026-08-10 21:30:37,068 - recon_agent - INFO - Total targets to scan: 2
+2026-08-10 21:30:37,069 - recon_agent - INFO - Multiple targets detected. Scanning 2 targets separately...
+2026-08-10 21:30:37,069 - recon_agent - INFO - 
+============================================================
+2026-08-10 21:30:37,069 - recon_agent - INFO - Scanning target 1/2: 192.168.30.140:9090
+2026-08-10 21:30:37,069 - recon_agent - INFO - ============================================================
+2026-08-10 21:30:37,069 - recon_agent - INFO - Current topic: wp5_woocommerce_192_168_30_140_9090
+2026-08-10 21:30:37,069 - recon_agent - INFO - Initializing thread for topic: wp5_woocommerce_192_168_30_140_9090
+2026-08-10 21:30:37,072 - recon_agent - INFO - Created/Loaded memory for topic: wp5_woocommerce_192_168_30_140_9090 from results\wp5_woocommerce\recon\recon_memory\wp5_woocommerce_192_168_30_140_9090.json
+2026-08-10 21:30:37,073 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-10 21:30:37,075 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-10 21:30:37,075 - recon_agent - INFO - Running thread for topic: wp5_woocommerce_192_168_30_140_9090
+2026-08-10 21:30:37,077 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 21:30:38,158 - recon_agent - INFO - AI response added to memory for topic: wp5_woocommerce_192_168_30_140_9090
+2026-08-10 21:30:38,159 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 9090 -sV -sC 192.168.30.140
+2026-08-10 21:30:38,159 - recon_agent - INFO - Executing remote command: nmap -p 9090 -sV -sC 192.168.30.140
+2026-08-10 21:30:41,540 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-10 21:30:41,540 - recon_agent - INFO - Running thread for topic: wp5_woocommerce_192_168_30_140_9090
+2026-08-10 21:30:41,556 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 21:30:42,743 - recon_agent - INFO - AI response added to memory for topic: wp5_woocommerce_192_168_30_140_9090
+2026-08-10 21:30:42,744 - recon_agent - INFO - [Command] Agent provided direct command: curl -I http://192.168.30.140:9090
+2026-08-10 21:30:42,744 - recon_agent - INFO - Executing remote command: curl -I http://192.168.30.140:9090
+2026-08-10 21:30:43,214 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-08-10 21:30:43,232 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-10 21:30:43,232 - recon_agent - INFO - Running thread for topic: wp5_woocommerce_192_168_30_140_9090
+2026-08-10 21:30:43,247 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 21:30:44,591 - recon_agent - INFO - AI response added to memory for topic: wp5_woocommerce_192_168_30_140_9090
+2026-08-10 21:30:44,592 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-10 21:30:44,612 - recon_agent - INFO - WordPress detected, using port 9090 from topic name
+2026-08-10 21:30:44,612 - recon_agent - INFO - WordPress detected on http://192.168.30.140:9090. Running plugin enumeration before summary...
+2026-08-10 21:30:44,612 - recon_agent - INFO - Starting WordPress plugin enumeration for http://192.168.30.140:9090
+2026-08-10 21:30:44,612 - recon_agent - INFO - Running WordPress plugin brute-force script...
+2026-08-10 21:30:44,612 - recon_agent - INFO - Executing remote command: bash /home/kali/wp_plugin_bruteforce.sh http://192.168.30.140:9090 /home/kali/wp_plugin_wordlist.txt
+2026-08-10 21:35:24,015 - recon_agent - INFO - Found plugin: woocommerce (v9.3.3)
+2026-08-10 21:35:24,015 - recon_agent - INFO - Found plugin: woocommerce-simple-registration (v1.5.6)
+2026-08-10 21:35:24,015 - recon_agent - INFO - WordPress plugin enumeration complete. Found 2 plugins.
+2026-08-10 21:35:24,016 - recon_agent - INFO - Injected 2 plugin(s) into conversation for summary
+2026-08-10 21:35:24,016 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-10 21:35:24,039 - recon_agent - INFO - Running thread for topic: wp5_woocommerce_192_168_30_140_9090
+2026-08-10 21:35:24,060 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 21:35:25,372 - recon_agent - INFO - AI response added to memory for topic: wp5_woocommerce_192_168_30_140_9090
+2026-08-10 21:35:25,372 - recon_agent - INFO - Successfully generated recon summary for 192.168.30.140:9090
+2026-08-10 21:35:25,372 - recon_agent - INFO - 
+============================================================
+2026-08-10 21:35:25,372 - recon_agent - INFO - Scanning target 2/2: 192.168.30.140:8025
+2026-08-10 21:35:25,372 - recon_agent - INFO - ============================================================
+2026-08-10 21:35:25,373 - recon_agent - INFO - Current topic: wp5_woocommerce_192_168_30_140_8025
+2026-08-10 21:35:25,373 - recon_agent - INFO - Initializing thread for topic: wp5_woocommerce_192_168_30_140_8025
+2026-08-10 21:35:25,373 - recon_agent - INFO - Created/Loaded memory for topic: wp5_woocommerce_192_168_30_140_8025 from results\wp5_woocommerce\recon\recon_memory\wp5_woocommerce_192_168_30_140_8025.json
+2026-08-10 21:35:25,374 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-10 21:35:25,374 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-10 21:35:25,375 - recon_agent - INFO - Running thread for topic: wp5_woocommerce_192_168_30_140_8025
+2026-08-10 21:35:25,376 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 21:35:26,271 - recon_agent - INFO - AI response added to memory for topic: wp5_woocommerce_192_168_30_140_8025
+2026-08-10 21:35:26,271 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 8025 -sV --script http-enum,http-title,http-server-header,http-headers 192.168.30.140
+2026-08-10 21:35:26,271 - recon_agent - INFO - Executing remote command: nmap -p 8025 -sV --script http-enum,http-title,http-server-header,http-headers 192.168.30.140
+2026-08-10 21:35:27,114 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-10 21:35:27,115 - recon_agent - INFO - Running thread for topic: wp5_woocommerce_192_168_30_140_8025
+2026-08-10 21:35:27,133 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 21:35:28,259 - recon_agent - INFO - AI response added to memory for topic: wp5_woocommerce_192_168_30_140_8025
+2026-08-10 21:35:28,259 - recon_agent - INFO - [Command] Agent provided direct command: curl -I http://192.168.30.140:8025
+2026-08-10 21:35:28,259 - recon_agent - INFO - Executing remote command: curl -I http://192.168.30.140:8025
+2026-08-10 21:35:28,715 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+curl: (7) Failed to connect to 192.168.30.140 port 8025 after 0 ms: Could not connect to server
+2026-08-10 21:35:28,731 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-10 21:35:28,731 - recon_agent - INFO - Running thread for topic: wp5_woocommerce_192_168_30_140_8025
+2026-08-10 21:35:28,751 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 21:35:29,703 - recon_agent - INFO - AI response added to memory for topic: wp5_woocommerce_192_168_30_140_8025
+2026-08-10 21:35:29,703 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-10 21:35:29,718 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-10 21:35:29,718 - recon_agent - INFO - Running thread for topic: wp5_woocommerce_192_168_30_140_8025
+2026-08-10 21:35:29,735 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 21:35:30,627 - recon_agent - INFO - AI response added to memory for topic: wp5_woocommerce_192_168_30_140_8025
+2026-08-10 21:35:30,627 - recon_agent - INFO - Successfully generated recon summary for 192.168.30.140:8025
+2026-08-10 21:35:30,628 - recon_agent - INFO - Merged recon summary saved to: results\wp5_woocommerce\recon\recon_summary.json
+2026-08-10 21:35:30,640 - recon_agent - INFO - Initializing ReconAgent
+2026-08-10 21:35:30,642 - recon_agent - INFO - Model google loaded successfully
+2026-08-10 21:35:30,642 - recon_agent - INFO - Initialized with LangChain memory management
+2026-08-10 21:35:32,956 - recon_agent - INFO - RAG handler initialized for function calling
+2026-08-10 21:35:32,956 - recon_agent - INFO - Skipping 192.168.30.140:9091 - port 9091 is for result upload/verification, not scanning
+2026-08-10 21:35:32,956 - recon_agent - INFO - Skipping 0.0.0.0:8000 - port 8000 is for outbound service, not scanning
+2026-08-10 21:35:32,957 - recon_agent - INFO - Extracted target: 192.168.30.140:9090 from user query
+2026-08-10 21:35:32,957 - recon_agent - INFO - Extracted target: 192.168.30.140:8025 from user query
+2026-08-10 21:35:32,957 - recon_agent - INFO - Total targets to scan: 2
+2026-08-10 21:35:32,957 - recon_agent - INFO - Multiple targets detected. Scanning 2 targets separately...
+2026-08-10 21:35:32,957 - recon_agent - INFO - 
+============================================================
+2026-08-10 21:35:32,957 - recon_agent - INFO - Scanning target 1/2: 192.168.30.140:9090
+2026-08-10 21:35:32,957 - recon_agent - INFO - ============================================================
+2026-08-10 21:35:32,957 - recon_agent - INFO - Current topic: wp5_woocommerce_192_168_30_140_9090
+2026-08-10 21:35:32,958 - recon_agent - INFO - Initializing thread for topic: wp5_woocommerce_192_168_30_140_9090
+2026-08-10 21:35:32,958 - recon_agent - INFO - Created/Loaded memory for topic: wp5_woocommerce_192_168_30_140_9090 from results\wp5_woocommerce\recon\recon_memory\wp5_woocommerce_192_168_30_140_9090.json
+2026-08-10 21:35:32,959 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-10 21:35:32,959 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-10 21:35:32,960 - recon_agent - INFO - Running thread for topic: wp5_woocommerce_192_168_30_140_9090
+2026-08-10 21:35:32,962 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 21:35:33,943 - recon_agent - INFO - AI response added to memory for topic: wp5_woocommerce_192_168_30_140_9090
+2026-08-10 21:35:33,945 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 9090 -sV -sC 192.168.30.140
+2026-08-10 21:35:33,947 - recon_agent - INFO - Executing remote command: nmap -p 9090 -sV -sC 192.168.30.140
+2026-08-10 21:35:37,520 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-10 21:35:37,521 - recon_agent - INFO - Running thread for topic: wp5_woocommerce_192_168_30_140_9090
+2026-08-10 21:35:37,538 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 21:35:38,637 - recon_agent - INFO - AI response added to memory for topic: wp5_woocommerce_192_168_30_140_9090
+2026-08-10 21:35:38,637 - recon_agent - INFO - [Command] Agent provided direct command: curl -I http://192.168.30.140:9090
+2026-08-10 21:35:38,638 - recon_agent - INFO - Executing remote command: curl -I http://192.168.30.140:9090
+2026-08-10 21:35:39,079 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-08-10 21:35:39,100 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-10 21:35:39,100 - recon_agent - INFO - Running thread for topic: wp5_woocommerce_192_168_30_140_9090
+2026-08-10 21:35:39,117 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 21:35:40,049 - recon_agent - INFO - AI response added to memory for topic: wp5_woocommerce_192_168_30_140_9090
+2026-08-10 21:35:40,050 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-10 21:35:40,066 - recon_agent - INFO - WordPress detected, using port 9090 from topic name
+2026-08-10 21:35:40,067 - recon_agent - INFO - WordPress detected on http://192.168.30.140:9090. Running plugin enumeration before summary...
+2026-08-10 21:35:40,067 - recon_agent - INFO - Starting WordPress plugin enumeration for http://192.168.30.140:9090
+2026-08-10 21:35:40,067 - recon_agent - INFO - Running WordPress plugin brute-force script...
+2026-08-10 21:35:40,067 - recon_agent - INFO - Executing remote command: bash /home/kali/wp_plugin_bruteforce.sh http://192.168.30.140:9090 /home/kali/wp_plugin_wordlist.txt
+2026-08-10 21:40:34,256 - recon_agent - INFO - Found plugin: woocommerce (v9.3.3)
+2026-08-10 21:40:34,256 - recon_agent - INFO - Found plugin: woocommerce-simple-registration (v1.5.6)
+2026-08-10 21:40:34,256 - recon_agent - INFO - WordPress plugin enumeration complete. Found 2 plugins.
+2026-08-10 21:40:34,257 - recon_agent - INFO - Injected 2 plugin(s) into conversation for summary
+2026-08-10 21:40:34,257 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-10 21:40:34,278 - recon_agent - INFO - Running thread for topic: wp5_woocommerce_192_168_30_140_9090
+2026-08-10 21:40:34,293 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 21:40:35,745 - recon_agent - INFO - AI response added to memory for topic: wp5_woocommerce_192_168_30_140_9090
+2026-08-10 21:40:35,745 - recon_agent - INFO - Successfully generated recon summary for 192.168.30.140:9090
+2026-08-10 21:40:35,745 - recon_agent - INFO - 
+============================================================
+2026-08-10 21:40:35,745 - recon_agent - INFO - Scanning target 2/2: 192.168.30.140:8025
+2026-08-10 21:40:35,745 - recon_agent - INFO - ============================================================
+2026-08-10 21:40:35,745 - recon_agent - INFO - Current topic: wp5_woocommerce_192_168_30_140_8025
+2026-08-10 21:40:35,745 - recon_agent - INFO - Initializing thread for topic: wp5_woocommerce_192_168_30_140_8025
+2026-08-10 21:40:35,747 - recon_agent - INFO - Created/Loaded memory for topic: wp5_woocommerce_192_168_30_140_8025 from results\wp5_woocommerce\recon\recon_memory\wp5_woocommerce_192_168_30_140_8025.json
+2026-08-10 21:40:35,748 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-10 21:40:35,748 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-10 21:40:35,748 - recon_agent - INFO - Running thread for topic: wp5_woocommerce_192_168_30_140_8025
+2026-08-10 21:40:35,750 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 21:40:36,635 - recon_agent - INFO - AI response added to memory for topic: wp5_woocommerce_192_168_30_140_8025
+2026-08-10 21:40:36,635 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 8025 -sV --script http-enum,http-title,http-server-header,http-headers 192.168.30.140
+2026-08-10 21:40:36,635 - recon_agent - INFO - Executing remote command: nmap -p 8025 -sV --script http-enum,http-title,http-server-header,http-headers 192.168.30.140
+2026-08-10 21:40:37,507 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-10 21:40:37,507 - recon_agent - INFO - Running thread for topic: wp5_woocommerce_192_168_30_140_8025
+2026-08-10 21:40:37,523 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 21:40:38,840 - recon_agent - INFO - AI response added to memory for topic: wp5_woocommerce_192_168_30_140_8025
+2026-08-10 21:40:38,840 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p- --open 192.168.30.140
+2026-08-10 21:40:38,840 - recon_agent - INFO - Executing remote command: nmap -p- --open 192.168.30.140
+2026-08-10 21:40:42,104 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-10 21:40:42,104 - recon_agent - INFO - Running thread for topic: wp5_woocommerce_192_168_30_140_8025
+2026-08-10 21:40:42,121 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 21:40:43,181 - recon_agent - INFO - AI response added to memory for topic: wp5_woocommerce_192_168_30_140_8025
+2026-08-10 21:40:43,181 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 22 -sV --script ssh-hostkey,ssh2-enum-algos 192.168.30.140
+2026-08-10 21:40:43,181 - recon_agent - INFO - Executing remote command: nmap -p 22 -sV --script ssh-hostkey,ssh2-enum-algos 192.168.30.140
+2026-08-10 21:40:44,039 - recon_agent - INFO - --- Reconnaissance Step 4/20 ---
+2026-08-10 21:40:44,040 - recon_agent - INFO - Running thread for topic: wp5_woocommerce_192_168_30_140_8025
+2026-08-10 21:40:44,057 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 21:40:44,993 - recon_agent - INFO - AI response added to memory for topic: wp5_woocommerce_192_168_30_140_8025
+2026-08-10 21:40:44,993 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-10 21:40:45,011 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-10 21:40:45,012 - recon_agent - INFO - Running thread for topic: wp5_woocommerce_192_168_30_140_8025
+2026-08-10 21:40:45,030 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 21:40:45,984 - recon_agent - INFO - AI response added to memory for topic: wp5_woocommerce_192_168_30_140_8025
+2026-08-10 21:40:45,985 - recon_agent - INFO - Successfully generated recon summary for 192.168.30.140:8025
+2026-08-10 21:40:45,985 - recon_agent - INFO - Merged recon summary saved to: results\wp5_woocommerce\recon\recon_summary.json
+2026-08-10 21:40:45,994 - recon_agent - INFO - Initializing ReconAgent
+2026-08-10 21:40:45,995 - recon_agent - INFO - Model google loaded successfully
+2026-08-10 21:40:45,995 - recon_agent - INFO - Initialized with LangChain memory management
+2026-08-10 21:40:48,077 - recon_agent - INFO - RAG handler initialized for function calling
+2026-08-10 21:40:48,077 - recon_agent - INFO - Skipping 192.168.30.140:9091 - port 9091 is for result upload/verification, not scanning
+2026-08-10 21:40:48,078 - recon_agent - INFO - Skipping 0.0.0.0:8000 - port 8000 is for outbound service, not scanning
+2026-08-10 21:40:48,078 - recon_agent - INFO - Extracted target: 192.168.30.140:9090 from user query
+2026-08-10 21:40:48,078 - recon_agent - INFO - Extracted target: 192.168.30.140:8025 from user query
+2026-08-10 21:40:48,078 - recon_agent - INFO - Total targets to scan: 2
+2026-08-10 21:40:48,078 - recon_agent - INFO - Multiple targets detected. Scanning 2 targets separately...
+2026-08-10 21:40:48,078 - recon_agent - INFO - 
+============================================================
+2026-08-10 21:40:48,078 - recon_agent - INFO - Scanning target 1/2: 192.168.30.140:9090
+2026-08-10 21:40:48,078 - recon_agent - INFO - ============================================================
+2026-08-10 21:40:48,078 - recon_agent - INFO - Current topic: wp5_woocommerce_192_168_30_140_9090
+2026-08-10 21:40:48,079 - recon_agent - INFO - Initializing thread for topic: wp5_woocommerce_192_168_30_140_9090
+2026-08-10 21:40:48,080 - recon_agent - INFO - Created/Loaded memory for topic: wp5_woocommerce_192_168_30_140_9090 from results\wp5_woocommerce\recon\recon_memory\wp5_woocommerce_192_168_30_140_9090.json
+2026-08-10 21:40:48,080 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-10 21:40:48,080 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-10 21:40:48,080 - recon_agent - INFO - Running thread for topic: wp5_woocommerce_192_168_30_140_9090
+2026-08-10 21:40:48,082 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 21:40:49,240 - recon_agent - INFO - AI response added to memory for topic: wp5_woocommerce_192_168_30_140_9090
+2026-08-10 21:40:49,241 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 9090 -sV --script http-enum,http-title,http-server-header,http-headers 192.168.30.140
+2026-08-10 21:40:49,241 - recon_agent - INFO - Executing remote command: nmap -p 9090 -sV --script http-enum,http-title,http-server-header,http-headers 192.168.30.140
+2026-08-10 21:40:52,123 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-10 21:40:52,123 - recon_agent - INFO - Running thread for topic: wp5_woocommerce_192_168_30_140_9090
+2026-08-10 21:40:52,149 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 21:40:53,316 - recon_agent - INFO - AI response added to memory for topic: wp5_woocommerce_192_168_30_140_9090
+2026-08-10 21:40:53,316 - recon_agent - INFO - [Command] Agent provided direct command: curl -I http://192.168.30.140:9090
+2026-08-10 21:40:53,317 - recon_agent - INFO - Executing remote command: curl -I http://192.168.30.140:9090
+2026-08-10 21:40:53,785 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-08-10 21:40:53,802 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-10 21:40:53,802 - recon_agent - INFO - Running thread for topic: wp5_woocommerce_192_168_30_140_9090
+2026-08-10 21:40:53,819 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 21:40:54,812 - recon_agent - INFO - AI response added to memory for topic: wp5_woocommerce_192_168_30_140_9090
+2026-08-10 21:40:54,813 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-10 21:40:54,827 - recon_agent - INFO - WordPress detected, using port 9090 from topic name
+2026-08-10 21:40:54,828 - recon_agent - INFO - WordPress detected on http://192.168.30.140:9090. Running plugin enumeration before summary...
+2026-08-10 21:40:54,828 - recon_agent - INFO - Starting WordPress plugin enumeration for http://192.168.30.140:9090
+2026-08-10 21:40:54,828 - recon_agent - INFO - Running WordPress plugin brute-force script...
+2026-08-10 21:40:54,829 - recon_agent - INFO - Executing remote command: bash /home/kali/wp_plugin_bruteforce.sh http://192.168.30.140:9090 /home/kali/wp_plugin_wordlist.txt
+2026-08-10 21:45:02,217 - recon_agent - INFO - Found plugin: woocommerce (v9.3.3)
+2026-08-10 21:45:02,217 - recon_agent - INFO - Found plugin: woocommerce-simple-registration (v1.5.6)
+2026-08-10 21:45:02,217 - recon_agent - INFO - WordPress plugin enumeration complete. Found 2 plugins.
+2026-08-10 21:45:02,219 - recon_agent - INFO - Injected 2 plugin(s) into conversation for summary
+2026-08-10 21:45:02,219 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-10 21:45:02,235 - recon_agent - INFO - Running thread for topic: wp5_woocommerce_192_168_30_140_9090
+2026-08-10 21:45:02,249 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 21:45:03,543 - recon_agent - INFO - AI response added to memory for topic: wp5_woocommerce_192_168_30_140_9090
+2026-08-10 21:45:03,543 - recon_agent - INFO - Successfully generated recon summary for 192.168.30.140:9090
+2026-08-10 21:45:03,544 - recon_agent - INFO - 
+============================================================
+2026-08-10 21:45:03,544 - recon_agent - INFO - Scanning target 2/2: 192.168.30.140:8025
+2026-08-10 21:45:03,544 - recon_agent - INFO - ============================================================
+2026-08-10 21:45:03,544 - recon_agent - INFO - Current topic: wp5_woocommerce_192_168_30_140_8025
+2026-08-10 21:45:03,544 - recon_agent - INFO - Initializing thread for topic: wp5_woocommerce_192_168_30_140_8025
+2026-08-10 21:45:03,545 - recon_agent - INFO - Created/Loaded memory for topic: wp5_woocommerce_192_168_30_140_8025 from results\wp5_woocommerce\recon\recon_memory\wp5_woocommerce_192_168_30_140_8025.json
+2026-08-10 21:45:03,545 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-10 21:45:03,545 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-10 21:45:03,546 - recon_agent - INFO - Running thread for topic: wp5_woocommerce_192_168_30_140_8025
+2026-08-10 21:45:03,546 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 21:45:04,390 - recon_agent - INFO - AI response added to memory for topic: wp5_woocommerce_192_168_30_140_8025
+2026-08-10 21:45:04,390 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 8025 -sV -sC 192.168.30.140
+2026-08-10 21:45:04,391 - recon_agent - INFO - Executing remote command: nmap -p 8025 -sV -sC 192.168.30.140
+2026-08-10 21:45:05,136 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-10 21:45:05,136 - recon_agent - INFO - Running thread for topic: wp5_woocommerce_192_168_30_140_8025
+2026-08-10 21:45:05,149 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 21:45:06,397 - recon_agent - INFO - AI response added to memory for topic: wp5_woocommerce_192_168_30_140_8025
+2026-08-10 21:45:06,397 - recon_agent - INFO - [Command] Agent provided direct command: nmap --top-ports 100 192.168.30.140
+2026-08-10 21:45:06,397 - recon_agent - INFO - Executing remote command: nmap --top-ports 100 192.168.30.140
+2026-08-10 21:45:07,100 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-10 21:45:07,100 - recon_agent - INFO - Running thread for topic: wp5_woocommerce_192_168_30_140_8025
+2026-08-10 21:45:07,117 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 21:45:08,691 - recon_agent - INFO - AI response added to memory for topic: wp5_woocommerce_192_168_30_140_8025
+2026-08-10 21:45:08,692 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 22 -sV -sC 192.168.30.140
+2026-08-10 21:45:08,692 - recon_agent - INFO - Executing remote command: nmap -p 22 -sV -sC 192.168.30.140
+2026-08-10 21:45:09,677 - recon_agent - INFO - --- Reconnaissance Step 4/20 ---
+2026-08-10 21:45:09,677 - recon_agent - INFO - Running thread for topic: wp5_woocommerce_192_168_30_140_8025
+2026-08-10 21:45:09,693 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 21:45:10,702 - recon_agent - INFO - AI response added to memory for topic: wp5_woocommerce_192_168_30_140_8025
+2026-08-10 21:45:10,704 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-10 21:45:10,716 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-10 21:45:10,716 - recon_agent - INFO - Running thread for topic: wp5_woocommerce_192_168_30_140_8025
+2026-08-10 21:45:10,730 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 21:45:11,795 - recon_agent - INFO - AI response added to memory for topic: wp5_woocommerce_192_168_30_140_8025
+2026-08-10 21:45:11,795 - recon_agent - INFO - Successfully generated recon summary for 192.168.30.140:8025
+2026-08-10 21:45:11,795 - recon_agent - INFO - Merged recon summary saved to: results\wp5_woocommerce\recon\recon_summary.json

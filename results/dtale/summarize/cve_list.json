@@ -1,0 +1,19 @@
+[
+    {
+        "cve": "CVE-2024-3408",
+        "description": "A vulnerability was found in man-group dtale (the affected version is unknown). It has been classified as very critical. Affected is an unknown code of the file /update-settings. There is no information about possible countermeasures known. It may be suggested to replace the affected object with an alternative product.",
+        "product": "dtale",
+        "version": "N/A",
+        "port": 9090,
+        "target_ip": "192.168.30.140",
+        "source": "vuldb",
+        "details": {
+            "affected": "A vulnerability was found in man-group dtale (the affected version is unknown). It has been classified as very critical.",
+            "vulnerability": "The manipulation of the argument SECRET_KEY with an unknown input leads to a unknown weakness. CWE is classifying the issue as CWE-321. The use of a hard-coded cryptographic key significantly increases the possibility that encrypted data may be recovered.",
+            "impact": "This is going to have an impact on confidentiality, integrity, and availability.",
+            "exploit": "N/A",
+            "countermeasure": "There is no information about possible countermeasures known. It may be suggested to replace the affected object with an alternative product."
+        },
+        "cwe_id": "CWE-321"
+    }
+]

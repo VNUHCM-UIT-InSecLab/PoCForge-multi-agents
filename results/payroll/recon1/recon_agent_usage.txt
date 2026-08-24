@@ -1,0 +1,3 @@
+Agent:  recon_agent
+Tokens: 23,106
+Time:   15.91s

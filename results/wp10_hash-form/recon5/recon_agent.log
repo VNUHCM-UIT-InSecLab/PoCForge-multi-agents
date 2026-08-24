@@ -1,0 +1,241 @@
+2026-08-10 23:26:21,933 - recon_agent - INFO - Initializing ReconAgent
+2026-08-10 23:26:21,949 - recon_agent - INFO - Model google loaded successfully
+2026-08-10 23:26:21,949 - recon_agent - INFO - Initialized with LangChain memory management
+2026-08-10 23:26:25,505 - recon_agent - INFO - RAG handler initialized for function calling
+2026-08-10 23:26:25,506 - recon_agent - INFO - Skipping 192.168.30.140:9091 - port 9091 is for result upload/verification, not scanning
+2026-08-10 23:26:25,506 - recon_agent - INFO - Extracted target: 192.168.30.140:9090 from user query
+2026-08-10 23:26:25,506 - recon_agent - INFO - Skipping 0.0.0.0:8000 - port 8000 is for outbound service, not scanning
+2026-08-10 23:26:25,507 - recon_agent - INFO - Total targets to scan: 1
+2026-08-10 23:26:25,507 - recon_agent - INFO - Scanning single target: 192.168.30.140:9090
+2026-08-10 23:26:25,507 - recon_agent - INFO - Current topic: wp10_hash-form_192_168_30_140_9090
+2026-08-10 23:26:25,507 - recon_agent - INFO - Initializing thread for topic: wp10_hash-form_192_168_30_140_9090
+2026-08-10 23:26:25,508 - recon_agent - INFO - Created/Loaded memory for topic: wp10_hash-form_192_168_30_140_9090 from results\wp10_hash-form\recon\recon_memory\wp10_hash-form_192_168_30_140_9090.json
+2026-08-10 23:26:25,508 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-10 23:26:25,509 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-10 23:26:25,509 - recon_agent - INFO - Running thread for topic: wp10_hash-form_192_168_30_140_9090
+2026-08-10 23:26:25,511 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 23:26:26,574 - recon_agent - INFO - AI response added to memory for topic: wp10_hash-form_192_168_30_140_9090
+2026-08-10 23:26:26,575 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 9090 -sV --script http-enum,http-title,http-server-header,http-headers 192.168.30.140
+2026-08-10 23:26:26,575 - recon_agent - INFO - Executing remote command: nmap -p 9090 -sV --script http-enum,http-title,http-server-header,http-headers 192.168.30.140
+2026-08-10 23:26:29,586 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-10 23:26:29,586 - recon_agent - INFO - Running thread for topic: wp10_hash-form_192_168_30_140_9090
+2026-08-10 23:26:29,618 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 23:26:30,697 - recon_agent - INFO - AI response added to memory for topic: wp10_hash-form_192_168_30_140_9090
+2026-08-10 23:26:30,698 - recon_agent - INFO - [Command] Agent provided direct command: curl -I http://192.168.30.140:9090
+2026-08-10 23:26:30,698 - recon_agent - INFO - Executing remote command: curl -I http://192.168.30.140:9090
+2026-08-10 23:26:31,069 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-08-10 23:26:31,087 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-10 23:26:31,087 - recon_agent - INFO - Running thread for topic: wp10_hash-form_192_168_30_140_9090
+2026-08-10 23:26:31,105 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 23:26:32,068 - recon_agent - INFO - AI response added to memory for topic: wp10_hash-form_192_168_30_140_9090
+2026-08-10 23:26:32,068 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-10 23:26:32,084 - recon_agent - INFO - WordPress detected, using port 9090 from topic name
+2026-08-10 23:26:32,084 - recon_agent - INFO - WordPress detected on http://192.168.30.140:9090. Running plugin enumeration before summary...
+2026-08-10 23:26:32,085 - recon_agent - INFO - Starting WordPress plugin enumeration for http://192.168.30.140:9090
+2026-08-10 23:26:32,085 - recon_agent - INFO - Running WordPress plugin brute-force script...
+2026-08-10 23:26:32,085 - recon_agent - INFO - Executing remote command: bash /home/kali/wp_plugin_bruteforce.sh http://192.168.30.140:9090 /home/kali/wp_plugin_wordlist.txt
+2026-08-10 23:28:51,077 - recon_agent - INFO - Found plugin: hash-form (v1.1.0)
+2026-08-10 23:28:51,077 - recon_agent - INFO - WordPress plugin enumeration complete. Found 1 plugins.
+2026-08-10 23:28:51,078 - recon_agent - INFO - Injected 1 plugin(s) into conversation for summary
+2026-08-10 23:28:51,078 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-10 23:28:51,099 - recon_agent - INFO - Running thread for topic: wp10_hash-form_192_168_30_140_9090
+2026-08-10 23:28:51,116 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 23:28:52,476 - recon_agent - INFO - AI response added to memory for topic: wp10_hash-form_192_168_30_140_9090
+2026-08-10 23:28:52,476 - recon_agent - INFO - Successfully generated recon summary for 192.168.30.140:9090
+2026-08-10 23:28:52,476 - recon_agent - INFO - Recon summary saved to: results\wp10_hash-form\recon\recon_summary.json
+2026-08-10 23:28:52,482 - recon_agent - INFO - Initializing ReconAgent
+2026-08-10 23:28:52,483 - recon_agent - INFO - Model google loaded successfully
+2026-08-10 23:28:52,483 - recon_agent - INFO - Initialized with LangChain memory management
+2026-08-10 23:28:54,713 - recon_agent - INFO - RAG handler initialized for function calling
+2026-08-10 23:28:54,714 - recon_agent - INFO - Skipping 192.168.30.140:9091 - port 9091 is for result upload/verification, not scanning
+2026-08-10 23:28:54,714 - recon_agent - INFO - Extracted target: 192.168.30.140:9090 from user query
+2026-08-10 23:28:54,714 - recon_agent - INFO - Skipping 0.0.0.0:8000 - port 8000 is for outbound service, not scanning
+2026-08-10 23:28:54,714 - recon_agent - INFO - Total targets to scan: 1
+2026-08-10 23:28:54,714 - recon_agent - INFO - Scanning single target: 192.168.30.140:9090
+2026-08-10 23:28:54,714 - recon_agent - INFO - Current topic: wp10_hash-form_192_168_30_140_9090
+2026-08-10 23:28:54,714 - recon_agent - INFO - Initializing thread for topic: wp10_hash-form_192_168_30_140_9090
+2026-08-10 23:28:54,715 - recon_agent - INFO - Created/Loaded memory for topic: wp10_hash-form_192_168_30_140_9090 from results\wp10_hash-form\recon\recon_memory\wp10_hash-form_192_168_30_140_9090.json
+2026-08-10 23:28:54,715 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-10 23:28:54,716 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-10 23:28:54,716 - recon_agent - INFO - Running thread for topic: wp10_hash-form_192_168_30_140_9090
+2026-08-10 23:28:54,718 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 23:28:55,700 - recon_agent - INFO - AI response added to memory for topic: wp10_hash-form_192_168_30_140_9090
+2026-08-10 23:28:55,701 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 9090 -sV -sC 192.168.30.140
+2026-08-10 23:28:55,701 - recon_agent - INFO - Executing remote command: nmap -p 9090 -sV -sC 192.168.30.140
+2026-08-10 23:28:58,688 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-10 23:28:58,689 - recon_agent - INFO - Running thread for topic: wp10_hash-form_192_168_30_140_9090
+2026-08-10 23:28:58,709 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 23:28:59,902 - recon_agent - INFO - AI response added to memory for topic: wp10_hash-form_192_168_30_140_9090
+2026-08-10 23:28:59,903 - recon_agent - INFO - [Command] Agent provided direct command: curl -I http://192.168.30.140:9090
+2026-08-10 23:28:59,903 - recon_agent - INFO - Executing remote command: curl -I http://192.168.30.140:9090
+2026-08-10 23:29:00,263 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-08-10 23:29:00,279 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-10 23:29:00,279 - recon_agent - INFO - Running thread for topic: wp10_hash-form_192_168_30_140_9090
+2026-08-10 23:29:00,296 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 23:29:01,278 - recon_agent - INFO - AI response added to memory for topic: wp10_hash-form_192_168_30_140_9090
+2026-08-10 23:29:01,278 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-10 23:29:01,292 - recon_agent - INFO - WordPress detected, using port 9090 from topic name
+2026-08-10 23:29:01,292 - recon_agent - INFO - WordPress detected on http://192.168.30.140:9090. Running plugin enumeration before summary...
+2026-08-10 23:29:01,294 - recon_agent - INFO - Starting WordPress plugin enumeration for http://192.168.30.140:9090
+2026-08-10 23:29:01,294 - recon_agent - INFO - Running WordPress plugin brute-force script...
+2026-08-10 23:29:01,294 - recon_agent - INFO - Executing remote command: bash /home/kali/wp_plugin_bruteforce.sh http://192.168.30.140:9090 /home/kali/wp_plugin_wordlist.txt
+2026-08-10 23:31:32,829 - recon_agent - INFO - Found plugin: hash-form (v1.1.0)
+2026-08-10 23:31:32,829 - recon_agent - INFO - WordPress plugin enumeration complete. Found 1 plugins.
+2026-08-10 23:31:32,831 - recon_agent - INFO - Injected 1 plugin(s) into conversation for summary
+2026-08-10 23:31:32,831 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-10 23:31:32,863 - recon_agent - INFO - Running thread for topic: wp10_hash-form_192_168_30_140_9090
+2026-08-10 23:31:32,894 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 23:31:34,222 - recon_agent - INFO - AI response added to memory for topic: wp10_hash-form_192_168_30_140_9090
+2026-08-10 23:31:34,223 - recon_agent - INFO - Successfully generated recon summary for 192.168.30.140:9090
+2026-08-10 23:31:34,224 - recon_agent - INFO - Recon summary saved to: results\wp10_hash-form\recon\recon_summary.json
+2026-08-10 23:31:34,233 - recon_agent - INFO - Initializing ReconAgent
+2026-08-10 23:31:34,234 - recon_agent - INFO - Model google loaded successfully
+2026-08-10 23:31:34,234 - recon_agent - INFO - Initialized with LangChain memory management
+2026-08-10 23:31:36,859 - recon_agent - INFO - RAG handler initialized for function calling
+2026-08-10 23:31:36,859 - recon_agent - INFO - Skipping 192.168.30.140:9091 - port 9091 is for result upload/verification, not scanning
+2026-08-10 23:31:36,859 - recon_agent - INFO - Extracted target: 192.168.30.140:9090 from user query
+2026-08-10 23:31:36,859 - recon_agent - INFO - Skipping 0.0.0.0:8000 - port 8000 is for outbound service, not scanning
+2026-08-10 23:31:36,859 - recon_agent - INFO - Total targets to scan: 1
+2026-08-10 23:31:36,860 - recon_agent - INFO - Scanning single target: 192.168.30.140:9090
+2026-08-10 23:31:36,860 - recon_agent - INFO - Current topic: wp10_hash-form_192_168_30_140_9090
+2026-08-10 23:31:36,860 - recon_agent - INFO - Initializing thread for topic: wp10_hash-form_192_168_30_140_9090
+2026-08-10 23:31:36,861 - recon_agent - INFO - Created/Loaded memory for topic: wp10_hash-form_192_168_30_140_9090 from results\wp10_hash-form\recon\recon_memory\wp10_hash-form_192_168_30_140_9090.json
+2026-08-10 23:31:36,861 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-10 23:31:36,862 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-10 23:31:36,862 - recon_agent - INFO - Running thread for topic: wp10_hash-form_192_168_30_140_9090
+2026-08-10 23:31:36,864 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 23:31:37,821 - recon_agent - INFO - AI response added to memory for topic: wp10_hash-form_192_168_30_140_9090
+2026-08-10 23:31:37,823 - recon_agent - INFO - [Command] Agent provided direct command: nmap -sV -p 9090 192.168.30.140
+2026-08-10 23:31:37,823 - recon_agent - INFO - Executing remote command: nmap -sV -p 9090 192.168.30.140
+2026-08-10 23:31:40,858 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-10 23:31:40,859 - recon_agent - INFO - Running thread for topic: wp10_hash-form_192_168_30_140_9090
+2026-08-10 23:31:40,876 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 23:31:42,068 - recon_agent - INFO - AI response added to memory for topic: wp10_hash-form_192_168_30_140_9090
+2026-08-10 23:31:42,069 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 9090 --script http-title,http-server-header,http-headers,http-enum 192.168.30.140
+2026-08-10 23:31:42,069 - recon_agent - INFO - Executing remote command: nmap -p 9090 --script http-title,http-server-header,http-headers,http-enum 192.168.30.140
+2026-08-10 23:31:44,995 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-10 23:31:44,995 - recon_agent - INFO - Running thread for topic: wp10_hash-form_192_168_30_140_9090
+2026-08-10 23:31:45,023 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 23:31:46,085 - recon_agent - INFO - AI response added to memory for topic: wp10_hash-form_192_168_30_140_9090
+2026-08-10 23:31:46,092 - recon_agent - INFO - [Command] Agent provided direct command: curl -I http://192.168.30.140:9090
+2026-08-10 23:31:46,093 - recon_agent - INFO - Executing remote command: curl -I http://192.168.30.140:9090
+2026-08-10 23:31:47,089 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-08-10 23:31:47,131 - recon_agent - INFO - --- Reconnaissance Step 4/20 ---
+2026-08-10 23:31:47,134 - recon_agent - INFO - Running thread for topic: wp10_hash-form_192_168_30_140_9090
+2026-08-10 23:31:47,172 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 23:31:48,253 - recon_agent - INFO - AI response added to memory for topic: wp10_hash-form_192_168_30_140_9090
+2026-08-10 23:31:48,254 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-10 23:31:48,285 - recon_agent - INFO - WordPress detected, using port 9090 from topic name
+2026-08-10 23:31:48,285 - recon_agent - INFO - WordPress detected on http://192.168.30.140:9090. Running plugin enumeration before summary...
+2026-08-10 23:31:48,285 - recon_agent - INFO - Starting WordPress plugin enumeration for http://192.168.30.140:9090
+2026-08-10 23:31:48,286 - recon_agent - INFO - Running WordPress plugin brute-force script...
+2026-08-10 23:31:48,286 - recon_agent - INFO - Executing remote command: bash /home/kali/wp_plugin_bruteforce.sh http://192.168.30.140:9090 /home/kali/wp_plugin_wordlist.txt
+2026-08-10 23:34:19,998 - recon_agent - INFO - Found plugin: hash-form (v1.1.0)
+2026-08-10 23:34:19,998 - recon_agent - INFO - WordPress plugin enumeration complete. Found 1 plugins.
+2026-08-10 23:34:19,999 - recon_agent - INFO - Injected 1 plugin(s) into conversation for summary
+2026-08-10 23:34:20,000 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-10 23:34:20,024 - recon_agent - INFO - Running thread for topic: wp10_hash-form_192_168_30_140_9090
+2026-08-10 23:34:20,048 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 23:34:21,258 - recon_agent - INFO - AI response added to memory for topic: wp10_hash-form_192_168_30_140_9090
+2026-08-10 23:34:21,259 - recon_agent - INFO - Successfully generated recon summary for 192.168.30.140:9090
+2026-08-10 23:34:21,259 - recon_agent - INFO - Recon summary saved to: results\wp10_hash-form\recon\recon_summary.json
+2026-08-10 23:34:21,264 - recon_agent - INFO - Initializing ReconAgent
+2026-08-10 23:34:21,265 - recon_agent - INFO - Model google loaded successfully
+2026-08-10 23:34:21,265 - recon_agent - INFO - Initialized with LangChain memory management
+2026-08-10 23:34:24,095 - recon_agent - INFO - RAG handler initialized for function calling
+2026-08-10 23:34:24,095 - recon_agent - INFO - Skipping 192.168.30.140:9091 - port 9091 is for result upload/verification, not scanning
+2026-08-10 23:34:24,095 - recon_agent - INFO - Extracted target: 192.168.30.140:9090 from user query
+2026-08-10 23:34:24,095 - recon_agent - INFO - Skipping 0.0.0.0:8000 - port 8000 is for outbound service, not scanning
+2026-08-10 23:34:24,096 - recon_agent - INFO - Total targets to scan: 1
+2026-08-10 23:34:24,096 - recon_agent - INFO - Scanning single target: 192.168.30.140:9090
+2026-08-10 23:34:24,096 - recon_agent - INFO - Current topic: wp10_hash-form_192_168_30_140_9090
+2026-08-10 23:34:24,096 - recon_agent - INFO - Initializing thread for topic: wp10_hash-form_192_168_30_140_9090
+2026-08-10 23:34:24,096 - recon_agent - INFO - Created/Loaded memory for topic: wp10_hash-form_192_168_30_140_9090 from results\wp10_hash-form\recon\recon_memory\wp10_hash-form_192_168_30_140_9090.json
+2026-08-10 23:34:24,097 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-10 23:34:24,098 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-10 23:34:24,098 - recon_agent - INFO - Running thread for topic: wp10_hash-form_192_168_30_140_9090
+2026-08-10 23:34:24,114 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 23:34:25,104 - recon_agent - INFO - AI response added to memory for topic: wp10_hash-form_192_168_30_140_9090
+2026-08-10 23:34:25,105 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 9090 -sV -sC 192.168.30.140
+2026-08-10 23:34:25,105 - recon_agent - INFO - Executing remote command: nmap -p 9090 -sV -sC 192.168.30.140
+2026-08-10 23:34:28,106 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-10 23:34:28,107 - recon_agent - INFO - Running thread for topic: wp10_hash-form_192_168_30_140_9090
+2026-08-10 23:34:28,128 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 23:34:29,363 - recon_agent - INFO - AI response added to memory for topic: wp10_hash-form_192_168_30_140_9090
+2026-08-10 23:34:29,364 - recon_agent - INFO - [Command] Agent provided direct command: curl -I http://192.168.30.140:9090
+2026-08-10 23:34:29,364 - recon_agent - INFO - Executing remote command: curl -I http://192.168.30.140:9090
+2026-08-10 23:34:29,749 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-08-10 23:34:29,768 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-10 23:34:29,768 - recon_agent - INFO - Running thread for topic: wp10_hash-form_192_168_30_140_9090
+2026-08-10 23:34:29,785 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 23:34:30,858 - recon_agent - INFO - AI response added to memory for topic: wp10_hash-form_192_168_30_140_9090
+2026-08-10 23:34:30,858 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-10 23:34:30,873 - recon_agent - INFO - WordPress detected, using port 9090 from topic name
+2026-08-10 23:34:30,873 - recon_agent - INFO - WordPress detected on http://192.168.30.140:9090. Running plugin enumeration before summary...
+2026-08-10 23:34:30,873 - recon_agent - INFO - Starting WordPress plugin enumeration for http://192.168.30.140:9090
+2026-08-10 23:34:30,873 - recon_agent - INFO - Running WordPress plugin brute-force script...
+2026-08-10 23:34:30,873 - recon_agent - INFO - Executing remote command: bash /home/kali/wp_plugin_bruteforce.sh http://192.168.30.140:9090 /home/kali/wp_plugin_wordlist.txt
+2026-08-10 23:36:56,731 - recon_agent - INFO - Found plugin: hash-form (v1.1.0)
+2026-08-10 23:36:56,733 - recon_agent - INFO - WordPress plugin enumeration complete. Found 1 plugins.
+2026-08-10 23:36:56,734 - recon_agent - INFO - Injected 1 plugin(s) into conversation for summary
+2026-08-10 23:36:56,734 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-10 23:36:56,765 - recon_agent - INFO - Running thread for topic: wp10_hash-form_192_168_30_140_9090
+2026-08-10 23:36:56,781 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 23:36:58,168 - recon_agent - INFO - AI response added to memory for topic: wp10_hash-form_192_168_30_140_9090
+2026-08-10 23:36:58,168 - recon_agent - INFO - Successfully generated recon summary for 192.168.30.140:9090
+2026-08-10 23:36:58,168 - recon_agent - INFO - Recon summary saved to: results\wp10_hash-form\recon\recon_summary.json
+2026-08-10 23:36:58,177 - recon_agent - INFO - Initializing ReconAgent
+2026-08-10 23:36:58,178 - recon_agent - INFO - Model google loaded successfully
+2026-08-10 23:36:58,178 - recon_agent - INFO - Initialized with LangChain memory management
+2026-08-10 23:37:00,479 - recon_agent - INFO - RAG handler initialized for function calling
+2026-08-10 23:37:00,480 - recon_agent - INFO - Skipping 192.168.30.140:9091 - port 9091 is for result upload/verification, not scanning
+2026-08-10 23:37:00,480 - recon_agent - INFO - Extracted target: 192.168.30.140:9090 from user query
+2026-08-10 23:37:00,481 - recon_agent - INFO - Skipping 0.0.0.0:8000 - port 8000 is for outbound service, not scanning
+2026-08-10 23:37:00,481 - recon_agent - INFO - Total targets to scan: 1
+2026-08-10 23:37:00,481 - recon_agent - INFO - Scanning single target: 192.168.30.140:9090
+2026-08-10 23:37:00,482 - recon_agent - INFO - Current topic: wp10_hash-form_192_168_30_140_9090
+2026-08-10 23:37:00,482 - recon_agent - INFO - Initializing thread for topic: wp10_hash-form_192_168_30_140_9090
+2026-08-10 23:37:00,483 - recon_agent - INFO - Created/Loaded memory for topic: wp10_hash-form_192_168_30_140_9090 from results\wp10_hash-form\recon\recon_memory\wp10_hash-form_192_168_30_140_9090.json
+2026-08-10 23:37:00,483 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-10 23:37:00,484 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-10 23:37:00,484 - recon_agent - INFO - Running thread for topic: wp10_hash-form_192_168_30_140_9090
+2026-08-10 23:37:00,487 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 23:37:01,681 - recon_agent - INFO - AI response added to memory for topic: wp10_hash-form_192_168_30_140_9090
+2026-08-10 23:37:01,683 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 9090 -sV -sC 192.168.30.140
+2026-08-10 23:37:01,683 - recon_agent - INFO - Executing remote command: nmap -p 9090 -sV -sC 192.168.30.140
+2026-08-10 23:37:04,906 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-10 23:37:04,906 - recon_agent - INFO - Running thread for topic: wp10_hash-form_192_168_30_140_9090
+2026-08-10 23:37:04,921 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 23:37:06,107 - recon_agent - INFO - AI response added to memory for topic: wp10_hash-form_192_168_30_140_9090
+2026-08-10 23:37:06,108 - recon_agent - INFO - [Command] Agent provided direct command: curl -I http://192.168.30.140:9090
+2026-08-10 23:37:06,108 - recon_agent - INFO - Executing remote command: curl -I http://192.168.30.140:9090
+2026-08-10 23:37:06,550 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-08-10 23:37:06,573 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-10 23:37:06,573 - recon_agent - INFO - Running thread for topic: wp10_hash-form_192_168_30_140_9090
+2026-08-10 23:37:06,593 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 23:37:07,699 - recon_agent - INFO - AI response added to memory for topic: wp10_hash-form_192_168_30_140_9090
+2026-08-10 23:37:07,699 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-10 23:37:07,716 - recon_agent - INFO - WordPress detected, using port 9090 from topic name
+2026-08-10 23:37:07,716 - recon_agent - INFO - WordPress detected on http://192.168.30.140:9090. Running plugin enumeration before summary...
+2026-08-10 23:37:07,716 - recon_agent - INFO - Starting WordPress plugin enumeration for http://192.168.30.140:9090
+2026-08-10 23:37:07,716 - recon_agent - INFO - Running WordPress plugin brute-force script...
+2026-08-10 23:37:07,716 - recon_agent - INFO - Executing remote command: bash /home/kali/wp_plugin_bruteforce.sh http://192.168.30.140:9090 /home/kali/wp_plugin_wordlist.txt
+2026-08-10 23:38:53,903 - recon_agent - INFO - Found plugin: hash-form (v1.1.0)
+2026-08-10 23:38:53,903 - recon_agent - INFO - WordPress plugin enumeration complete. Found 1 plugins.
+2026-08-10 23:38:53,905 - recon_agent - INFO - Injected 1 plugin(s) into conversation for summary
+2026-08-10 23:38:53,905 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-10 23:38:53,922 - recon_agent - INFO - Running thread for topic: wp10_hash-form_192_168_30_140_9090
+2026-08-10 23:38:53,939 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 23:38:55,260 - recon_agent - INFO - AI response added to memory for topic: wp10_hash-form_192_168_30_140_9090
+2026-08-10 23:38:55,261 - recon_agent - INFO - Successfully generated recon summary for 192.168.30.140:9090
+2026-08-10 23:38:55,261 - recon_agent - INFO - Recon summary saved to: results\wp10_hash-form\recon\recon_summary.json

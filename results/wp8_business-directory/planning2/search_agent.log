@@ -1,0 +1,35 @@
+2026-08-09 00:42:09,294 - INFO     - Initializing SearchAgent...
+2026-08-09 00:42:17,448 - INFO     - Starting comprehensive search for CVE: CVE-2024-4443
+2026-08-09 00:42:20,715 - INFO     - LLM filter decision: useless
+2026-08-09 00:42:20,715 - INFO     -   -> Advisory body judged NOT useful: GHSA-j37f-whq4-vg6v
+2026-08-09 00:42:20,715 - INFO     - Found 3 advisory reference candidate(s) for CVE-2024-4443
+2026-08-09 00:42:39,243 - INFO     - LLM filter decision: useless
+2026-08-09 00:42:39,243 - INFO     -   -> Advisory reference judged NOT useful: https://plugins.trac.wordpress.org/browser/business-directory-plugin/trunk/includes/fields/class-fieldtypes-select.php#L110
+2026-08-09 00:42:56,661 - INFO     - LLM filter decision: useless
+2026-08-09 00:42:56,662 - INFO     -   -> Advisory reference judged NOT useful: https://plugins.trac.wordpress.org/changeset/3089626
+2026-08-09 00:43:14,887 - INFO     - LLM filter decision: useless
+2026-08-09 00:43:14,887 - INFO     -   -> Advisory reference judged NOT useful: https://www.wordfence.com/threat-intel/vulnerabilities/id/982fb304-08d6-4195-97a3-f18e94295492?source=cve
+2026-08-09 00:43:14,887 - INFO     - Searching GitHub Issues with context query: 'Business Directory Plugin v6.4.0, 6.4.1, 6.4.2'
+2026-08-09 00:43:17,564 - INFO     - LLM filter decision: useless
+2026-08-09 00:43:17,564 - INFO     -   -> GitHub Issue judged NOT useful: https://github.com/markusknudtsen-droid/solana-pay/pull/2
+2026-08-09 00:43:18,247 - INFO     - LLM filter decision: useless
+2026-08-09 00:43:18,247 - INFO     -   -> GitHub Issue judged NOT useful: https://github.com/paulpham157/aws-ai-stack/pull/24
+2026-08-09 00:43:18,938 - INFO     - LLM filter decision: useless
+2026-08-09 00:43:18,938 - INFO     -   -> GitHub Issue judged NOT useful: https://github.com/nicolascuervo/CreditScoring/pull/17
+2026-08-09 00:43:19,624 - INFO     - LLM filter decision: useless
+2026-08-09 00:43:19,625 - INFO     -   -> GitHub Issue judged NOT useful: https://github.com/katsuar55/line-harness-oss/pull/13
+2026-08-09 00:43:20,316 - INFO     - LLM filter decision: useless
+2026-08-09 00:43:20,316 - INFO     -   -> GitHub Issue judged NOT useful: https://github.com/opticSquid/ranjitar_rannaghor/pull/24
+2026-08-09 00:43:20,970 - INFO     - LLM filter decision: useless
+2026-08-09 00:43:20,970 - INFO     -   -> GitHub Issue judged NOT useful: https://github.com/CybercentreCanada/howler/pull/289
+2026-08-09 00:43:21,607 - INFO     - LLM filter decision: useless
+2026-08-09 00:43:21,607 - INFO     -   -> GitHub Issue judged NOT useful: https://github.com/pumped-fn/pumped-fn/pull/265
+2026-08-09 00:43:22,297 - INFO     - LLM filter decision: useless
+2026-08-09 00:43:22,298 - INFO     -   -> GitHub Issue judged NOT useful: https://github.com/bastiensun/prettier/pull/51
+2026-08-09 00:43:22,298 - INFO     - Searching GitHub for repositories related to: CVE-2024-4443
+2026-08-09 00:43:22,793 - INFO     - Fetching content from high-scored GitHub repo: truonghuuphuc/CVE-2024-4443-Poc (Score: 2.70)
+2026-08-09 00:43:24,366 - INFO     - LLM filter decision: useful
+2026-08-09 00:43:24,366 - INFO     -   -> Keeping useful code file README.md from truonghuuphuc/CVE-2024-4443-Poc
+2026-08-09 00:43:24,368 - INFO     - Processing GitHub PoC: truonghuuphuc/CVE-2024-4443-Poc
+2026-08-09 00:43:28,245 - INFO     - Saved template to results\business-directory\planning\search_results\CVE-2024-4443\github\repo1_truonghuuphuc_CVE-2024-4443-Poc_template.md
+2026-08-09 00:43:28,245 - INFO     - Search completed. Generated 1 templates.

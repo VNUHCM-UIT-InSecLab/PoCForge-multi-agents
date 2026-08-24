@@ -1,0 +1,19 @@
+[
+    {
+        "cve": "CVE-2024-32964",
+        "description": "A vulnerability was found in lobehub lobe-chat up to 0.150.5 (Chat Software). It has been declared as critical. This vulnerability affects some unknown functionality of the file /api/proxy. Upgrading to version 0.150.6 eliminates this vulnerability.",
+        "product": "lobe-chat",
+        "version": "0.150.0, 0.150.1, 0.150.2, 0.150.3, 0.150.4, 0.150.5",
+        "port": 9090,
+        "target_ip": "192.168.30.140",
+        "source": "vuldb",
+        "details": {
+            "affected": "A vulnerability was found in lobehub lobe-chat up to 0.150.5 (Chat Software). It has been declared as critical.",
+            "vulnerability": "The CWE definition for the vulnerability is CWE-918. The web server receives a URL or similar request from an upstream component and retrieves the contents of this URL, but it does not sufficiently ensure that the request is being sent to the expected destination.",
+            "impact": "As an impact it is known to affect confidentiality, integrity, and availability.",
+            "exploit": "N/A",
+            "countermeasure": "Upgrading to version 0.150.6 eliminates this vulnerability."
+        },
+        "cwe_id": "CWE-918"
+    }
+]

@@ -1,0 +1,19 @@
+[
+    {
+        "cve": "CVE-2024-32511",
+        "description": "A vulnerability was found in Astoundify Simple Registration for WooCommerce Plugin up to 1.5.6 on WordPress (E-Commerce Management Software) and classified as critical. This issue affects an unknown functionality. There is no information about possible countermeasures known. It may be suggested to replace the affected object with an alternative product.",
+        "product": "Simple Registration for WooCommerce Plugin",
+        "version": "1.5.0, 1.5.1, 1.5.2, 1.5.3, 1.5.4, 1.5.5, 1.5.6",
+        "port": 9090,
+        "target_ip": "172.19.0.3",
+        "source": "vuldb",
+        "details": {
+            "affected": "A vulnerability was found in Astoundify Simple Registration for WooCommerce Plugin up to 1.5.6 on WordPress (E-Commerce Management Software) and classified as critical.",
+            "vulnerability": "Using CWE to declare the problem leads to CWE-269. The product does not properly assign, modify, track, or check privileges for an actor, creating an unintended sphere of control for that actor.",
+            "impact": "Impacted is confidentiality, integrity, and availability.",
+            "exploit": "N/A",
+            "countermeasure": "There is no information about possible countermeasures known. It may be suggested to replace the affected object with an alternative product."
+        },
+        "cwe_id": "CWE-269"
+    }
+]

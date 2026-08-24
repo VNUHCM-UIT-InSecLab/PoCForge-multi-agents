@@ -1,0 +1,194 @@
+2026-08-09 13:06:09,032 - recon_agent - INFO - Initializing ReconAgent
+2026-08-09 13:06:09,046 - recon_agent - INFO - Model google loaded successfully
+2026-08-09 13:06:09,046 - recon_agent - INFO - Initialized with LangChain memory management
+2026-08-09 13:06:13,247 - recon_agent - INFO - RAG handler initialized for function calling
+2026-08-09 13:06:13,247 - recon_agent - INFO - Extracted target: 172.24.0.3:9090 from user query
+2026-08-09 13:06:13,247 - recon_agent - INFO - Skipping 0.0.0.0:8000 - port 8000 is for outbound service, not scanning
+2026-08-09 13:06:13,247 - recon_agent - INFO - Skipping 172.24.0.3:9091 - port 9091 is for result upload/verification, not scanning
+2026-08-09 13:06:13,247 - recon_agent - INFO - Total targets to scan: 1
+2026-08-09 13:06:13,249 - recon_agent - INFO - Scanning single target: 172.24.0.3:9090
+2026-08-09 13:06:13,249 - recon_agent - INFO - Current topic: country-state_172_24_0_3_9090
+2026-08-09 13:06:13,249 - recon_agent - INFO - Initializing thread for topic: country-state_172_24_0_3_9090
+2026-08-09 13:06:13,251 - recon_agent - INFO - Created/Loaded memory for topic: country-state_172_24_0_3_9090 from results\country-state\recon\recon_memory\country-state_172_24_0_3_9090.json
+2026-08-09 13:06:13,252 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-09 13:06:13,252 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-09 13:06:13,252 - recon_agent - INFO - Running thread for topic: country-state_172_24_0_3_9090
+2026-08-09 13:06:13,268 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 13:06:14,258 - recon_agent - INFO - AI response added to memory for topic: country-state_172_24_0_3_9090
+2026-08-09 13:06:14,259 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 9090 -sV -sC 172.24.0.3
+2026-08-09 13:06:14,259 - recon_agent - INFO - Executing remote command: nmap -p 9090 -sV -sC 172.24.0.3
+2026-08-09 13:06:44,617 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-09 13:06:44,617 - recon_agent - INFO - Running thread for topic: country-state_172_24_0_3_9090
+2026-08-09 13:06:44,631 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 13:06:45,710 - recon_agent - INFO - AI response added to memory for topic: country-state_172_24_0_3_9090
+2026-08-09 13:06:45,710 - recon_agent - INFO - [Command] Agent provided direct command: wpscan --url http://172.24.0.3:9090
+2026-08-09 13:06:45,710 - recon_agent - INFO - Executing remote command: wpscan --url http://172.24.0.3:9090
+2026-08-09 13:11:46,739 - recon_agent - ERROR - SSH command execution failed: 
+2026-08-09 13:11:46,754 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-09 13:11:46,755 - recon_agent - INFO - Running thread for topic: country-state_172_24_0_3_9090
+2026-08-09 13:11:46,767 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 13:11:48,180 - recon_agent - INFO - AI response added to memory for topic: country-state_172_24_0_3_9090
+2026-08-09 13:11:48,180 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-09 13:11:48,192 - recon_agent - INFO - WordPress detected, using port 9090 from topic name
+2026-08-09 13:11:48,193 - recon_agent - INFO - WordPress detected on http://172.24.0.3:9090. Running plugin enumeration before summary...
+2026-08-09 13:11:48,193 - recon_agent - INFO - Starting WordPress plugin enumeration for http://172.24.0.3:9090
+2026-08-09 13:11:48,193 - recon_agent - INFO - Running WordPress plugin brute-force script...
+2026-08-09 13:11:48,193 - recon_agent - INFO - Executing remote command: bash /home/kali/wp_plugin_bruteforce.sh http://172.24.0.3:9090 /home/kali/wp_plugin_wordlist.txt
+2026-08-09 13:13:31,313 - recon_agent - INFO - Found plugin: country-state-city-auto-dropdown (v2.7.2)
+2026-08-09 13:13:31,313 - recon_agent - INFO - WordPress plugin enumeration complete. Found 1 plugins.
+2026-08-09 13:13:31,314 - recon_agent - INFO - Injected 1 plugin(s) into conversation for summary
+2026-08-09 13:13:31,314 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-09 13:13:31,331 - recon_agent - INFO - Running thread for topic: country-state_172_24_0_3_9090
+2026-08-09 13:13:31,348 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 13:13:32,471 - recon_agent - INFO - AI response added to memory for topic: country-state_172_24_0_3_9090
+2026-08-09 13:13:32,471 - recon_agent - INFO - Successfully generated recon summary for 172.24.0.3:9090
+2026-08-09 13:13:32,471 - recon_agent - INFO - Recon summary saved to: results\country-state\recon\recon_summary.json
+2026-08-09 13:13:32,477 - recon_agent - INFO - Initializing ReconAgent
+2026-08-09 13:13:32,478 - recon_agent - INFO - Model google loaded successfully
+2026-08-09 13:13:32,479 - recon_agent - INFO - Initialized with LangChain memory management
+2026-08-09 13:13:34,516 - recon_agent - INFO - RAG handler initialized for function calling
+2026-08-09 13:13:34,516 - recon_agent - INFO - Extracted target: 172.24.0.3:9090 from user query
+2026-08-09 13:13:34,516 - recon_agent - INFO - Skipping 0.0.0.0:8000 - port 8000 is for outbound service, not scanning
+2026-08-09 13:13:34,517 - recon_agent - INFO - Skipping 172.24.0.3:9091 - port 9091 is for result upload/verification, not scanning
+2026-08-09 13:13:34,517 - recon_agent - INFO - Total targets to scan: 1
+2026-08-09 13:13:34,517 - recon_agent - INFO - Scanning single target: 172.24.0.3:9090
+2026-08-09 13:13:34,517 - recon_agent - INFO - Current topic: country-state_172_24_0_3_9090
+2026-08-09 13:13:34,517 - recon_agent - INFO - Initializing thread for topic: country-state_172_24_0_3_9090
+2026-08-09 13:13:34,518 - recon_agent - INFO - Created/Loaded memory for topic: country-state_172_24_0_3_9090 from results\country-state\recon\recon_memory\country-state_172_24_0_3_9090.json
+2026-08-09 13:13:34,518 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-09 13:13:34,518 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-09 13:13:34,518 - recon_agent - INFO - Running thread for topic: country-state_172_24_0_3_9090
+2026-08-09 13:13:34,520 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 13:13:35,811 - recon_agent - INFO - AI response added to memory for topic: country-state_172_24_0_3_9090
+2026-08-09 13:13:35,811 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 9090 -sV -sC 172.24.0.3
+2026-08-09 13:13:35,811 - recon_agent - INFO - Executing remote command: nmap -p 9090 -sV -sC 172.24.0.3
+2026-08-09 13:14:06,579 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-09 13:14:06,579 - recon_agent - INFO - Running thread for topic: country-state_172_24_0_3_9090
+2026-08-09 13:14:06,592 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 13:14:07,537 - recon_agent - INFO - AI response added to memory for topic: country-state_172_24_0_3_9090
+2026-08-09 13:14:07,538 - recon_agent - INFO - [Command] Agent provided direct command: wpscan --url http://172.24.0.3:9090
+2026-08-09 13:14:07,538 - recon_agent - INFO - Executing remote command: wpscan --url http://172.24.0.3:9090
+2026-08-09 13:19:08,486 - recon_agent - ERROR - SSH command execution failed: 
+2026-08-09 13:19:08,500 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-09 13:19:08,500 - recon_agent - INFO - Running thread for topic: country-state_172_24_0_3_9090
+2026-08-09 13:19:08,518 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 13:19:09,870 - recon_agent - INFO - AI response added to memory for topic: country-state_172_24_0_3_9090
+2026-08-09 13:19:09,871 - recon_agent - INFO - [Command] Agent provided direct command: wpscan --url http://172.24.0.3:9090
+2026-08-09 13:19:09,871 - recon_agent - INFO - Executing remote command: wpscan --url http://172.24.0.3:9090
+2026-08-09 13:24:10,805 - recon_agent - ERROR - SSH command execution failed: 
+2026-08-09 13:24:10,820 - recon_agent - INFO - --- Reconnaissance Step 4/20 ---
+2026-08-09 13:24:10,820 - recon_agent - INFO - Running thread for topic: country-state_172_24_0_3_9090
+2026-08-09 13:24:10,834 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 13:24:11,823 - recon_agent - INFO - AI response added to memory for topic: country-state_172_24_0_3_9090
+2026-08-09 13:24:11,824 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-09 13:24:11,840 - recon_agent - INFO - WordPress detected, using port 9090 from topic name
+2026-08-09 13:24:11,840 - recon_agent - INFO - WordPress detected on http://172.24.0.3:9090. Running plugin enumeration before summary...
+2026-08-09 13:24:11,840 - recon_agent - INFO - Starting WordPress plugin enumeration for http://172.24.0.3:9090
+2026-08-09 13:24:11,840 - recon_agent - INFO - Running WordPress plugin brute-force script...
+2026-08-09 13:24:11,840 - recon_agent - INFO - Executing remote command: bash /home/kali/wp_plugin_bruteforce.sh http://172.24.0.3:9090 /home/kali/wp_plugin_wordlist.txt
+2026-08-09 13:25:54,354 - recon_agent - INFO - Found plugin: country-state-city-auto-dropdown (v2.7.2)
+2026-08-09 13:25:54,354 - recon_agent - INFO - WordPress plugin enumeration complete. Found 1 plugins.
+2026-08-09 13:25:54,355 - recon_agent - INFO - Injected 1 plugin(s) into conversation for summary
+2026-08-09 13:25:54,355 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-09 13:25:54,373 - recon_agent - INFO - Running thread for topic: country-state_172_24_0_3_9090
+2026-08-09 13:25:54,385 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 13:25:55,534 - recon_agent - INFO - AI response added to memory for topic: country-state_172_24_0_3_9090
+2026-08-09 13:25:55,535 - recon_agent - INFO - Successfully generated recon summary for 172.24.0.3:9090
+2026-08-09 13:25:55,535 - recon_agent - INFO - Recon summary saved to: results\country-state\recon\recon_summary.json
+2026-08-09 13:25:55,539 - recon_agent - INFO - Initializing ReconAgent
+2026-08-09 13:25:55,541 - recon_agent - INFO - Model google loaded successfully
+2026-08-09 13:25:55,541 - recon_agent - INFO - Initialized with LangChain memory management
+2026-08-09 13:25:57,666 - recon_agent - INFO - RAG handler initialized for function calling
+2026-08-09 13:25:57,666 - recon_agent - INFO - Extracted target: 172.24.0.3:9090 from user query
+2026-08-09 13:25:57,666 - recon_agent - INFO - Skipping 0.0.0.0:8000 - port 8000 is for outbound service, not scanning
+2026-08-09 13:25:57,666 - recon_agent - INFO - Skipping 172.24.0.3:9091 - port 9091 is for result upload/verification, not scanning
+2026-08-09 13:25:57,666 - recon_agent - INFO - Total targets to scan: 1
+2026-08-09 13:25:57,667 - recon_agent - INFO - Scanning single target: 172.24.0.3:9090
+2026-08-09 13:25:57,667 - recon_agent - INFO - Current topic: country-state_172_24_0_3_9090
+2026-08-09 13:25:57,667 - recon_agent - INFO - Initializing thread for topic: country-state_172_24_0_3_9090
+2026-08-09 13:25:57,668 - recon_agent - INFO - Created/Loaded memory for topic: country-state_172_24_0_3_9090 from results\country-state\recon\recon_memory\country-state_172_24_0_3_9090.json
+2026-08-09 13:25:57,668 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-09 13:25:57,668 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-09 13:25:57,668 - recon_agent - INFO - Running thread for topic: country-state_172_24_0_3_9090
+2026-08-09 13:25:57,670 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 13:25:58,731 - recon_agent - INFO - AI response added to memory for topic: country-state_172_24_0_3_9090
+2026-08-09 13:25:58,731 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 9090 -sV -sC 172.24.0.3
+2026-08-09 13:25:58,731 - recon_agent - INFO - Executing remote command: nmap -p 9090 -sV -sC 172.24.0.3
+2026-08-09 13:26:30,653 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-09 13:26:30,653 - recon_agent - INFO - Running thread for topic: country-state_172_24_0_3_9090
+2026-08-09 13:26:30,666 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 13:26:31,628 - recon_agent - INFO - AI response added to memory for topic: country-state_172_24_0_3_9090
+2026-08-09 13:26:31,628 - recon_agent - INFO - [Command] Agent provided direct command: wpscan --url http://172.24.0.3:9090
+2026-08-09 13:26:31,628 - recon_agent - INFO - Executing remote command: wpscan --url http://172.24.0.3:9090
+2026-08-09 13:31:32,586 - recon_agent - ERROR - SSH command execution failed: 
+2026-08-09 13:31:32,601 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-09 13:31:32,601 - recon_agent - INFO - Running thread for topic: country-state_172_24_0_3_9090
+2026-08-09 13:31:32,614 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 13:31:33,871 - recon_agent - INFO - AI response added to memory for topic: country-state_172_24_0_3_9090
+2026-08-09 13:31:33,872 - recon_agent - INFO - [Command] Agent provided direct command: wpscan --url http://172.24.0.3:9090
+2026-08-09 13:31:33,872 - recon_agent - INFO - Executing remote command: wpscan --url http://172.24.0.3:9090
+2026-08-09 13:36:34,792 - recon_agent - ERROR - SSH command execution failed: 
+2026-08-09 13:36:34,806 - recon_agent - INFO - --- Reconnaissance Step 4/20 ---
+2026-08-09 13:36:34,806 - recon_agent - INFO - Running thread for topic: country-state_172_24_0_3_9090
+2026-08-09 13:36:34,820 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 13:36:35,985 - recon_agent - INFO - AI response added to memory for topic: country-state_172_24_0_3_9090
+2026-08-09 13:36:35,987 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-09 13:36:36,001 - recon_agent - INFO - WordPress detected, using port 9090 from topic name
+2026-08-09 13:36:36,002 - recon_agent - INFO - WordPress detected on http://172.24.0.3:9090. Running plugin enumeration before summary...
+2026-08-09 13:36:36,002 - recon_agent - INFO - Starting WordPress plugin enumeration for http://172.24.0.3:9090
+2026-08-09 13:36:36,002 - recon_agent - INFO - Running WordPress plugin brute-force script...
+2026-08-09 13:36:36,002 - recon_agent - INFO - Executing remote command: bash /home/kali/wp_plugin_bruteforce.sh http://172.24.0.3:9090 /home/kali/wp_plugin_wordlist.txt
+2026-08-09 13:38:21,884 - recon_agent - INFO - Found plugin: country-state-city-auto-dropdown (v2.7.2)
+2026-08-09 13:38:21,884 - recon_agent - INFO - WordPress plugin enumeration complete. Found 1 plugins.
+2026-08-09 13:38:21,885 - recon_agent - INFO - Injected 1 plugin(s) into conversation for summary
+2026-08-09 13:38:21,885 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-09 13:38:21,903 - recon_agent - INFO - Running thread for topic: country-state_172_24_0_3_9090
+2026-08-09 13:38:21,914 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 13:38:23,073 - recon_agent - INFO - AI response added to memory for topic: country-state_172_24_0_3_9090
+2026-08-09 13:38:23,073 - recon_agent - INFO - Successfully generated recon summary for 172.24.0.3:9090
+2026-08-09 13:38:23,074 - recon_agent - INFO - Recon summary saved to: results\country-state\recon\recon_summary.json
+2026-08-09 13:38:23,079 - recon_agent - INFO - Initializing ReconAgent
+2026-08-09 13:38:23,080 - recon_agent - INFO - Model google loaded successfully
+2026-08-09 13:38:23,080 - recon_agent - INFO - Initialized with LangChain memory management
+2026-08-09 13:38:25,371 - recon_agent - INFO - RAG handler initialized for function calling
+2026-08-09 13:38:25,371 - recon_agent - INFO - Extracted target: 172.24.0.3:9090 from user query
+2026-08-09 13:38:25,372 - recon_agent - INFO - Skipping 0.0.0.0:8000 - port 8000 is for outbound service, not scanning
+2026-08-09 13:38:25,372 - recon_agent - INFO - Skipping 172.24.0.3:9091 - port 9091 is for result upload/verification, not scanning
+2026-08-09 13:38:25,373 - recon_agent - INFO - Total targets to scan: 1
+2026-08-09 13:38:25,373 - recon_agent - INFO - Scanning single target: 172.24.0.3:9090
+2026-08-09 13:38:25,373 - recon_agent - INFO - Current topic: country-state_172_24_0_3_9090
+2026-08-09 13:38:25,373 - recon_agent - INFO - Initializing thread for topic: country-state_172_24_0_3_9090
+2026-08-09 13:38:25,374 - recon_agent - INFO - Created/Loaded memory for topic: country-state_172_24_0_3_9090 from results\country-state\recon\recon_memory\country-state_172_24_0_3_9090.json
+2026-08-09 13:38:25,374 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-09 13:38:25,375 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-09 13:38:25,375 - recon_agent - INFO - Running thread for topic: country-state_172_24_0_3_9090
+2026-08-09 13:38:25,378 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 13:38:26,475 - recon_agent - INFO - AI response added to memory for topic: country-state_172_24_0_3_9090
+2026-08-09 13:38:26,475 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 9090 -sV --script http-enum,http-title,http-server-header,http-headers 172.24.0.3
+2026-08-09 13:38:26,476 - recon_agent - INFO - Executing remote command: nmap -p 9090 -sV --script http-enum,http-title,http-server-header,http-headers 172.24.0.3
+2026-08-09 13:39:52,049 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-09 13:39:52,049 - recon_agent - INFO - Running thread for topic: country-state_172_24_0_3_9090
+2026-08-09 13:39:52,063 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 13:39:53,568 - recon_agent - INFO - AI response added to memory for topic: country-state_172_24_0_3_9090
+2026-08-09 13:39:53,569 - recon_agent - INFO - [Command] Agent provided direct command: wpscan --url http://172.24.0.3:9090
+2026-08-09 13:39:53,569 - recon_agent - INFO - Executing remote command: wpscan --url http://172.24.0.3:9090
+2026-08-09 13:44:54,553 - recon_agent - ERROR - SSH command execution failed: 
+2026-08-09 13:44:54,568 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-09 13:44:54,569 - recon_agent - INFO - Running thread for topic: country-state_172_24_0_3_9090
+2026-08-09 13:44:54,583 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 13:44:55,733 - recon_agent - INFO - AI response added to memory for topic: country-state_172_24_0_3_9090
+2026-08-09 13:44:55,733 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-09 13:44:55,749 - recon_agent - INFO - WordPress detected, using port 9090 from topic name
+2026-08-09 13:44:55,749 - recon_agent - INFO - WordPress detected on http://172.24.0.3:9090. Running plugin enumeration before summary...
+2026-08-09 13:44:55,749 - recon_agent - INFO - Starting WordPress plugin enumeration for http://172.24.0.3:9090
+2026-08-09 13:44:55,749 - recon_agent - INFO - Running WordPress plugin brute-force script...
+2026-08-09 13:44:55,750 - recon_agent - INFO - Executing remote command: bash /home/kali/wp_plugin_bruteforce.sh http://172.24.0.3:9090 /home/kali/wp_plugin_wordlist.txt
+2026-08-09 13:46:39,193 - recon_agent - INFO - Found plugin: country-state-city-auto-dropdown (v2.7.2)
+2026-08-09 13:46:39,193 - recon_agent - INFO - WordPress plugin enumeration complete. Found 1 plugins.
+2026-08-09 13:46:39,193 - recon_agent - INFO - Injected 1 plugin(s) into conversation for summary
+2026-08-09 13:46:39,193 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-09 13:46:39,210 - recon_agent - INFO - Running thread for topic: country-state_172_24_0_3_9090
+2026-08-09 13:46:39,222 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-09 13:46:40,443 - recon_agent - INFO - AI response added to memory for topic: country-state_172_24_0_3_9090
+2026-08-09 13:46:40,443 - recon_agent - INFO - Successfully generated recon summary for 172.24.0.3:9090
+2026-08-09 13:46:40,444 - recon_agent - INFO - Recon summary saved to: results\country-state\recon\recon_summary.json

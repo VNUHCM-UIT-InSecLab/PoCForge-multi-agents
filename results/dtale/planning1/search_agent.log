@@ -1,0 +1,14 @@
+2026-08-10 02:15:56,200 - INFO     - Initializing SearchAgent...
+2026-08-10 02:16:05,819 - INFO     - Starting comprehensive search for CVE: CVE-2024-3408
+2026-08-10 02:16:08,514 - INFO     - LLM filter decision: useless
+2026-08-10 02:16:08,514 - INFO     -   -> Advisory body judged NOT useful: GHSA-v9q6-fm48-rx74
+2026-08-10 02:16:08,515 - INFO     - Found 3 advisory reference candidate(s) for CVE-2024-3408
+2026-08-10 02:16:24,574 - INFO     - LLM filter decision: useful
+2026-08-10 02:16:24,574 - INFO     -   -> Advisory reference judged USEFUL: https://huntr.com/bounties/57a06666-ff85-4577-af19-f3dfb7b02f91
+2026-08-10 02:16:40,801 - INFO     - LLM filter decision: useless
+2026-08-10 02:16:40,801 - INFO     -   -> Advisory reference judged NOT useful: https://github.com/man-group/dtale/commit/32bd6fb4a63de779ff1e51823a456865ea3cbd13
+2026-08-10 02:17:25,858 - INFO     - LLM filter decision: useless
+2026-08-10 02:17:25,858 - INFO     -   -> Advisory reference judged NOT useful: https://github.com/pypa/advisory-database/tree/main/vulns/dtale/PYSEC-2024-117.yaml
+2026-08-10 02:17:25,858 - INFO     - Processing GitHub Advisory ref: https://huntr.com/bounties/57a06666-ff85-4577-af19-f3dfb7b02f91
+2026-08-10 02:17:30,488 - INFO     - Saved template to results\dtale\planning\search_results\CVE-2024-3408\github_advisory\advisory1_template.md
+2026-08-10 02:17:30,488 - INFO     - Search completed. Generated 1 templates.

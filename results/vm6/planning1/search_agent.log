@@ -1,0 +1,7 @@
+2026-08-07 16:20:23,926 - INFO     - Initializing SearchAgent...
+2026-08-07 16:20:37,164 - INFO     - Starting comprehensive search for CVE: CVE-2021-25646
+2026-08-07 16:20:37,164 - INFO     - Searching for Nuclei template for: CVE-2021-25646
+2026-08-07 16:20:38,174 - INFO     - Found Nuclei template: https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/a5032b272e65250faf1161d46484fb9610fe89d9/http/cves/2021/CVE-2021-25646.yaml
+2026-08-07 16:20:38,174 - INFO     - Processing Nuclei YAML: https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/a5032b272e65250faf1161d46484fb9610fe89d9/http/cves/2021/CVE-2021-25646.yaml
+2026-08-07 16:20:57,626 - INFO     - Saved template to results\vm6\planning\search_results\CVE-2021-25646\nuclei\template_template.md
+2026-08-07 16:20:57,626 - INFO     - Search completed. Generated 1 templates.

@@ -1,0 +1,19 @@
+[
+    {
+        "cve": "CVE-2024-32167",
+        "description": "A vulnerability classified as problematic has been found in SourceCodester Online Medicine Ordering System 1.0. Affected is some unknown processing of the component Backend Setting Handler. The manipulation with an unknown input leads to a denial of service vulnerability. The product does not release or incorrectly releases a resource before it is made available for re-use.",
+        "product": "Online Medicine Ordering System",
+        "version": "1.0",
+        "port": 9090,
+        "target_ip": "192.168.30.140",
+        "source": "vuldb",
+        "details": {
+            "affected": "A vulnerability classified as problematic has been found in SourceCodester Online Medicine Ordering System 1.0.",
+            "vulnerability": "CWE is classifying the issue as CWE-404. The product does not release or incorrectly releases a resource before it is made available for re-use.",
+            "impact": "This is going to have an impact on integrity, and availability.",
+            "exploit": "N/A",
+            "countermeasure": "There is no information about possible countermeasures known. It may be suggested to replace the affected object with an alternative product."
+        },
+        "cwe_id": "CWE-404"
+    }
+]

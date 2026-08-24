@@ -1,0 +1,22 @@
+
+================================================================================
+PIPELINE USAGE SUMMARY
+================================================================================
+
+TIME SPENT:
+  Total Time: 00:06:37 (397.53 seconds)
+
+TOKEN USAGE:
+  Input Tokens:  230,022
+  Output Tokens: 49,212
+  Total Tokens:  279,234
+
+TOTAL COST: $0.0320
+
+BREAKDOWN BY COMPONENT:
+  Recon Agent:            0 tokens, $0.0000
+  Vulnerability Analysis: 0 tokens, $0.0000
+  Pentest Agent:          261,407 tokens, $0.0284
+  Buffer Manager:         17,827 tokens, $0.0036
+
+================================================================================

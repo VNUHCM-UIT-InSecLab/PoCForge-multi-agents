@@ -1,0 +1,24 @@
+2026-08-10 22:32:05,654 - INFO     - Initializing SearchAgent...
+2026-08-10 22:32:15,304 - INFO     - Starting comprehensive search for CVE: CVE-2024-4442
+2026-08-10 22:32:15,304 - INFO     - Searching GitHub for repositories related to: CVE-2024-4442
+2026-08-10 22:32:18,478 - INFO     - LLM filter decision: useless
+2026-08-10 22:32:18,478 - INFO     -   -> Advisory body judged NOT useful: GHSA-rrv6-pjjr-4r3x
+2026-08-10 22:32:18,478 - INFO     - Found 4 advisory reference candidate(s) for CVE-2024-4442
+2026-08-10 22:33:34,515 - INFO     - LLM filter decision: useless
+2026-08-10 22:33:34,515 - INFO     -   -> Advisory reference judged NOT useful: https://plugins.trac.wordpress.org/browser/salon-booking-system/tags/9.8/src/SLN/Action/Ajax/RemoveUploadedFile.php#L5
+2026-08-10 22:33:48,989 - INFO     - LLM filter decision: useless
+2026-08-10 22:33:48,989 - INFO     -   -> Advisory reference judged NOT useful: https://plugins.trac.wordpress.org/changeset/3088196/salon-booking-system#file14
+2026-08-10 22:33:59,688 - INFO     - LLM filter decision: useless
+2026-08-10 22:33:59,688 - INFO     -   -> Advisory reference judged NOT useful: https://www.wordfence.com/threat-intel/vulnerabilities/id/eaafeadd-f44c-49b1-b900-ef40800c629e?source=cve
+2026-08-10 22:34:26,706 - INFO     - LLM filter decision: useless
+2026-08-10 22:34:26,707 - INFO     -   -> Advisory reference judged NOT useful: https://plugins.trac.wordpress.org/changeset/3098413/salon-booking-system/trunk/src/SLN/Action/Ajax/RemoveUploadedFile.php
+2026-08-10 22:34:26,707 - INFO     - Searching GitHub Issues with context query: 'Salon Booking System Plugin v9.0, 9.1, 9.2, 9.3, 9.4, 9.5, 9.6, 9.7, 9.8'
+2026-08-10 22:34:27,732 - INFO     - Searching for Nuclei template for: CVE-2024-4442
+2026-08-10 22:34:28,242 - INFO     - No Nuclei template found for CVE-2024-4442
+2026-08-10 22:34:28,242 - INFO     - Searching ExploitDB for: CVE-2024-4442
+2026-08-10 22:34:28,242 - INFO     - Executing remote command: searchsploit --cve 2024-4442 --disable-colour
+2026-08-10 22:34:28,483 - INFO     - Executing remote command: searchsploit --cve 2024-4442 --disable-colour
+2026-08-10 22:34:28,820 - INFO     - No exploits found on ExploitDB for CVE-2024-4442
+2026-08-10 22:34:28,821 - INFO     - Searching huntr.com for: CVE-2024-4442
+2026-08-10 22:34:29,339 - ERROR    - huntr.com search API request failed: 401 Client Error: Unauthorized for url: https://www.googleapis.com/customsearch/v1?q=%22CVE-2024-4442%22&key=AQ.Ab8RN6IZWv0wbYSTnt0YZvJFxdtjmE1Qd95t1Z0QmQD3y1eXIA&cx=03ec1775cce27464b&num=10
+2026-08-10 22:34:29,341 - INFO     - Search completed. Generated 0 templates.

@@ -1,0 +1,15 @@
+2026-08-09 18:44:09,845 - INFO     - Initializing SearchAgent...
+2026-08-09 18:44:17,364 - INFO     - Starting comprehensive search for CVE: CVE-2024-37831
+2026-08-09 18:44:20,162 - INFO     - LLM filter decision: useless
+2026-08-09 18:44:20,162 - INFO     -   -> Advisory body judged NOT useful: GHSA-28q6-w24q-3hph
+2026-08-09 18:44:20,162 - INFO     - Found 1 advisory reference candidate(s) for CVE-2024-37831
+2026-08-09 18:44:36,744 - INFO     - LLM filter decision: useless
+2026-08-09 18:44:36,745 - INFO     -   -> Advisory reference judged NOT useful: https://github.com/ganzhi-qcy/cve/issues/5
+2026-08-09 18:44:36,745 - INFO     - Searching GitHub Issues with context query: 'Payroll Management System v1.0 payroll_items.php'
+2026-08-09 18:44:37,926 - INFO     - LLM filter decision: useless
+2026-08-09 18:44:37,927 - INFO     -   -> GitHub Issue judged NOT useful: https://github.com/sb-qcy/cve/issues/5
+2026-08-09 18:44:38,602 - INFO     - LLM filter decision: useful
+2026-08-09 18:44:38,602 - INFO     -   -> GitHub Issue judged USEFUL: https://github.com/sb-qcy/cve/issues/2
+2026-08-09 18:44:38,602 - INFO     - Processing GitHub Issue: https://github.com/sb-qcy/cve/issues/2
+2026-08-09 18:45:04,696 - INFO     - Saved template to results\payroll\planning\search_results\CVE-2024-37831\github_issues\issue1_template.md
+2026-08-09 18:45:04,696 - INFO     - Search completed. Generated 1 templates.

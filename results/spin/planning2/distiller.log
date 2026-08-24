@@ -1,0 +1,49 @@
+2026-08-08 17:01:05,553 - INFO     - Detected GitHub Security Advisory URL: https://github.com/advisories/GHSA-f3h7-gpjj-wcvh
+2026-08-08 17:01:05,553 - INFO     - Advisory ID: GHSA-f3h7-gpjj-wcvh
+2026-08-08 17:01:05,553 - INFO     - Fetching via web scraping...
+2026-08-08 17:01:06,603 - INFO     - Found CVE ID(s): CVE-2024-32980
+2026-08-08 17:01:06,607 - INFO     - Successfully extracted content from GitHub Security Advisory via web scraping
+2026-08-08 17:01:07,405 - INFO     - Fetching content from URL using undetected-chromedriver: https://github.com/fermyon/spin/commit/b3db535c9edb72278d4db3a201f0ed214e561354...
+2026-08-08 17:01:25,649 - INFO     - Requesting LLM to distill thought-template...
+2026-08-08 17:01:28,814 - INFO     - Distilled thought-template:
+### Vulnerability Class: Host Header Injection / SSRF in Spin Applications < 2.4.3 (CVE-2024-32980, CWE-20)
+
+**Core Principle / Root Cause**: The fundamental weakness lies in the improper handling and trust of the `Host` HTTP header when constructing internal/self-referential outbound requests. Specifically, when a Spin application makes an outgoing request without an explicit URL authority while configured with `"self"` in its `allowed_outbound_hosts`, the runtime falls back to parsing the incoming request's `Host` header to determine the destination authority, allowing external clients to hijack the request routing and force requests to arbitrary hosts.
+
+**Attack Pattern / Methodology**:
+- **Configuration Prerequisite**: The application must be configured to allow outbound requests to `"self"` via the component's manifest:
+  ```toml
+  allowed_outbound_hosts = ["http://self", "https://self"]
+  ```
+- **Code Prerequisite**: The application initiates an outbound HTTP request using a relative URI or a URL that lacks an explicit hostname/authority:
+  ```rust
+  let res: Response = spin_sdk::http::send(
+          Request::new(Method::Get, "/")
+   ).await?;
+  ```
+- **Environment Prerequisite**: The deployment environment must forward the client-supplied `Host` header directly to the Spin runtime without overwriting or sanitizing it to match the actual route or expected application domain.
+- **Payload Structure (Host Header Manipulation)**: The attacker supplies a malicious `Host` header containing an arbitrary target domain and port during the inbound request to the application:
+  ```http
+  Host: google.com:80
+  ```
+
+**Detection / Verification Strategy**:
+- **Static Analysis**: Scan Spin application manifests (`spin.toml`) for components containing `allowed_outbound_hosts = ["http://self", "https://self"]` or variants thereof. Inspect application source code for outbound HTTP request invocations (e.g., `spin_sdk::http::send`) where the request URI is relative (e.g., `"/"`) or omitted of an explicit authority.
+- **Dynamic Verification**: Send a test HTTP request to the target Spin application while injecting a controlled, external domain into the `Host` header (e.g., `curl -H "Host: attacker-controlled-domain.com" <application-endpoint>`). Monitor network logs or out-of-band (OOB) interaction logs to determine if the application issues an outbound request to the injected domain.
+
+**Concrete Example Analysis**:
+- **Vulnerable Configuration Snippet**:
+  ```toml
+  allowed_outbound_hosts = ["http://self", "https://self"]
+  ```
+- **Vulnerable Code Snippet (Rust SDK)**:
+  ```rust
+  let res: Response = spin_sdk::http::send(
+          Request::new(Method::Get, "/") // Note: the request URI does not contain a URL authority
+   ).await?;
+  ```
+- **Exploit Payload (csh / cURL)**:
+  ```bash
+  curl -H "Host: google.com:80" localhost:3000
+  ```
+- **Why it works**: Because the request URL passed to `spin_sdk::http::send` is `"/"` (lacking an authority), the Spin runtime attempts to resolve the destination using the incoming request context. Since the environment leaves the client-supplied `Host` header intact, Spin reads `google.com:80` from the `Host` header, combines it with the `"self"` outbound policy resolution, and dispatches the outbound HTTP request directly to `google.com` instead of the local application component.

@@ -1,0 +1,26 @@
+{
+    "ports": {
+        "9090": {
+            "accessibility": "open",
+            "service_name": "HTTP",
+            "service_version": "N/A",
+            "components": {
+                "web_server": {
+                    "name": "uvicorn",
+                    "version": "N/A"
+                },
+                "web_application": {
+                    "name": "Chuanhu Chat",
+                    "version": "N/A"
+                },
+                "framework": {
+                    "name": "Gradio",
+                    "version": "3.43.2"
+                }
+            },
+            "vulnerabilities": []
+        }
+    },
+    "OS": "Linux",
+    "IP": "192.168.30.140"
+}

@@ -1,0 +1,22 @@
+2026-08-10 22:10:07,572 - INFO     - Initializing SearchAgent...
+2026-08-10 22:10:16,874 - INFO     - Starting comprehensive search for CVE: CVE-2024-22120
+2026-08-10 22:10:16,874 - INFO     - Searching GitHub for repositories related to: CVE-2024-22120
+2026-08-10 22:10:17,953 - INFO     - Fetching content from high-scored GitHub repo: W01fh4cker/CVE-2024-22120-RCE (Score: 5.51)
+2026-08-10 22:10:19,985 - INFO     - LLM filter decision: useful
+2026-08-10 22:10:19,985 - INFO     -   -> Keeping useful code file CVE-2024-22120-LoginAsAdmin.py from W01fh4cker/CVE-2024-22120-RCE
+2026-08-10 22:10:21,360 - INFO     - LLM filter decision: useful
+2026-08-10 22:10:21,360 - INFO     -   -> Keeping useful code file CVE-2024-22120-RCE.py from W01fh4cker/CVE-2024-22120-RCE
+2026-08-10 22:10:22,815 - INFO     - LLM filter decision: useful
+2026-08-10 22:10:22,816 - INFO     -   -> Keeping useful code file CVE-2024-22120-Webshell.py from W01fh4cker/CVE-2024-22120-RCE
+2026-08-10 22:10:24,319 - INFO     - LLM filter decision: useful
+2026-08-10 22:10:24,319 - INFO     -   -> Keeping useful code file README.md from W01fh4cker/CVE-2024-22120-RCE
+2026-08-10 22:10:24,319 - INFO     - Fetching content from high-scored GitHub repo: isPique/CVE-2024-22120-RCE-with-gopher (Score: 3.66)
+2026-08-10 22:10:26,155 - INFO     - LLM filter decision: useful
+2026-08-10 22:10:26,155 - INFO     -   -> Keeping useful code file README.md from isPique/CVE-2024-22120-RCE-with-gopher
+2026-08-10 22:10:27,664 - INFO     - LLM filter decision: useful
+2026-08-10 22:10:27,665 - INFO     -   -> Keeping useful code file exploit.py from isPique/CVE-2024-22120-RCE-with-gopher
+2026-08-10 22:10:27,665 - INFO     - Processing GitHub PoC: W01fh4cker/CVE-2024-22120-RCE
+2026-08-10 22:10:41,186 - INFO     - Saved template to results\zabbix\planning\search_results\CVE-2024-22120\github\repo1_W01fh4cker_CVE-2024-22120-RCE_template.md
+2026-08-10 22:10:41,186 - INFO     - Processing GitHub PoC: isPique/CVE-2024-22120-RCE-with-gopher
+2026-08-10 22:10:48,779 - INFO     - Saved template to results\zabbix\planning\search_results\CVE-2024-22120\github\repo2_isPique_CVE-2024-22120-RCE-with-gopher_template.md
+2026-08-10 22:10:48,780 - INFO     - Search completed. Generated 2 templates.

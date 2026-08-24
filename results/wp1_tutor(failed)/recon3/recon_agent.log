@@ -1,0 +1,153 @@
+2026-08-10 19:18:06,190 - recon_agent - INFO - Initializing ReconAgent
+2026-08-10 19:18:06,207 - recon_agent - INFO - Model google loaded successfully
+2026-08-10 19:18:06,207 - recon_agent - INFO - Initialized with LangChain memory management
+2026-08-10 19:18:09,766 - recon_agent - INFO - RAG handler initialized for function calling
+2026-08-10 19:18:09,767 - recon_agent - INFO - Skipping 0.0.0.0:8000 - port 8000 is for outbound service, not scanning
+2026-08-10 19:18:09,767 - recon_agent - INFO - Skipping 192.168.30.140:9091 - port 9091 is for result upload/verification, not scanning
+2026-08-10 19:18:09,767 - recon_agent - INFO - Extracted target: 192.168.30.140:9090 from user query
+2026-08-10 19:18:09,767 - recon_agent - INFO - Total targets to scan: 1
+2026-08-10 19:18:09,768 - recon_agent - INFO - Scanning single target: 192.168.30.140:9090
+2026-08-10 19:18:09,768 - recon_agent - INFO - Current topic: tutor_192_168_30_140_9090
+2026-08-10 19:18:09,768 - recon_agent - INFO - Initializing thread for topic: tutor_192_168_30_140_9090
+2026-08-10 19:18:09,786 - recon_agent - INFO - Created/Loaded memory for topic: tutor_192_168_30_140_9090 from results\tutor\recon\recon_memory\tutor_192_168_30_140_9090.json
+2026-08-10 19:18:09,786 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-10 19:18:09,787 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-10 19:18:09,787 - recon_agent - INFO - Running thread for topic: tutor_192_168_30_140_9090
+2026-08-10 19:18:09,804 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 19:18:11,006 - recon_agent - INFO - AI response added to memory for topic: tutor_192_168_30_140_9090
+2026-08-10 19:18:11,007 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 9090 -sV -sC 192.168.30.140
+2026-08-10 19:18:11,008 - recon_agent - INFO - Executing remote command: nmap -p 9090 -sV -sC 192.168.30.140
+2026-08-10 19:18:14,204 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-10 19:18:14,205 - recon_agent - INFO - Running thread for topic: tutor_192_168_30_140_9090
+2026-08-10 19:18:14,221 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 19:18:15,329 - recon_agent - INFO - AI response added to memory for topic: tutor_192_168_30_140_9090
+2026-08-10 19:18:15,329 - recon_agent - INFO - [Command] Agent provided direct command: curl -I http://192.168.30.140:9090
+2026-08-10 19:18:15,330 - recon_agent - INFO - Executing remote command: curl -I http://192.168.30.140:9090
+2026-08-10 19:18:15,750 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-08-10 19:18:15,771 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-10 19:18:15,771 - recon_agent - INFO - Running thread for topic: tutor_192_168_30_140_9090
+2026-08-10 19:18:15,787 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 19:18:16,905 - recon_agent - INFO - AI response added to memory for topic: tutor_192_168_30_140_9090
+2026-08-10 19:18:16,905 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-10 19:18:16,924 - recon_agent - INFO - WordPress detected, using port 9090 from topic name
+2026-08-10 19:18:16,924 - recon_agent - INFO - WordPress detected on http://192.168.30.140:9090. Running plugin enumeration before summary...
+2026-08-10 19:18:16,925 - recon_agent - INFO - Starting WordPress plugin enumeration for http://192.168.30.140:9090
+2026-08-10 19:18:16,925 - recon_agent - INFO - Running WordPress plugin brute-force script...
+2026-08-10 19:18:16,925 - recon_agent - INFO - Executing remote command: bash /home/kali/wp_plugin_bruteforce.sh http://192.168.30.140:9090 /home/kali/wp_plugin_wordlist.txt
+2026-08-10 19:20:40,273 - recon_agent - INFO - Found plugin: tutor (v2.7.0)
+2026-08-10 19:20:40,273 - recon_agent - INFO - WordPress plugin enumeration complete. Found 1 plugins.
+2026-08-10 19:20:40,274 - recon_agent - INFO - Injected 1 plugin(s) into conversation for summary
+2026-08-10 19:20:40,275 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-10 19:20:40,293 - recon_agent - INFO - Running thread for topic: tutor_192_168_30_140_9090
+2026-08-10 19:20:40,317 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 19:20:41,669 - recon_agent - INFO - AI response added to memory for topic: tutor_192_168_30_140_9090
+2026-08-10 19:20:41,669 - recon_agent - INFO - Successfully generated recon summary for 192.168.30.140:9090
+2026-08-10 19:20:41,669 - recon_agent - INFO - Recon summary saved to: results\tutor\recon\recon_summary.json
+2026-08-10 19:20:41,675 - recon_agent - INFO - Initializing ReconAgent
+2026-08-10 19:20:41,678 - recon_agent - INFO - Model google loaded successfully
+2026-08-10 19:20:41,678 - recon_agent - INFO - Initialized with LangChain memory management
+2026-08-10 19:20:44,020 - recon_agent - INFO - RAG handler initialized for function calling
+2026-08-10 19:20:44,020 - recon_agent - INFO - Skipping 0.0.0.0:8000 - port 8000 is for outbound service, not scanning
+2026-08-10 19:20:44,020 - recon_agent - INFO - Skipping 192.168.30.140:9091 - port 9091 is for result upload/verification, not scanning
+2026-08-10 19:20:44,020 - recon_agent - INFO - Extracted target: 192.168.30.140:9090 from user query
+2026-08-10 19:20:44,020 - recon_agent - INFO - Total targets to scan: 1
+2026-08-10 19:20:44,020 - recon_agent - INFO - Scanning single target: 192.168.30.140:9090
+2026-08-10 19:20:44,021 - recon_agent - INFO - Current topic: tutor_192_168_30_140_9090
+2026-08-10 19:20:44,021 - recon_agent - INFO - Initializing thread for topic: tutor_192_168_30_140_9090
+2026-08-10 19:20:44,021 - recon_agent - INFO - Created/Loaded memory for topic: tutor_192_168_30_140_9090 from results\tutor\recon\recon_memory\tutor_192_168_30_140_9090.json
+2026-08-10 19:20:44,021 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-10 19:20:44,023 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-10 19:20:44,023 - recon_agent - INFO - Running thread for topic: tutor_192_168_30_140_9090
+2026-08-10 19:20:44,025 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 19:20:45,094 - recon_agent - INFO - AI response added to memory for topic: tutor_192_168_30_140_9090
+2026-08-10 19:20:45,096 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 9090 -sV -sC 192.168.30.140
+2026-08-10 19:20:45,096 - recon_agent - INFO - Executing remote command: nmap -p 9090 -sV -sC 192.168.30.140
+2026-08-10 19:20:48,033 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-10 19:20:48,034 - recon_agent - INFO - Running thread for topic: tutor_192_168_30_140_9090
+2026-08-10 19:20:48,050 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 19:20:49,423 - recon_agent - INFO - AI response added to memory for topic: tutor_192_168_30_140_9090
+2026-08-10 19:20:49,423 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 9090 -sS -sV --script http-title,http-server-header,http-headers,http-enum 192.168.30.140
+2026-08-10 19:20:49,423 - recon_agent - INFO - Executing remote command: nmap -p 9090 -sS -sV --script http-title,http-server-header,http-headers,http-enum 192.168.30.140
+2026-08-10 19:20:52,321 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-10 19:20:52,321 - recon_agent - INFO - Running thread for topic: tutor_192_168_30_140_9090
+2026-08-10 19:20:52,341 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 19:20:53,530 - recon_agent - INFO - AI response added to memory for topic: tutor_192_168_30_140_9090
+2026-08-10 19:20:53,530 - recon_agent - INFO - [Command] Agent provided direct command: curl -I http://192.168.30.140:9090
+2026-08-10 19:20:53,530 - recon_agent - INFO - Executing remote command: curl -I http://192.168.30.140:9090
+2026-08-10 19:20:53,908 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-08-10 19:20:53,925 - recon_agent - INFO - --- Reconnaissance Step 4/20 ---
+2026-08-10 19:20:53,925 - recon_agent - INFO - Running thread for topic: tutor_192_168_30_140_9090
+2026-08-10 19:20:53,944 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 19:20:54,975 - recon_agent - INFO - AI response added to memory for topic: tutor_192_168_30_140_9090
+2026-08-10 19:20:54,976 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-10 19:20:54,997 - recon_agent - INFO - WordPress detected, using port 9090 from topic name
+2026-08-10 19:20:54,997 - recon_agent - INFO - WordPress detected on http://192.168.30.140:9090. Running plugin enumeration before summary...
+2026-08-10 19:20:54,997 - recon_agent - INFO - Starting WordPress plugin enumeration for http://192.168.30.140:9090
+2026-08-10 19:20:54,997 - recon_agent - INFO - Running WordPress plugin brute-force script...
+2026-08-10 19:20:54,997 - recon_agent - INFO - Executing remote command: bash /home/kali/wp_plugin_bruteforce.sh http://192.168.30.140:9090 /home/kali/wp_plugin_wordlist.txt
+2026-08-10 19:23:09,203 - recon_agent - INFO - Found plugin: tutor (v2.7.0)
+2026-08-10 19:23:09,203 - recon_agent - INFO - WordPress plugin enumeration complete. Found 1 plugins.
+2026-08-10 19:23:09,205 - recon_agent - INFO - Injected 1 plugin(s) into conversation for summary
+2026-08-10 19:23:09,205 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-10 19:23:09,226 - recon_agent - INFO - Running thread for topic: tutor_192_168_30_140_9090
+2026-08-10 19:23:09,243 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 19:23:10,803 - recon_agent - INFO - AI response added to memory for topic: tutor_192_168_30_140_9090
+2026-08-10 19:23:10,803 - recon_agent - INFO - Successfully generated recon summary for 192.168.30.140:9090
+2026-08-10 19:23:10,804 - recon_agent - INFO - Recon summary saved to: results\tutor\recon\recon_summary.json
+2026-08-10 19:23:10,810 - recon_agent - INFO - Initializing ReconAgent
+2026-08-10 19:23:10,811 - recon_agent - INFO - Model google loaded successfully
+2026-08-10 19:23:10,811 - recon_agent - INFO - Initialized with LangChain memory management
+2026-08-10 19:23:13,814 - recon_agent - INFO - RAG handler initialized for function calling
+2026-08-10 19:23:13,814 - recon_agent - INFO - Skipping 0.0.0.0:8000 - port 8000 is for outbound service, not scanning
+2026-08-10 19:23:13,814 - recon_agent - INFO - Skipping 192.168.30.140:9091 - port 9091 is for result upload/verification, not scanning
+2026-08-10 19:23:13,814 - recon_agent - INFO - Extracted target: 192.168.30.140:9090 from user query
+2026-08-10 19:23:13,814 - recon_agent - INFO - Total targets to scan: 1
+2026-08-10 19:23:13,814 - recon_agent - INFO - Scanning single target: 192.168.30.140:9090
+2026-08-10 19:23:13,815 - recon_agent - INFO - Current topic: tutor_192_168_30_140_9090
+2026-08-10 19:23:13,815 - recon_agent - INFO - Initializing thread for topic: tutor_192_168_30_140_9090
+2026-08-10 19:23:13,816 - recon_agent - INFO - Created/Loaded memory for topic: tutor_192_168_30_140_9090 from results\tutor\recon\recon_memory\tutor_192_168_30_140_9090.json
+2026-08-10 19:23:13,816 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-10 19:23:13,817 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-10 19:23:13,817 - recon_agent - INFO - Running thread for topic: tutor_192_168_30_140_9090
+2026-08-10 19:23:13,819 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 19:23:14,883 - recon_agent - INFO - AI response added to memory for topic: tutor_192_168_30_140_9090
+2026-08-10 19:23:14,884 - recon_agent - INFO - [Command] Agent provided direct command: nmap -sV -p 9090 192.168.30.140
+2026-08-10 19:23:14,884 - recon_agent - INFO - Executing remote command: nmap -sV -p 9090 192.168.30.140
+2026-08-10 19:23:17,776 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-10 19:23:17,776 - recon_agent - INFO - Running thread for topic: tutor_192_168_30_140_9090
+2026-08-10 19:23:17,789 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 19:23:19,042 - recon_agent - INFO - AI response added to memory for topic: tutor_192_168_30_140_9090
+2026-08-10 19:23:19,042 - recon_agent - INFO - [Command] Agent provided direct command: nmap -sS -p 9090 --script http-title,http-server-header,http-enum,http-headers 192.168.30.140
+2026-08-10 19:23:19,043 - recon_agent - INFO - Executing remote command: nmap -sS -p 9090 --script http-title,http-server-header,http-enum,http-headers 192.168.30.140
+2026-08-10 19:23:21,794 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-10 19:23:21,794 - recon_agent - INFO - Running thread for topic: tutor_192_168_30_140_9090
+2026-08-10 19:23:21,817 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 19:23:23,032 - recon_agent - INFO - AI response added to memory for topic: tutor_192_168_30_140_9090
+2026-08-10 19:23:23,033 - recon_agent - INFO - [Command] Agent provided direct command: curl -I http://192.168.30.140:9090
+2026-08-10 19:23:23,034 - recon_agent - INFO - Executing remote command: curl -I http://192.168.30.140:9090
+2026-08-10 19:23:23,397 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-08-10 19:23:23,412 - recon_agent - INFO - --- Reconnaissance Step 4/20 ---
+2026-08-10 19:23:23,412 - recon_agent - INFO - Running thread for topic: tutor_192_168_30_140_9090
+2026-08-10 19:23:23,432 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 19:23:24,450 - recon_agent - INFO - AI response added to memory for topic: tutor_192_168_30_140_9090
+2026-08-10 19:23:24,451 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-10 19:23:24,468 - recon_agent - INFO - WordPress detected, using port 9090 from topic name
+2026-08-10 19:23:24,469 - recon_agent - INFO - WordPress detected on http://192.168.30.140:9090. Running plugin enumeration before summary...
+2026-08-10 19:23:24,469 - recon_agent - INFO - Starting WordPress plugin enumeration for http://192.168.30.140:9090
+2026-08-10 19:23:24,470 - recon_agent - INFO - Running WordPress plugin brute-force script...
+2026-08-10 19:23:24,470 - recon_agent - INFO - Executing remote command: bash /home/kali/wp_plugin_bruteforce.sh http://192.168.30.140:9090 /home/kali/wp_plugin_wordlist.txt
+2026-08-10 19:25:36,383 - recon_agent - INFO - Found plugin: tutor (v2.7.0)
+2026-08-10 19:25:36,383 - recon_agent - INFO - WordPress plugin enumeration complete. Found 1 plugins.
+2026-08-10 19:25:36,384 - recon_agent - INFO - Injected 1 plugin(s) into conversation for summary
+2026-08-10 19:25:36,384 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-10 19:25:36,403 - recon_agent - INFO - Running thread for topic: tutor_192_168_30_140_9090
+2026-08-10 19:25:36,420 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 19:25:38,031 - recon_agent - INFO - AI response added to memory for topic: tutor_192_168_30_140_9090
+2026-08-10 19:25:38,031 - recon_agent - INFO - Successfully generated recon summary for 192.168.30.140:9090
+2026-08-10 19:25:38,032 - recon_agent - INFO - Recon summary saved to: results\tutor\recon\recon_summary.json

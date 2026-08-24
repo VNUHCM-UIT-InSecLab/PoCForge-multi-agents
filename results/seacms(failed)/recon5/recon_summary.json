@@ -1,0 +1,26 @@
+{
+    "ports": {
+        "9090": {
+            "accessibility": "open",
+            "service_name": "HTTP",
+            "service_version": null,
+            "components": {
+                "web_server": {
+                    "name": "Apache httpd",
+                    "version": "2.4.54"
+                },
+                "web_application": {
+                    "name": "SeaCMS",
+                    "version": "N/A"
+                },
+                "framework": {
+                    "name": "PHP",
+                    "version": "7.4.33"
+                }
+            },
+            "vulnerabilities": []
+        }
+    },
+    "OS": "Linux",
+    "IP": "192.168.30.140"
+}

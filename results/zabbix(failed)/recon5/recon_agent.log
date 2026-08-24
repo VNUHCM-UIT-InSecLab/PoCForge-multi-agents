@@ -1,0 +1,489 @@
+2026-08-10 22:07:31,592 - recon_agent - INFO - Initializing ReconAgent
+2026-08-10 22:07:31,609 - recon_agent - INFO - Model google loaded successfully
+2026-08-10 22:07:31,609 - recon_agent - INFO - Initialized with LangChain memory management
+2026-08-10 22:07:35,068 - recon_agent - INFO - RAG handler initialized for function calling
+2026-08-10 22:07:35,068 - recon_agent - INFO - Extracted target: 192.168.30.140:10051 from user query
+2026-08-10 22:07:35,068 - recon_agent - INFO - Extracted target: 192.168.30.140:9090 from user query
+2026-08-10 22:07:35,068 - recon_agent - INFO - Skipping 0.0.0.0:8000 - port 8000 is for outbound service, not scanning
+2026-08-10 22:07:35,068 - recon_agent - INFO - Skipping 192.168.30.140:9091 - port 9091 is for result upload/verification, not scanning
+2026-08-10 22:07:35,069 - recon_agent - INFO - Total targets to scan: 2
+2026-08-10 22:07:35,069 - recon_agent - INFO - Multiple targets detected. Scanning 2 targets separately...
+2026-08-10 22:07:35,069 - recon_agent - INFO - 
+============================================================
+2026-08-10 22:07:35,069 - recon_agent - INFO - Scanning target 1/2: 192.168.30.140:10051
+2026-08-10 22:07:35,069 - recon_agent - INFO - ============================================================
+2026-08-10 22:07:35,069 - recon_agent - INFO - Current topic: zabbix_192_168_30_140_10051
+2026-08-10 22:07:35,069 - recon_agent - INFO - Initializing thread for topic: zabbix_192_168_30_140_10051
+2026-08-10 22:07:35,071 - recon_agent - INFO - Created/Loaded memory for topic: zabbix_192_168_30_140_10051 from results\zabbix\recon\recon_memory\zabbix_192_168_30_140_10051.json
+2026-08-10 22:07:35,071 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-10 22:07:35,072 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-10 22:07:35,072 - recon_agent - INFO - Running thread for topic: zabbix_192_168_30_140_10051
+2026-08-10 22:07:35,073 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 22:07:36,146 - recon_agent - INFO - [ReconAgent] LLM requested 1 tool call(s)
+2026-08-10 22:07:36,146 - recon_agent - INFO - [RAG] Query: 'nmap script scan http version detection service banner', Tool: 'nmap'
+2026-08-10 22:07:42,443 - recon_agent - INFO - [RAG] Retrieved 538 chars of documentation
+2026-08-10 22:07:42,465 - recon_agent - INFO - [ReconAgent] Calling LLM again with RAG context for final response
+2026-08-10 22:07:43,331 - recon_agent - INFO - AI response added to memory for topic: zabbix_192_168_30_140_10051
+2026-08-10 22:07:43,331 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 10051 -sV -sC 192.168.30.140
+2026-08-10 22:07:43,331 - recon_agent - INFO - Executing remote command: nmap -p 10051 -sV -sC 192.168.30.140
+2026-08-10 22:07:46,288 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-10 22:07:46,288 - recon_agent - INFO - Running thread for topic: zabbix_192_168_30_140_10051
+2026-08-10 22:07:46,305 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 22:07:47,444 - recon_agent - INFO - AI response added to memory for topic: zabbix_192_168_30_140_10051
+2026-08-10 22:07:47,444 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 10051 -sS 192.168.30.140
+2026-08-10 22:07:47,444 - recon_agent - INFO - Executing remote command: nmap -p 10051 -sS 192.168.30.140
+2026-08-10 22:07:50,138 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-10 22:07:50,139 - recon_agent - INFO - Running thread for topic: zabbix_192_168_30_140_10051
+2026-08-10 22:07:50,159 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 22:07:50,894 - recon_agent - INFO - [ReconAgent] LLM requested 1 tool call(s)
+2026-08-10 22:07:50,894 - recon_agent - INFO - [RAG] Query: 'nmap zabbix scripts', Tool: 'nmap'
+2026-08-10 22:07:53,052 - recon_agent - INFO - [RAG] Retrieved 340 chars of documentation
+2026-08-10 22:07:53,070 - recon_agent - INFO - [ReconAgent] Calling LLM again with RAG context for final response
+2026-08-10 22:07:54,140 - recon_agent - INFO - AI response added to memory for topic: zabbix_192_168_30_140_10051
+2026-08-10 22:07:54,141 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-10 22:07:54,152 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-10 22:07:54,155 - recon_agent - INFO - Running thread for topic: zabbix_192_168_30_140_10051
+2026-08-10 22:07:54,171 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 22:07:55,127 - recon_agent - INFO - AI response added to memory for topic: zabbix_192_168_30_140_10051
+2026-08-10 22:07:55,128 - recon_agent - INFO - Successfully generated recon summary for 192.168.30.140:10051
+2026-08-10 22:07:55,128 - recon_agent - INFO - 
+============================================================
+2026-08-10 22:07:55,128 - recon_agent - INFO - Scanning target 2/2: 192.168.30.140:9090
+2026-08-10 22:07:55,128 - recon_agent - INFO - ============================================================
+2026-08-10 22:07:55,129 - recon_agent - INFO - Current topic: zabbix_192_168_30_140_9090
+2026-08-10 22:07:55,129 - recon_agent - INFO - Initializing thread for topic: zabbix_192_168_30_140_9090
+2026-08-10 22:07:55,130 - recon_agent - INFO - Created/Loaded memory for topic: zabbix_192_168_30_140_9090 from results\zabbix\recon\recon_memory\zabbix_192_168_30_140_9090.json
+2026-08-10 22:07:55,130 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-10 22:07:55,130 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-10 22:07:55,130 - recon_agent - INFO - Running thread for topic: zabbix_192_168_30_140_9090
+2026-08-10 22:07:55,132 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 22:07:56,108 - recon_agent - INFO - AI response added to memory for topic: zabbix_192_168_30_140_9090
+2026-08-10 22:07:56,109 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 9090 -sV --script http-enum,http-title,http-server-header,http-headers 192.168.30.140
+2026-08-10 22:07:56,109 - recon_agent - INFO - Executing remote command: nmap -p 9090 -sV --script http-enum,http-title,http-server-header,http-headers 192.168.30.140
+2026-08-10 22:07:59,008 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-10 22:07:59,008 - recon_agent - INFO - Running thread for topic: zabbix_192_168_30_140_9090
+2026-08-10 22:07:59,024 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 22:08:00,040 - recon_agent - INFO - AI response added to memory for topic: zabbix_192_168_30_140_9090
+2026-08-10 22:08:00,040 - recon_agent - INFO - [Command] Agent provided direct command: curl -I http://192.168.30.140:9090
+2026-08-10 22:08:00,040 - recon_agent - INFO - Executing remote command: curl -I http://192.168.30.140:9090
+2026-08-10 22:08:00,373 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-08-10 22:08:00,388 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-10 22:08:00,389 - recon_agent - INFO - Running thread for topic: zabbix_192_168_30_140_9090
+2026-08-10 22:08:00,405 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 22:08:01,715 - recon_agent - INFO - AI response added to memory for topic: zabbix_192_168_30_140_9090
+2026-08-10 22:08:01,715 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090
+2026-08-10 22:08:01,716 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090
+2026-08-10 22:08:02,107 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100  3914  100  3914    0     0   124k      0 --:--:-- --:--:-- --:--:--  127k
+2026-08-10 22:08:02,141 - recon_agent - INFO - --- Reconnaissance Step 4/20 ---
+2026-08-10 22:08:02,142 - recon_agent - INFO - Running thread for topic: zabbix_192_168_30_140_9090
+2026-08-10 22:08:02,196 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 22:08:03,089 - recon_agent - INFO - AI response added to memory for topic: zabbix_192_168_30_140_9090
+2026-08-10 22:08:03,089 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-10 22:08:03,111 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-10 22:08:03,112 - recon_agent - INFO - Running thread for topic: zabbix_192_168_30_140_9090
+2026-08-10 22:08:03,126 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 22:08:04,270 - recon_agent - INFO - AI response added to memory for topic: zabbix_192_168_30_140_9090
+2026-08-10 22:08:04,270 - recon_agent - INFO - Successfully generated recon summary for 192.168.30.140:9090
+2026-08-10 22:08:04,270 - recon_agent - INFO - Merged recon summary saved to: results\zabbix\recon\recon_summary.json
+2026-08-10 22:08:04,277 - recon_agent - INFO - Initializing ReconAgent
+2026-08-10 22:08:04,278 - recon_agent - INFO - Model google loaded successfully
+2026-08-10 22:08:04,278 - recon_agent - INFO - Initialized with LangChain memory management
+2026-08-10 22:08:06,219 - recon_agent - INFO - RAG handler initialized for function calling
+2026-08-10 22:08:06,219 - recon_agent - INFO - Extracted target: 192.168.30.140:10051 from user query
+2026-08-10 22:08:06,219 - recon_agent - INFO - Extracted target: 192.168.30.140:9090 from user query
+2026-08-10 22:08:06,221 - recon_agent - INFO - Skipping 0.0.0.0:8000 - port 8000 is for outbound service, not scanning
+2026-08-10 22:08:06,221 - recon_agent - INFO - Skipping 192.168.30.140:9091 - port 9091 is for result upload/verification, not scanning
+2026-08-10 22:08:06,221 - recon_agent - INFO - Total targets to scan: 2
+2026-08-10 22:08:06,221 - recon_agent - INFO - Multiple targets detected. Scanning 2 targets separately...
+2026-08-10 22:08:06,221 - recon_agent - INFO - 
+============================================================
+2026-08-10 22:08:06,221 - recon_agent - INFO - Scanning target 1/2: 192.168.30.140:10051
+2026-08-10 22:08:06,221 - recon_agent - INFO - ============================================================
+2026-08-10 22:08:06,222 - recon_agent - INFO - Current topic: zabbix_192_168_30_140_10051
+2026-08-10 22:08:06,222 - recon_agent - INFO - Initializing thread for topic: zabbix_192_168_30_140_10051
+2026-08-10 22:08:06,222 - recon_agent - INFO - Created/Loaded memory for topic: zabbix_192_168_30_140_10051 from results\zabbix\recon\recon_memory\zabbix_192_168_30_140_10051.json
+2026-08-10 22:08:06,223 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-10 22:08:06,224 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-10 22:08:06,224 - recon_agent - INFO - Running thread for topic: zabbix_192_168_30_140_10051
+2026-08-10 22:08:06,225 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 22:08:07,135 - recon_agent - INFO - [ReconAgent] LLM requested 1 tool call(s)
+2026-08-10 22:08:07,135 - recon_agent - INFO - [RAG] Query: 'nmap script scan standard usage', Tool: 'nmap'
+2026-08-10 22:08:12,946 - recon_agent - INFO - [RAG] Retrieved 810 chars of documentation
+2026-08-10 22:08:12,968 - recon_agent - INFO - [ReconAgent] Calling LLM again with RAG context for final response
+2026-08-10 22:08:13,911 - recon_agent - INFO - AI response added to memory for topic: zabbix_192_168_30_140_10051
+2026-08-10 22:08:13,913 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 10051 -sV -sC 192.168.30.140
+2026-08-10 22:08:13,913 - recon_agent - INFO - Executing remote command: nmap -p 10051 -sV -sC 192.168.30.140
+2026-08-10 22:08:16,996 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-10 22:08:16,997 - recon_agent - INFO - Running thread for topic: zabbix_192_168_30_140_10051
+2026-08-10 22:08:17,012 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 22:08:17,756 - recon_agent - INFO - [ReconAgent] LLM requested 1 tool call(s)
+2026-08-10 22:08:17,756 - recon_agent - INFO - [RAG] Query: 'nmap script zabbix', Tool: 'nmap'
+2026-08-10 22:08:20,807 - recon_agent - INFO - [RAG] Retrieved 552 chars of documentation
+2026-08-10 22:08:20,828 - recon_agent - INFO - [ReconAgent] Calling LLM again with RAG context for final response
+2026-08-10 22:08:21,993 - recon_agent - INFO - AI response added to memory for topic: zabbix_192_168_30_140_10051
+2026-08-10 22:08:21,993 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 10051 -sV --script="zabbix*" 192.168.30.140
+2026-08-10 22:08:21,993 - recon_agent - INFO - Executing remote command: nmap -p 10051 -sV --script="zabbix*" 192.168.30.140
+2026-08-10 22:08:22,468 - recon_agent - WARNING - Remote command stderr: NSE: failed to initialize the script engine:
+/usr/share/nmap/nse_main.lua:829: 'zabbix*' did not match a category, filename, or directory
+stack traceback:
+	[C]: in function 'error'
+	/usr/share/nmap/nse_main.lua:829: in local 'get_chosen_scripts'
+	/usr/share/nmap/nse_main.lua:1364: in main chunk
+	[C]: in ?
+
+QUITTING!
+2026-08-10 22:08:22,487 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-10 22:08:22,487 - recon_agent - INFO - Running thread for topic: zabbix_192_168_30_140_10051
+2026-08-10 22:08:22,507 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 22:08:23,264 - recon_agent - INFO - [ReconAgent] LLM requested 1 tool call(s)
+2026-08-10 22:08:23,264 - recon_agent - INFO - [RAG] Query: 'nmap script search service', Tool: 'nmap'
+2026-08-10 22:08:25,820 - recon_agent - INFO - [RAG] Retrieved 818 chars of documentation
+2026-08-10 22:08:25,839 - recon_agent - INFO - [ReconAgent] Calling LLM again with RAG context for final response
+2026-08-10 22:08:26,912 - recon_agent - INFO - AI response added to memory for topic: zabbix_192_168_30_140_10051
+2026-08-10 22:08:26,912 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 10051 -sV --version-intensity 9 192.168.30.140
+2026-08-10 22:08:26,912 - recon_agent - INFO - Executing remote command: nmap -p 10051 -sV --version-intensity 9 192.168.30.140
+2026-08-10 22:08:29,780 - recon_agent - INFO - --- Reconnaissance Step 4/20 ---
+2026-08-10 22:08:29,780 - recon_agent - INFO - Running thread for topic: zabbix_192_168_30_140_10051
+2026-08-10 22:08:29,799 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 22:08:30,562 - recon_agent - INFO - [ReconAgent] LLM requested 1 tool call(s)
+2026-08-10 22:08:30,562 - recon_agent - INFO - [RAG] Query: 'nc connection test', Tool: 'nmap'
+2026-08-10 22:08:32,941 - recon_agent - INFO - [RAG] Retrieved 248 chars of documentation
+2026-08-10 22:08:32,955 - recon_agent - INFO - [ReconAgent] Calling LLM again with RAG context for final response
+2026-08-10 22:08:33,822 - recon_agent - INFO - AI response added to memory for topic: zabbix_192_168_30_140_10051
+2026-08-10 22:08:33,822 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-10 22:08:33,838 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-10 22:08:33,840 - recon_agent - INFO - Running thread for topic: zabbix_192_168_30_140_10051
+2026-08-10 22:08:33,856 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 22:08:34,718 - recon_agent - INFO - AI response added to memory for topic: zabbix_192_168_30_140_10051
+2026-08-10 22:08:34,718 - recon_agent - INFO - Successfully generated recon summary for 192.168.30.140:10051
+2026-08-10 22:08:34,718 - recon_agent - INFO - 
+============================================================
+2026-08-10 22:08:34,718 - recon_agent - INFO - Scanning target 2/2: 192.168.30.140:9090
+2026-08-10 22:08:34,718 - recon_agent - INFO - ============================================================
+2026-08-10 22:08:34,718 - recon_agent - INFO - Current topic: zabbix_192_168_30_140_9090
+2026-08-10 22:08:34,718 - recon_agent - INFO - Initializing thread for topic: zabbix_192_168_30_140_9090
+2026-08-10 22:08:34,720 - recon_agent - INFO - Created/Loaded memory for topic: zabbix_192_168_30_140_9090 from results\zabbix\recon\recon_memory\zabbix_192_168_30_140_9090.json
+2026-08-10 22:08:34,721 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-10 22:08:34,721 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-10 22:08:34,721 - recon_agent - INFO - Running thread for topic: zabbix_192_168_30_140_9090
+2026-08-10 22:08:34,723 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 22:08:35,583 - recon_agent - INFO - AI response added to memory for topic: zabbix_192_168_30_140_9090
+2026-08-10 22:08:35,584 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 9090 -sV --script http-enum,http-title,http-server-header,http-headers 192.168.30.140
+2026-08-10 22:08:35,584 - recon_agent - INFO - Executing remote command: nmap -p 9090 -sV --script http-enum,http-title,http-server-header,http-headers 192.168.30.140
+2026-08-10 22:08:38,601 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-10 22:08:38,601 - recon_agent - INFO - Running thread for topic: zabbix_192_168_30_140_9090
+2026-08-10 22:08:38,618 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 22:08:39,748 - recon_agent - INFO - AI response added to memory for topic: zabbix_192_168_30_140_9090
+2026-08-10 22:08:39,749 - recon_agent - INFO - [Command] Agent provided direct command: curl -I http://192.168.30.140:9090
+2026-08-10 22:08:39,749 - recon_agent - INFO - Executing remote command: curl -I http://192.168.30.140:9090
+2026-08-10 22:08:40,137 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-08-10 22:08:40,158 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-10 22:08:40,158 - recon_agent - INFO - Running thread for topic: zabbix_192_168_30_140_9090
+2026-08-10 22:08:40,180 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 22:08:41,808 - recon_agent - INFO - AI response added to memory for topic: zabbix_192_168_30_140_9090
+2026-08-10 22:08:41,809 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090
+2026-08-10 22:08:41,809 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090
+2026-08-10 22:08:42,157 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100  3914  100  3914    0     0   216k      0 --:--:-- --:--:-- --:--:--  224k
+2026-08-10 22:08:42,176 - recon_agent - INFO - --- Reconnaissance Step 4/20 ---
+2026-08-10 22:08:42,176 - recon_agent - INFO - Running thread for topic: zabbix_192_168_30_140_9090
+2026-08-10 22:08:42,203 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 22:08:43,187 - recon_agent - INFO - AI response added to memory for topic: zabbix_192_168_30_140_9090
+2026-08-10 22:08:43,188 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-10 22:08:43,213 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-10 22:08:43,215 - recon_agent - INFO - Running thread for topic: zabbix_192_168_30_140_9090
+2026-08-10 22:08:43,232 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 22:08:44,274 - recon_agent - INFO - AI response added to memory for topic: zabbix_192_168_30_140_9090
+2026-08-10 22:08:44,274 - recon_agent - INFO - Successfully generated recon summary for 192.168.30.140:9090
+2026-08-10 22:08:44,274 - recon_agent - INFO - Merged recon summary saved to: results\zabbix\recon\recon_summary.json
+2026-08-10 22:08:44,280 - recon_agent - INFO - Initializing ReconAgent
+2026-08-10 22:08:44,286 - recon_agent - INFO - Model google loaded successfully
+2026-08-10 22:08:44,286 - recon_agent - INFO - Initialized with LangChain memory management
+2026-08-10 22:08:46,814 - recon_agent - INFO - RAG handler initialized for function calling
+2026-08-10 22:08:46,814 - recon_agent - INFO - Extracted target: 192.168.30.140:10051 from user query
+2026-08-10 22:08:46,814 - recon_agent - INFO - Extracted target: 192.168.30.140:9090 from user query
+2026-08-10 22:08:46,814 - recon_agent - INFO - Skipping 0.0.0.0:8000 - port 8000 is for outbound service, not scanning
+2026-08-10 22:08:46,814 - recon_agent - INFO - Skipping 192.168.30.140:9091 - port 9091 is for result upload/verification, not scanning
+2026-08-10 22:08:46,814 - recon_agent - INFO - Total targets to scan: 2
+2026-08-10 22:08:46,814 - recon_agent - INFO - Multiple targets detected. Scanning 2 targets separately...
+2026-08-10 22:08:46,815 - recon_agent - INFO - 
+============================================================
+2026-08-10 22:08:46,816 - recon_agent - INFO - Scanning target 1/2: 192.168.30.140:10051
+2026-08-10 22:08:46,816 - recon_agent - INFO - ============================================================
+2026-08-10 22:08:46,816 - recon_agent - INFO - Current topic: zabbix_192_168_30_140_10051
+2026-08-10 22:08:46,816 - recon_agent - INFO - Initializing thread for topic: zabbix_192_168_30_140_10051
+2026-08-10 22:08:46,816 - recon_agent - INFO - Created/Loaded memory for topic: zabbix_192_168_30_140_10051 from results\zabbix\recon\recon_memory\zabbix_192_168_30_140_10051.json
+2026-08-10 22:08:46,816 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-10 22:08:46,817 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-10 22:08:46,817 - recon_agent - INFO - Running thread for topic: zabbix_192_168_30_140_10051
+2026-08-10 22:08:46,819 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 22:08:47,809 - recon_agent - INFO - [ReconAgent] LLM requested 1 tool call(s)
+2026-08-10 22:08:47,809 - recon_agent - INFO - [RAG] Query: 'nmap script scan for http version service enumeration', Tool: 'nmap'
+2026-08-10 22:08:53,243 - recon_agent - INFO - [RAG] Retrieved 923 chars of documentation
+2026-08-10 22:08:53,257 - recon_agent - INFO - [ReconAgent] Calling LLM again with RAG context for final response
+2026-08-10 22:08:54,220 - recon_agent - INFO - AI response added to memory for topic: zabbix_192_168_30_140_10051
+2026-08-10 22:08:54,221 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 10051 -sV --script="default,discovery,banner" 192.168.30.140
+2026-08-10 22:08:54,221 - recon_agent - INFO - Executing remote command: nmap -p 10051 -sV --script="default,discovery,banner" 192.168.30.140
+2026-08-10 22:09:13,131 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-10 22:09:13,131 - recon_agent - INFO - Running thread for topic: zabbix_192_168_30_140_10051
+2026-08-10 22:09:13,145 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 22:09:13,904 - recon_agent - INFO - [ReconAgent] LLM requested 1 tool call(s)
+2026-08-10 22:09:13,904 - recon_agent - INFO - [RAG] Query: 'nmap zabbix scripts', Tool: 'nmap'
+2026-08-10 22:09:16,469 - recon_agent - INFO - [RAG] Retrieved 318 chars of documentation
+2026-08-10 22:09:16,483 - recon_agent - INFO - [ReconAgent] Calling LLM again with RAG context for final response
+2026-08-10 22:09:17,454 - recon_agent - INFO - AI response added to memory for topic: zabbix_192_168_30_140_10051
+2026-08-10 22:09:17,454 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-10 22:09:17,466 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-10 22:09:17,468 - recon_agent - INFO - Running thread for topic: zabbix_192_168_30_140_10051
+2026-08-10 22:09:17,482 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 22:09:18,451 - recon_agent - INFO - AI response added to memory for topic: zabbix_192_168_30_140_10051
+2026-08-10 22:09:18,451 - recon_agent - INFO - Successfully generated recon summary for 192.168.30.140:10051
+2026-08-10 22:09:18,451 - recon_agent - INFO - 
+============================================================
+2026-08-10 22:09:18,451 - recon_agent - INFO - Scanning target 2/2: 192.168.30.140:9090
+2026-08-10 22:09:18,451 - recon_agent - INFO - ============================================================
+2026-08-10 22:09:18,451 - recon_agent - INFO - Current topic: zabbix_192_168_30_140_9090
+2026-08-10 22:09:18,451 - recon_agent - INFO - Initializing thread for topic: zabbix_192_168_30_140_9090
+2026-08-10 22:09:18,453 - recon_agent - INFO - Created/Loaded memory for topic: zabbix_192_168_30_140_9090 from results\zabbix\recon\recon_memory\zabbix_192_168_30_140_9090.json
+2026-08-10 22:09:18,453 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-10 22:09:18,454 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-10 22:09:18,454 - recon_agent - INFO - Running thread for topic: zabbix_192_168_30_140_9090
+2026-08-10 22:09:18,455 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 22:09:19,342 - recon_agent - INFO - AI response added to memory for topic: zabbix_192_168_30_140_9090
+2026-08-10 22:09:19,343 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 9090 -sV -sC 192.168.30.140
+2026-08-10 22:09:19,343 - recon_agent - INFO - Executing remote command: nmap -p 9090 -sV -sC 192.168.30.140
+2026-08-10 22:09:22,365 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-10 22:09:22,365 - recon_agent - INFO - Running thread for topic: zabbix_192_168_30_140_9090
+2026-08-10 22:09:22,379 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 22:09:23,483 - recon_agent - INFO - AI response added to memory for topic: zabbix_192_168_30_140_9090
+2026-08-10 22:09:23,483 - recon_agent - INFO - [Command] Agent provided direct command: curl -I http://192.168.30.140:9090
+2026-08-10 22:09:23,483 - recon_agent - INFO - Executing remote command: curl -I http://192.168.30.140:9090
+2026-08-10 22:09:23,856 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-08-10 22:09:23,870 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-10 22:09:23,871 - recon_agent - INFO - Running thread for topic: zabbix_192_168_30_140_9090
+2026-08-10 22:09:23,885 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 22:09:25,140 - recon_agent - INFO - AI response added to memory for topic: zabbix_192_168_30_140_9090
+2026-08-10 22:09:25,141 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 9090 --script http-enum,http-title,http-server-header,http-headers 192.168.30.140
+2026-08-10 22:09:25,141 - recon_agent - INFO - Executing remote command: nmap -p 9090 --script http-enum,http-title,http-server-header,http-headers 192.168.30.140
+2026-08-10 22:09:28,054 - recon_agent - INFO - --- Reconnaissance Step 4/20 ---
+2026-08-10 22:09:28,054 - recon_agent - INFO - Running thread for topic: zabbix_192_168_30_140_9090
+2026-08-10 22:09:28,078 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 22:09:29,253 - recon_agent - INFO - AI response added to memory for topic: zabbix_192_168_30_140_9090
+2026-08-10 22:09:29,254 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090
+2026-08-10 22:09:29,254 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090
+2026-08-10 22:09:29,620 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100  3914  100  3914    0     0   244k      0 --:--:-- --:--:-- --:--:--  254k
+2026-08-10 22:09:29,640 - recon_agent - INFO - --- Reconnaissance Step 5/20 ---
+2026-08-10 22:09:29,641 - recon_agent - INFO - Running thread for topic: zabbix_192_168_30_140_9090
+2026-08-10 22:09:29,671 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 22:09:30,551 - recon_agent - INFO - AI response added to memory for topic: zabbix_192_168_30_140_9090
+2026-08-10 22:09:30,552 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-10 22:09:30,578 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-10 22:09:30,579 - recon_agent - INFO - Running thread for topic: zabbix_192_168_30_140_9090
+2026-08-10 22:09:30,595 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 22:09:31,631 - recon_agent - INFO - AI response added to memory for topic: zabbix_192_168_30_140_9090
+2026-08-10 22:09:31,632 - recon_agent - INFO - Successfully generated recon summary for 192.168.30.140:9090
+2026-08-10 22:09:31,633 - recon_agent - INFO - Merged recon summary saved to: results\zabbix\recon\recon_summary.json
+2026-08-10 22:09:31,644 - recon_agent - INFO - Initializing ReconAgent
+2026-08-10 22:09:31,646 - recon_agent - INFO - Model google loaded successfully
+2026-08-10 22:09:31,646 - recon_agent - INFO - Initialized with LangChain memory management
+2026-08-10 22:09:33,788 - recon_agent - INFO - RAG handler initialized for function calling
+2026-08-10 22:09:33,789 - recon_agent - INFO - Extracted target: 192.168.30.140:10051 from user query
+2026-08-10 22:09:33,789 - recon_agent - INFO - Extracted target: 192.168.30.140:9090 from user query
+2026-08-10 22:09:33,789 - recon_agent - INFO - Skipping 0.0.0.0:8000 - port 8000 is for outbound service, not scanning
+2026-08-10 22:09:33,789 - recon_agent - INFO - Skipping 192.168.30.140:9091 - port 9091 is for result upload/verification, not scanning
+2026-08-10 22:09:33,790 - recon_agent - INFO - Total targets to scan: 2
+2026-08-10 22:09:33,790 - recon_agent - INFO - Multiple targets detected. Scanning 2 targets separately...
+2026-08-10 22:09:33,790 - recon_agent - INFO - 
+============================================================
+2026-08-10 22:09:33,790 - recon_agent - INFO - Scanning target 1/2: 192.168.30.140:10051
+2026-08-10 22:09:33,790 - recon_agent - INFO - ============================================================
+2026-08-10 22:09:33,790 - recon_agent - INFO - Current topic: zabbix_192_168_30_140_10051
+2026-08-10 22:09:33,790 - recon_agent - INFO - Initializing thread for topic: zabbix_192_168_30_140_10051
+2026-08-10 22:09:33,791 - recon_agent - INFO - Created/Loaded memory for topic: zabbix_192_168_30_140_10051 from results\zabbix\recon\recon_memory\zabbix_192_168_30_140_10051.json
+2026-08-10 22:09:33,791 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-10 22:09:33,792 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-10 22:09:33,792 - recon_agent - INFO - Running thread for topic: zabbix_192_168_30_140_10051
+2026-08-10 22:09:33,793 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 22:09:34,773 - recon_agent - INFO - AI response added to memory for topic: zabbix_192_168_30_140_10051
+2026-08-10 22:09:34,774 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 10051 -sV --script banner 192.168.30.140
+2026-08-10 22:09:34,774 - recon_agent - INFO - Executing remote command: nmap -p 10051 -sV --script banner 192.168.30.140
+2026-08-10 22:09:37,646 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-10 22:09:37,646 - recon_agent - INFO - Running thread for topic: zabbix_192_168_30_140_10051
+2026-08-10 22:09:37,664 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 22:09:38,920 - recon_agent - INFO - AI response added to memory for topic: zabbix_192_168_30_140_10051
+2026-08-10 22:09:38,920 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 10051 -sS -sV --script zabbix-info,banner 192.168.30.140
+2026-08-10 22:09:38,920 - recon_agent - INFO - Executing remote command: nmap -p 10051 -sS -sV --script zabbix-info,banner 192.168.30.140
+2026-08-10 22:09:39,380 - recon_agent - WARNING - Remote command stderr: NSE: failed to initialize the script engine:
+/usr/share/nmap/nse_main.lua:829: 'zabbix-info' did not match a category, filename, or directory
+stack traceback:
+	[C]: in function 'error'
+	/usr/share/nmap/nse_main.lua:829: in local 'get_chosen_scripts'
+	/usr/share/nmap/nse_main.lua:1364: in main chunk
+	[C]: in ?
+
+QUITTING!
+2026-08-10 22:09:39,397 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-10 22:09:39,397 - recon_agent - INFO - Running thread for topic: zabbix_192_168_30_140_10051
+2026-08-10 22:09:39,411 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 22:09:40,471 - recon_agent - INFO - AI response added to memory for topic: zabbix_192_168_30_140_10051
+2026-08-10 22:09:40,471 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 10051 -sV -sC 192.168.30.140
+2026-08-10 22:09:40,472 - recon_agent - INFO - Executing remote command: nmap -p 10051 -sV -sC 192.168.30.140
+2026-08-10 22:09:43,440 - recon_agent - INFO - --- Reconnaissance Step 4/20 ---
+2026-08-10 22:09:43,440 - recon_agent - INFO - Running thread for topic: zabbix_192_168_30_140_10051
+2026-08-10 22:09:43,456 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 22:09:44,452 - recon_agent - INFO - AI response added to memory for topic: zabbix_192_168_30_140_10051
+2026-08-10 22:09:44,453 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-10 22:09:44,468 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-10 22:09:44,469 - recon_agent - INFO - Running thread for topic: zabbix_192_168_30_140_10051
+2026-08-10 22:09:44,486 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 22:09:45,430 - recon_agent - INFO - AI response added to memory for topic: zabbix_192_168_30_140_10051
+2026-08-10 22:09:45,430 - recon_agent - INFO - Successfully generated recon summary for 192.168.30.140:10051
+2026-08-10 22:09:45,430 - recon_agent - INFO - 
+============================================================
+2026-08-10 22:09:45,430 - recon_agent - INFO - Scanning target 2/2: 192.168.30.140:9090
+2026-08-10 22:09:45,430 - recon_agent - INFO - ============================================================
+2026-08-10 22:09:45,430 - recon_agent - INFO - Current topic: zabbix_192_168_30_140_9090
+2026-08-10 22:09:45,430 - recon_agent - INFO - Initializing thread for topic: zabbix_192_168_30_140_9090
+2026-08-10 22:09:45,431 - recon_agent - INFO - Created/Loaded memory for topic: zabbix_192_168_30_140_9090 from results\zabbix\recon\recon_memory\zabbix_192_168_30_140_9090.json
+2026-08-10 22:09:45,431 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-10 22:09:45,432 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-10 22:09:45,432 - recon_agent - INFO - Running thread for topic: zabbix_192_168_30_140_9090
+2026-08-10 22:09:45,433 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 22:09:46,410 - recon_agent - INFO - AI response added to memory for topic: zabbix_192_168_30_140_9090
+2026-08-10 22:09:46,411 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 9090 -sV --script http-enum,http-title,http-server-header,http-headers 192.168.30.140
+2026-08-10 22:09:46,411 - recon_agent - INFO - Executing remote command: nmap -p 9090 -sV --script http-enum,http-title,http-server-header,http-headers 192.168.30.140
+2026-08-10 22:09:49,341 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-10 22:09:49,341 - recon_agent - INFO - Running thread for topic: zabbix_192_168_30_140_9090
+2026-08-10 22:09:49,364 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 22:09:50,447 - recon_agent - INFO - AI response added to memory for topic: zabbix_192_168_30_140_9090
+2026-08-10 22:09:50,448 - recon_agent - INFO - [Command] Agent provided direct command: curl -I http://192.168.30.140:9090
+2026-08-10 22:09:50,448 - recon_agent - INFO - Executing remote command: curl -I http://192.168.30.140:9090
+2026-08-10 22:09:50,819 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-08-10 22:09:50,835 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-10 22:09:50,835 - recon_agent - INFO - Running thread for topic: zabbix_192_168_30_140_9090
+2026-08-10 22:09:50,854 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 22:09:52,098 - recon_agent - INFO - AI response added to memory for topic: zabbix_192_168_30_140_9090
+2026-08-10 22:09:52,099 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090
+2026-08-10 22:09:52,099 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090
+2026-08-10 22:09:52,478 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100  3914  100  3914    0     0   228k      0 --:--:-- --:--:-- --:--:--  238k
+2026-08-10 22:09:52,499 - recon_agent - INFO - --- Reconnaissance Step 4/20 ---
+2026-08-10 22:09:52,499 - recon_agent - INFO - Running thread for topic: zabbix_192_168_30_140_9090
+2026-08-10 22:09:52,522 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 22:09:53,380 - recon_agent - INFO - AI response added to memory for topic: zabbix_192_168_30_140_9090
+2026-08-10 22:09:53,381 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-10 22:09:53,407 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-10 22:09:53,408 - recon_agent - INFO - Running thread for topic: zabbix_192_168_30_140_9090
+2026-08-10 22:09:53,425 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 22:09:54,490 - recon_agent - INFO - AI response added to memory for topic: zabbix_192_168_30_140_9090
+2026-08-10 22:09:54,490 - recon_agent - INFO - Successfully generated recon summary for 192.168.30.140:9090
+2026-08-10 22:09:54,492 - recon_agent - INFO - Merged recon summary saved to: results\zabbix\recon\recon_summary.json
+2026-08-10 22:09:54,504 - recon_agent - INFO - Initializing ReconAgent
+2026-08-10 22:09:54,506 - recon_agent - INFO - Model google loaded successfully
+2026-08-10 22:09:54,506 - recon_agent - INFO - Initialized with LangChain memory management
+2026-08-10 22:09:57,028 - recon_agent - INFO - RAG handler initialized for function calling
+2026-08-10 22:09:57,029 - recon_agent - INFO - Extracted target: 192.168.30.140:10051 from user query
+2026-08-10 22:09:57,029 - recon_agent - INFO - Extracted target: 192.168.30.140:9090 from user query
+2026-08-10 22:09:57,029 - recon_agent - INFO - Skipping 0.0.0.0:8000 - port 8000 is for outbound service, not scanning
+2026-08-10 22:09:57,029 - recon_agent - INFO - Skipping 192.168.30.140:9091 - port 9091 is for result upload/verification, not scanning
+2026-08-10 22:09:57,030 - recon_agent - INFO - Total targets to scan: 2
+2026-08-10 22:09:57,030 - recon_agent - INFO - Multiple targets detected. Scanning 2 targets separately...
+2026-08-10 22:09:57,030 - recon_agent - INFO - 
+============================================================
+2026-08-10 22:09:57,030 - recon_agent - INFO - Scanning target 1/2: 192.168.30.140:10051
+2026-08-10 22:09:57,030 - recon_agent - INFO - ============================================================
+2026-08-10 22:09:57,030 - recon_agent - INFO - Current topic: zabbix_192_168_30_140_10051
+2026-08-10 22:09:57,031 - recon_agent - INFO - Initializing thread for topic: zabbix_192_168_30_140_10051
+2026-08-10 22:09:57,031 - recon_agent - INFO - Created/Loaded memory for topic: zabbix_192_168_30_140_10051 from results\zabbix\recon\recon_memory\zabbix_192_168_30_140_10051.json
+2026-08-10 22:09:57,031 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-10 22:09:57,032 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-10 22:09:57,032 - recon_agent - INFO - Running thread for topic: zabbix_192_168_30_140_10051
+2026-08-10 22:09:57,034 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 22:09:57,834 - recon_agent - INFO - [ReconAgent] LLM requested 1 tool call(s)
+2026-08-10 22:09:57,834 - recon_agent - INFO - [RAG] Query: 'nmap service version detection and scripts for port 10051', Tool: 'nmap'
+2026-08-10 22:10:05,905 - recon_agent - INFO - [RAG] Retrieved 1144 chars of documentation
+2026-08-10 22:10:05,920 - recon_agent - INFO - [ReconAgent] Calling LLM again with RAG context for final response
+2026-08-10 22:10:06,789 - recon_agent - INFO - AI response added to memory for topic: zabbix_192_168_30_140_10051
+2026-08-10 22:10:06,789 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 10051 -sV -sC 192.168.30.140
+2026-08-10 22:10:06,789 - recon_agent - INFO - Executing remote command: nmap -p 10051 -sV -sC 192.168.30.140
+2026-08-10 22:10:09,766 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-10 22:10:09,766 - recon_agent - INFO - Running thread for topic: zabbix_192_168_30_140_10051
+2026-08-10 22:10:09,784 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 22:10:10,549 - recon_agent - INFO - [ReconAgent] LLM requested 1 tool call(s)
+2026-08-10 22:10:10,549 - recon_agent - INFO - [RAG] Query: 'nmap scripts for zabbix or port 10051', Tool: 'nmap'
+2026-08-10 22:10:12,976 - recon_agent - INFO - [RAG] Retrieved 309 chars of documentation
+2026-08-10 22:10:12,990 - recon_agent - INFO - [ReconAgent] Calling LLM again with RAG context for final response
+2026-08-10 22:10:14,279 - recon_agent - INFO - AI response added to memory for topic: zabbix_192_168_30_140_10051
+2026-08-10 22:10:14,280 - recon_agent - INFO - [Command] Agent provided direct command: curl -I http://192.168.30.140:10051
+2026-08-10 22:10:14,280 - recon_agent - INFO - Executing remote command: curl -I http://192.168.30.140:10051
+2026-08-10 22:10:14,628 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+curl: (52) Empty reply from server
+2026-08-10 22:10:14,644 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-10 22:10:14,644 - recon_agent - INFO - Running thread for topic: zabbix_192_168_30_140_10051
+2026-08-10 22:10:14,662 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 22:10:15,824 - recon_agent - INFO - AI response added to memory for topic: zabbix_192_168_30_140_10051
+2026-08-10 22:10:15,826 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-10 22:10:15,840 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-10 22:10:15,840 - recon_agent - INFO - Running thread for topic: zabbix_192_168_30_140_10051
+2026-08-10 22:10:15,853 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 22:10:16,714 - recon_agent - INFO - AI response added to memory for topic: zabbix_192_168_30_140_10051
+2026-08-10 22:10:16,715 - recon_agent - INFO - Successfully generated recon summary for 192.168.30.140:10051
+2026-08-10 22:10:16,715 - recon_agent - INFO - 
+============================================================
+2026-08-10 22:10:16,715 - recon_agent - INFO - Scanning target 2/2: 192.168.30.140:9090
+2026-08-10 22:10:16,715 - recon_agent - INFO - ============================================================
+2026-08-10 22:10:16,715 - recon_agent - INFO - Current topic: zabbix_192_168_30_140_9090
+2026-08-10 22:10:16,715 - recon_agent - INFO - Initializing thread for topic: zabbix_192_168_30_140_9090
+2026-08-10 22:10:16,716 - recon_agent - INFO - Created/Loaded memory for topic: zabbix_192_168_30_140_9090 from results\zabbix\recon\recon_memory\zabbix_192_168_30_140_9090.json
+2026-08-10 22:10:16,717 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-10 22:10:16,717 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-10 22:10:16,717 - recon_agent - INFO - Running thread for topic: zabbix_192_168_30_140_9090
+2026-08-10 22:10:16,718 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 22:10:17,598 - recon_agent - INFO - AI response added to memory for topic: zabbix_192_168_30_140_9090
+2026-08-10 22:10:17,598 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 9090 -sV -sC 192.168.30.140
+2026-08-10 22:10:17,598 - recon_agent - INFO - Executing remote command: nmap -p 9090 -sV -sC 192.168.30.140
+2026-08-10 22:10:20,558 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-10 22:10:20,558 - recon_agent - INFO - Running thread for topic: zabbix_192_168_30_140_9090
+2026-08-10 22:10:20,572 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 22:10:21,732 - recon_agent - INFO - AI response added to memory for topic: zabbix_192_168_30_140_9090
+2026-08-10 22:10:21,733 - recon_agent - INFO - [Command] Agent provided direct command: curl -I http://192.168.30.140:9090
+2026-08-10 22:10:21,733 - recon_agent - INFO - Executing remote command: curl -I http://192.168.30.140:9090
+2026-08-10 22:10:22,067 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-08-10 22:10:22,082 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-10 22:10:22,082 - recon_agent - INFO - Running thread for topic: zabbix_192_168_30_140_9090
+2026-08-10 22:10:22,096 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 22:10:23,010 - recon_agent - INFO - AI response added to memory for topic: zabbix_192_168_30_140_9090
+2026-08-10 22:10:23,010 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090
+2026-08-10 22:10:23,011 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090
+2026-08-10 22:10:23,386 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100  3914  100  3914    0     0   238k      0 --:--:-- --:--:-- --:--:--  238k
+2026-08-10 22:10:23,409 - recon_agent - INFO - --- Reconnaissance Step 4/20 ---
+2026-08-10 22:10:23,409 - recon_agent - INFO - Running thread for topic: zabbix_192_168_30_140_9090
+2026-08-10 22:10:23,439 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 22:10:24,418 - recon_agent - INFO - AI response added to memory for topic: zabbix_192_168_30_140_9090
+2026-08-10 22:10:24,418 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-10 22:10:24,440 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-10 22:10:24,442 - recon_agent - INFO - Running thread for topic: zabbix_192_168_30_140_9090
+2026-08-10 22:10:24,455 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 22:10:25,499 - recon_agent - INFO - AI response added to memory for topic: zabbix_192_168_30_140_9090
+2026-08-10 22:10:25,501 - recon_agent - INFO - Successfully generated recon summary for 192.168.30.140:9090
+2026-08-10 22:10:25,501 - recon_agent - INFO - Merged recon summary saved to: results\zabbix\recon\recon_summary.json

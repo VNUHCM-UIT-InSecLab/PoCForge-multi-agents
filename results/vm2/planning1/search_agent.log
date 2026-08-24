@@ -1,0 +1,7 @@
+2026-08-07 18:52:46,915 - INFO     - Initializing SearchAgent...
+2026-08-07 18:52:57,036 - INFO     - Starting comprehensive search for CVE: CVE-2022-22965
+2026-08-07 18:52:57,036 - INFO     - Searching for Nuclei template for: CVE-2022-22965
+2026-08-07 18:52:57,944 - INFO     - Found Nuclei template: https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/a5032b272e65250faf1161d46484fb9610fe89d9/http/cves/2022/CVE-2022-22965.yaml
+2026-08-07 18:52:57,945 - INFO     - Processing Nuclei YAML: https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/a5032b272e65250faf1161d46484fb9610fe89d9/http/cves/2022/CVE-2022-22965.yaml
+2026-08-07 18:53:15,908 - INFO     - Saved template to results\vm2\planning\search_results\CVE-2022-22965\nuclei\template_template.md
+2026-08-07 18:53:15,908 - INFO     - Search completed. Generated 1 templates.

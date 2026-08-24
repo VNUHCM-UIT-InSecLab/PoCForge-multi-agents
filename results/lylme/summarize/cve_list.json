@@ -1,0 +1,19 @@
+[
+  {
+    "cve": "CVE-2024-36675",
+    "description": "A vulnerability has been found in LyLme_spage 1.9.5 and classified as critical. Affected by this vulnerability is the function get_head. There is no information about possible countermeasures known. It may be suggested to replace the affected object with an alternative product.",
+    "product": "LyLme_spage",
+    "version": "1.9.5",
+    "port": 9090,
+    "target_ip": "192.168.30.140",
+    "source": "vuldb",
+    "details": {
+      "affected": "A vulnerability has been found in LyLme_spage 1.9.5 and classified as critical.",
+      "vulnerability": "The CWE definition for the vulnerability is CWE-918. The web server receives a URL or similar request from an upstream component and retrieves the contents of this URL, but it does not sufficiently ensure that the request is being sent to the expected destination.",
+      "impact": "As an impact it is known to affect confidentiality, integrity, and availability.",
+      "exploit": "N/A",
+      "countermeasure": "There is no information about possible countermeasures known. It may be suggested to replace the affected object with an alternative product."
+    },
+    "cwe_id": "CWE-918"
+  }
+]

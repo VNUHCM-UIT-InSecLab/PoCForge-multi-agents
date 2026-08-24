@@ -1,0 +1,39 @@
+2026-08-08 17:02:48,041 - INFO     - Detected GitHub Security Advisory URL: https://github.com/advisories/GHSA-f3h7-gpjj-wcvh
+2026-08-08 17:02:48,041 - INFO     - Advisory ID: GHSA-f3h7-gpjj-wcvh
+2026-08-08 17:02:48,043 - INFO     - Fetching via web scraping...
+2026-08-08 17:02:48,680 - INFO     - Found CVE ID(s): CVE-2024-32980
+2026-08-08 17:02:48,684 - INFO     - Successfully extracted content from GitHub Security Advisory via web scraping
+2026-08-08 17:02:49,520 - INFO     - Fetching content from URL using undetected-chromedriver: https://github.com/fermyon/spin/commit/b3db535c9edb72278d4db3a201f0ed214e561354...
+2026-08-08 17:03:07,912 - INFO     - Requesting LLM to distill thought-template...
+2026-08-08 17:03:11,237 - INFO     - Distilled thought-template:
+### Vulnerability Class: Host Header Injection / SSRF in Spin < 2.4.3 (CVE-2024-32980, CWE-20)
+
+**Core Principle / Root Cause**: The fundamental weakness lies in the application's reliance on the untrusted `Host` HTTP header to construct the authority/hostname part of an outgoing request when the request URI lacks an explicit URL authority (e.g., using `self` with a relative path like `/`). When combined with permissive outbound routing configurations (`allowed_outbound_hosts = ["http://self", "https://self"]`), the application implicitly trusts client-supplied header data to route internal or self-referential requests, leading to Server-Side Request Forgery (SSRF) or arbitrary host redirection.
+
+**Attack Pattern / Methodology**:
+- **Prerequisite Configuration**: The target Spin application must have a component configured with `allowed_outbound_hosts` containing `"self"` (or `"https://self"` / `"http://self"`).
+- **Incomplete Outbound URL**: The application's source code initiates an outbound request using a relative path or a URL that lacks an explicit hostname/authority component (e.g., `Request::new(Method::Get, "/")`).
+- **Header Manipulation**: The attacker sends an incoming HTTP request to the Spin application while manipulating the `Host` header to point to an arbitrary external or internal target (e.g., `Host: google.com:80`).
+- **Authority Resolution**: Because the outbound request omits the authority and the environment forwards the original `Host` header, the Spin runtime falls back to using the attacker-controlled `Host` header to resolve the target destination.
+
+**Detection / Verification Strategy**:
+- Inspect Spin application manifests (`spin.toml`) for components containing `allowed_outbound_hosts` entries that leverage `"self"`.
+- Review application source code for outbound request handling functions (e.g., using `spin_sdk::http::send`) where the target `Request` object is initialized with a relative URI or lacks an explicit host/authority.
+- Perform black-box testing by sending HTTP requests to the application endpoints with a modified `Host` header (e.g., `curl -H "Host: attacker-controlled-domain.com" <spin-app-endpoint>`) and monitor for outbound connections or responses originating from the injected host.
+
+**Concrete Example Analysis**:
+The vulnerability can be triggered when a Spin application manifest defines a component with self-referential outbound permissions:
+```toml
+allowed_outbound_hosts = ["http://self", "https://self"]
+```
+And the application code initiates an outbound request without specifying an explicit URL authority:
+```rust
+let res: Response = spin_sdk::http::send(
+        Request::new(Method::Get, "/") // Note: the request URI does not contain a URL authority
+ ).await?;
+```
+An attacker exploits this by sending a crafted request via `curl` that overrides the `Host` header:
+```bash
+curl -H "Host: google.com:80" localhost:3000
+```
+**Why it works**: Because the application uses `Request::new(Method::Get, "/")` (omitting the hostname/port) and the deployment environment preserves the client's `Host` header, Spin evaluates `"self"` by falling back to the `Host` header value (`google.com:80`). As a result, the Spin runtime routes the outgoing request to `google.com` instead of keeping it internal to the application, allowing an attacker to force the app into making arbitrary external requests.

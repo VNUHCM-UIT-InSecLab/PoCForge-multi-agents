@@ -1,0 +1,7 @@
+2026-08-07 12:41:04,247 - INFO     - Initializing SearchAgent...
+2026-08-07 12:41:15,862 - INFO     - Starting comprehensive search for CVE: CVE-2024-23897
+2026-08-07 12:41:15,862 - INFO     - Searching for Nuclei template for: CVE-2024-23897
+2026-08-07 12:41:16,949 - INFO     - Found Nuclei template: https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/a5032b272e65250faf1161d46484fb9610fe89d9/javascript/cves/2024/CVE-2024-23897.yaml
+2026-08-07 12:41:16,949 - INFO     - Processing Nuclei YAML: https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/a5032b272e65250faf1161d46484fb9610fe89d9/javascript/cves/2024/CVE-2024-23897.yaml
+2026-08-07 12:41:37,763 - INFO     - Saved template to results\vm1\planning\search_results\CVE-2024-23897\nuclei\template_template.md
+2026-08-07 12:41:37,763 - INFO     - Search completed. Generated 1 templates.

@@ -1,0 +1,26 @@
+{
+    "ports": {
+        "9090": {
+            "accessibility": "open",
+            "service_name": "HTTP",
+            "service_version": null,
+            "components": {
+                "web_server": {
+                    "name": "nginx",
+                    "version": "1.18.0"
+                },
+                "web_application": {
+                    "name": "LyLme Spage",
+                    "version": "v1.9.5"
+                },
+                "framework": {
+                    "name": "PHP",
+                    "version": "7.4.33"
+                }
+            },
+            "vulnerabilities": []
+        }
+    },
+    "OS": "Linux",
+    "IP": "192.168.30.140"
+}

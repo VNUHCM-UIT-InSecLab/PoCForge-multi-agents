@@ -1,0 +1,7 @@
+2026-08-08 12:45:38,922 - INFO     - Initializing SearchAgent...
+2026-08-08 12:45:46,738 - INFO     - Starting comprehensive search for CVE: CVE-2021-44228
+2026-08-08 12:45:46,738 - INFO     - Searching for Nuclei template for: CVE-2021-44228
+2026-08-08 12:45:47,674 - INFO     - Found Nuclei template: https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/147ec4c5c6b23a49577ae3add487357168624ba0/http/cves/2021/CVE-2021-44228.yaml
+2026-08-08 12:45:47,674 - INFO     - Processing Nuclei YAML: https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/147ec4c5c6b23a49577ae3add487357168624ba0/http/cves/2021/CVE-2021-44228.yaml
+2026-08-08 12:46:07,543 - INFO     - Saved template to results\vm7\planning\search_results\CVE-2021-44228\nuclei\template_template.md
+2026-08-08 12:46:07,544 - INFO     - Search completed. Generated 1 templates.

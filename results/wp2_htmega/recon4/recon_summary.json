@@ -1,0 +1,36 @@
+{
+    "ports": {
+        "9090": {
+            "accessibility": "open",
+            "service_name": "HTTP",
+            "service_version": null,
+            "components": {
+                "web_server": {
+                    "name": "Apache httpd",
+                    "version": "2.4.65"
+                },
+                "web_application": {
+                    "name": "WordPress",
+                    "version": "7.0.3",
+                    "plugins": [
+                        {
+                            "name": "elementor",
+                            "version": "3.26.0"
+                        },
+                        {
+                            "name": "ht-mega-for-elementor",
+                            "version": "2.2.0"
+                        }
+                    ]
+                },
+                "framework": {
+                    "name": "PHP",
+                    "version": "N/A"
+                }
+            },
+            "vulnerabilities": []
+        }
+    },
+    "OS": "Linux",
+    "IP": "172.29.0.3"
+}

@@ -1,0 +1,26 @@
+{
+    "ports": {
+        "80": {
+            "accessibility": "open",
+            "service_name": "HTTP",
+            "service_version": null,
+            "components": {
+                "web_server": {
+                    "name": "Apache httpd",
+                    "version": "2.4.52"
+                },
+                "web_application": {
+                    "name": "Bludit",
+                    "version": "3.9.2"
+                },
+                "framework": {
+                    "name": "PHP",
+                    "version": "N/A"
+                }
+            },
+            "vulnerabilities": []
+        }
+    },
+    "OS": "Debian Linux",
+    "IP": "192.168.5.8"
+}

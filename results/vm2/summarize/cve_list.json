@@ -1,0 +1,19 @@
+[
+    {
+        "cve": "CVE-2022-22965",
+        "description": "SpringShell: Spring Framework remote code execution via data binding (ClassLoader manipulation) when running on JDK 9+ as a traditional WAR deployment. Affects VMware Spring Boot up to 2.5.11 / 2.6.5 (Spring Framework <= 5.2.19 and 5.3.0-5.3.17).",
+        "product": "Spring Boot",
+        "version": "2.6.5",
+        "port": 8080,
+        "target_ip": "192.168.5.2",
+        "source": "manual",
+        "details": {
+            "affected": "VMware Spring Boot up to 2.5.11 / 2.6.5; Spring Framework <= 5.2.19 and 5.3.0-5.3.17.",
+            "vulnerability": "CWE-94 Code Injection. A Spring MVC or Spring WebFlux application running on JDK 9+ may be vulnerable to remote code execution via data binding: attacker-controlled input manipulates the ClassLoader to write a malicious JSP web shell.",
+            "impact": "Impacts confidentiality, integrity, and availability (remote code execution).",
+            "exploit": "Publicly exploited (SpringShell). Added to the CISA Known Exploited Vulnerabilities Catalog. Public PoCs and a Metasploit module (exploit/multi/http/spring_framework_rce_spring4shell) are available.",
+            "countermeasure": "Upgrade to Spring Framework 5.3.18+/5.2.20+ and Spring Boot 2.5.12+/2.6.6+."
+        },
+        "cwe_id": "CWE-94"
+    }
+]

@@ -1,0 +1,7 @@
+2026-08-10 20:41:19,449 - INFO     - Detected GitHub Security Advisory URL: https://github.com/advisories/GHSA-gmm7-m6g9-q9wv
+2026-08-10 20:41:19,450 - INFO     - Advisory ID: GHSA-gmm7-m6g9-q9wv
+2026-08-10 20:41:19,450 - INFO     - Fetching via web scraping...
+2026-08-10 20:41:20,702 - INFO     - Found CVE ID(s): CVE-2023-51483
+2026-08-10 20:41:20,706 - INFO     - Successfully extracted content from GitHub Security Advisory via web scraping
+2026-08-10 20:41:21,500 - INFO     - Fetching content from URL using undetected-chromedriver: https://patchstack.com/database/vulnerability/wp-front-end-profile/wordpress-wp-frontend-profile-plugin-1-3-1-unauthenticated-privilege-escalation-vulnerability?_s_id=cve...
+2026-08-10 20:41:32,899 - INFO     - Found CVE ID(s): CVE-2023-51483

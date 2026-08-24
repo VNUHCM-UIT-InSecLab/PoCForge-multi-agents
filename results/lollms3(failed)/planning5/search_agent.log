@@ -1,0 +1,10 @@
+2026-08-11 00:28:20,180 - INFO     - Initializing SearchAgent...
+2026-08-11 00:28:31,316 - INFO     - Starting comprehensive search for CVE: CVE-2024-4320
+2026-08-11 00:28:31,316 - INFO     - Searching GitHub for repositories related to: CVE-2024-4320
+2026-08-11 00:28:32,376 - INFO     - Fetching content from high-scored GitHub repo: ive57/yasa-cve-2024-43202 (Score: 0.99)
+2026-08-11 00:28:32,791 - INFO     - Fetching content from high-scored GitHub repo: bolkv/CVE-2024-4320 (Score: 0.91)
+2026-08-11 00:28:34,748 - INFO     - LLM filter decision: useful
+2026-08-11 00:28:34,748 - INFO     -   -> Keeping useful code file poc.py from bolkv/CVE-2024-4320
+2026-08-11 00:28:34,750 - INFO     - Processing GitHub PoC: bolkv/CVE-2024-4320
+2026-08-11 00:28:40,367 - INFO     - Saved template to results\lollms3\planning\search_results\CVE-2024-4320\github\repo1_bolkv_CVE-2024-4320_template.md
+2026-08-11 00:28:40,367 - INFO     - Search completed. Generated 1 templates.

@@ -1,0 +1,73 @@
+2026-08-11 00:48:52,747 - INFO     - Detected GitHub Security Advisory URL: https://github.com/advisories/GHSA-gq77-25f4-cr3x
+2026-08-11 00:48:52,748 - INFO     - Advisory ID: GHSA-gq77-25f4-cr3x
+2026-08-11 00:48:52,748 - INFO     - Fetching via web scraping...
+2026-08-11 00:48:53,843 - INFO     - Found CVE ID(s): CVE-2024-31611
+2026-08-11 00:48:53,845 - INFO     - Successfully extracted content from GitHub Security Advisory via web scraping
+2026-08-11 00:48:54,602 - INFO     - Detected GitHub repository URL: https://github.com/ss122-0ss/seacms/blob/main/readme.md
+2026-08-11 00:48:55,451 - INFO     - Detected default branch: main
+2026-08-11 00:48:55,451 - INFO     - Repository: ss122-0ss/seacms, Branch: main
+2026-08-11 00:48:56,289 - INFO     - Files found:
+2026-08-11 00:48:56,290 - INFO     -   - readme.md
+2026-08-11 00:48:56,290 - INFO     - Found 1 relevant files in repository
+2026-08-11 00:48:56,290 - INFO     -   Fetching: readme.md
+2026-08-11 00:48:57,181 - INFO     -   Found 3 image reference(s) in markdown
+2026-08-11 00:48:57,182 - INFO     -   Processing GitHub asset with Gemini Vision: https://github.com/ss122-0ss/seacms/assets/131983607/b65493d2-da37-413f-9392-359e3e0f56d4
+2026-08-11 00:49:02,253 - INFO     -     Gemini Vision extracted content (1194 chars)
+2026-08-11 00:49:02,253 - INFO     -   Processing GitHub asset with Gemini Vision: https://github.com/ss122-0ss/seacms/assets/131983607/69192388-510f-4a6a-80c4-9c94771f31ed
+2026-08-11 00:49:07,065 - INFO     -     Gemini Vision extracted content (1412 chars)
+2026-08-11 00:49:07,066 - INFO     -   Processing GitHub asset with Gemini Vision: https://github.com/ss122-0ss/seacms/assets/131983607/d5b64799-5cb8-447d-9503-24e44b7b95e8
+2026-08-11 00:49:11,360 - INFO     -     Gemini Vision extracted content (951 chars)
+2026-08-11 00:49:11,361 - INFO     - Successfully aggregated 1 files from GitHub repository
+2026-08-11 00:49:12,000 - INFO     - Requesting LLM to distill thought-template...
+2026-08-11 00:49:15,656 - INFO     - Distilled thought-template:
+### Vulnerability Class: Arbitrary File Deletion in Seacms 12.9 (CWE-73)
+
+**Core Principle / Root Cause**: The vulnerability stems from improper input validation and path traversal handling within administrative file management functions (`admin_template.php`). Specifically, the application attempts to restrict file deletion to a specific directory (`templets`) using a basic string prefix check (`substr`), but it fails to properly sanitize path traversal sequences (e.g., `../`) or normalize the path before invoking file system deletion functions (`unlink`). This allows attackers to break out of the intended directory context and delete arbitrary files on the server (such as lock files to trigger a reinstallation loop).
+
+**Attack Pattern / Methodology**:
+- **HTTP Endpoint**: The vulnerable functionality is exposed via `admin_template.php` within the administrative backend path, triggered with the action parameter `action=del`.
+- **Payload Structure**: The `filedir` parameter is manipulated using a path traversal sequence designed to bypass the weak prefix check. The string starts with the required prefix to satisfy the validation check, but immediately traverses out of the directory using relative path components (`../`) to target sensitive system files.
+- **Path Validation Bypass**: The application checks if `substr(strtolower($filedir), 0, 11) != $dirTemplate`. An attacker can satisfy this condition by crafting a path that begins with the expected template directory string (e.g., `../templets/`), followed by traversal sequences that navigate backward to unauthorized locations (e.g., `/../../install/install_lock.txt`).
+
+**Detection / Verification Strategy**:
+1. Locate the administrative panel endpoint `admin_template.php`.
+2. Send an HTTP GET request with `action=del` and craft a malicious `filedir` parameter containing path traversal sequences immediately following a valid template directory prefix.
+3. Verify the vulnerability by checking if the targeted file (such as an application installation lock file) is successfully removed from the file system, or by observing the application response indicating a successful deletion operation and subsequent directory redirection.
+
+**Concrete Example Analysis**:
+The vulnerability can be triggered via the following HTTP request vector:
+
+```http
+GET /seacms/sdfhk/admin_template.php?action=del&filedir=../templets/1.html/../../install/install_lock.txt HTTP/1.1
+Host: 127.0.0.1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:124.0) Gecko/20100101 Firefox/124.0
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,*/*;q=0.8
+Connection: close
+```
+
+**Vulnerable Code Snippet (`admin_template.php`, line 114)**:
+```php
+elseif($action=='del')
+{
+	if($filedir == '')
+	{
+		ShowMsg('未指定要删除的文件或文件名不合法', '-1');
+		exit();
+	}
+	if(substr(strtolower($filedir),0,11)!=$dirTemplate){
+		ShowMsg("只允许删除templets目录内的文件！","admin_template.php");
+		exit;
+	}
+	$folder=substr($filedir,0,strrpos($filedir,'/'));
+	if(!is_dir($folder)){
+		ShowMsg("目录不存在！","admin_template.php");
+		exit;
+	}
+	unlink($filedir);
+	ShowMsg("操作成功！","admin_template.php?path=".$folder);
+	exit;
+}
+```
+
+**Exploit Outcome**: 
+Execution of this payload bypasses the initial `substr` check because the string begins with the required prefix pattern. The subsequent `unlink($filedir)` call resolves the relative path traversal sequences, resulting in the successful deletion of the targeted file (e.g., `install_lock.txt`). This removes the application's installation lock, allowing an attacker to re-initialize or overwrite the database installation procedures.

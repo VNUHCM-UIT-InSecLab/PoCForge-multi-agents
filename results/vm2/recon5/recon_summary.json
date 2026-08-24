@@ -1,0 +1,26 @@
+{
+    "ports": {
+        "8080": {
+            "accessibility": "open",
+            "service_name": "HTTP",
+            "service_version": null,
+            "components": {
+                "web_server": {
+                    "name": "Apache Tomcat",
+                    "version": "8.5.77"
+                },
+                "web_application": {
+                    "name": "Custom Java Application",
+                    "version": "N/A"
+                },
+                "framework": {
+                    "name": "Spring",
+                    "version": "5.3.17"
+                }
+            },
+            "vulnerabilities": []
+        }
+    },
+    "OS": "Linux",
+    "IP": "192.168.5.2"
+}

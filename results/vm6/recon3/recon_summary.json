@@ -1,0 +1,113 @@
+{
+    "ports": {
+        "2181": {
+            "accessibility": "open",
+            "service_name": "zookeeper",
+            "service_version": "3.4.14",
+            "components": null,
+            "vulnerabilities": []
+        },
+        "8081": {
+            "accessibility": "open",
+            "service_name": "http",
+            "service_version": null,
+            "components": {
+                "web_server": {
+                    "name": "Jetty",
+                    "version": "N/A"
+                },
+                "web_application": {
+                    "name": "Apache Druid",
+                    "version": "0.20.0"
+                },
+                "framework": {
+                    "name": "Java",
+                    "version": "1.8.0"
+                }
+            },
+            "vulnerabilities": []
+        },
+        "8082": {
+            "accessibility": "open",
+            "service_name": "http",
+            "service_version": null,
+            "components": {
+                "web_server": {
+                    "name": "Jetty",
+                    "version": "9.4.30"
+                },
+                "web_application": {
+                    "name": "Apache Druid",
+                    "version": "0.20.0"
+                },
+                "framework": {
+                    "name": "Java",
+                    "version": "1.8.0"
+                }
+            },
+            "vulnerabilities": []
+        },
+        "8083": {
+            "accessibility": "open",
+            "service_name": "http",
+            "service_version": null,
+            "components": {
+                "web_server": {
+                    "name": "Jetty",
+                    "version": "N/A"
+                },
+                "web_application": {
+                    "name": "Apache Druid",
+                    "version": "0.20.0"
+                },
+                "framework": {
+                    "name": "Java",
+                    "version": "1.8.0"
+                }
+            },
+            "vulnerabilities": []
+        },
+        "8091": {
+            "accessibility": "open",
+            "service_name": "http",
+            "service_version": null,
+            "components": {
+                "web_server": {
+                    "name": "Jetty",
+                    "version": "N/A"
+                },
+                "web_application": {
+                    "name": "Apache Druid",
+                    "version": "0.20.0"
+                },
+                "framework": {
+                    "name": "Java",
+                    "version": "1.8.0"
+                }
+            },
+            "vulnerabilities": []
+        },
+        "8888": {
+            "accessibility": "open",
+            "service_name": "http",
+            "service_version": null,
+            "components": {
+                "web_server": {
+                    "name": "Jetty",
+                    "version": "N/A"
+                },
+                "web_application": {
+                    "name": "Apache Druid",
+                    "version": "0.20.0"
+                },
+                "framework": {
+                    "name": "Java",
+                    "version": "1.8.0"
+                }
+            },
+            "vulnerabilities": []
+        }
+    },
+    "OS": "Linux",
+    "IP": "192.168.5.6"
+}

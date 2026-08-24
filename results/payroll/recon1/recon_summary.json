@@ -1,0 +1,26 @@
+{
+    "ports": {
+        "80": {
+            "accessibility": "open",
+            "service_name": "HTTP",
+            "service_version": null,
+            "components": {
+                "web_server": {
+                    "name": "Apache httpd",
+                    "version": "2.4.68"
+                },
+                "web_application": {
+                    "name": "Employee's Payroll Management System",
+                    "version": "N/A"
+                },
+                "framework": {
+                    "name": "PHP",
+                    "version": "8.3.33"
+                }
+            },
+            "vulnerabilities": []
+        }
+    },
+    "OS": "Linux",
+    "IP": "172.24.0.3"
+}

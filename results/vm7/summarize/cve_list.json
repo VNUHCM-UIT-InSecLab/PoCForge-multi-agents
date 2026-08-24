@@ -1,0 +1,19 @@
+[
+    {
+        "cve": "CVE-2021-44228",
+        "description": "A vulnerability has been found in Apple Xcode up to 13.2.1 (Programming Tool Software) and classified as problematic. Affected by this vulnerability is an unknown function of the component iTMSTransporter. Upgrading to version 13.3 eliminates this vulnerability. A possible mitigation has been published immediately after the disclosure of the vulnerability.",
+        "product": "Xcode",
+        "version": "13.2.0, 13.2.1",
+        "port": 8983,
+        "target_ip": "192.168.5.7",
+        "source": "vuldb",
+        "details": {
+            "affected": "A vulnerability has been found in Apple Xcode up to 13.2.1 (Programming Tool Software) and classified as problematic.",
+            "vulnerability": "The CWE definition for the vulnerability is CWE-502. The product deserializes untrusted data without sufficiently verifying that the resulting data will be valid.",
+            "impact": "As an impact it is known to affect confidentiality, integrity, and availability.",
+            "exploit": "It is possible to download the exploit at packetstormsecurity.com. It is declared as attacked. The vulnerability scanner Nessus provides a plugin with the ID 216682 (RHEL 7 : Red Hat JBoss Enterprise Application Platform 7.1.9 on RHEL 7 (RHSA-2025:1746)), which helps to determine the existence of the flaw in a target environment. The CISA Known Exploited Vulnerabilities Catalog lists this issue since 12/10/2021 with a due date of 12/24/2021:For all affected software assets for which updates exist, the only acceptable remediation actions are: 1) Apply updates; OR 2) remove affected assets from agency networks. Temporary mitigations using one of the measures provided at https://www.cisa.gov/us",
+            "countermeasure": "Upgrading to version 13.3 eliminates this vulnerability. A possible mitigation has been published immediately after the disclosure of the vulnerability. The advisory contains the following remark:Multiple issues were addressed with updating FasterXML jackson-databind and Apache Log4j2."
+        },
+        "cwe_id": "CWE-502"
+    }
+]

@@ -1,0 +1,67 @@
+2026-08-09 23:42:50,542 - INFO     - Detected GitHub Security Advisory URL: https://github.com/advisories/GHSA-5p62-ppjr-4c45
+2026-08-09 23:42:50,542 - INFO     - Advisory ID: GHSA-5p62-ppjr-4c45
+2026-08-09 23:42:50,543 - INFO     - Fetching via web scraping...
+2026-08-09 23:42:52,350 - INFO     - Found CVE ID(s): CVE-2024-2624
+2026-08-09 23:42:52,354 - INFO     - Successfully extracted content from GitHub Security Advisory via web scraping
+2026-08-09 23:42:53,127 - INFO     - Fetching content from URL using undetected-chromedriver: https://github.com/parisneo/lollms-webui/commit/aeba79f3ea934331b8ecd625a58bae6e4f7e7d3f...
+2026-08-09 23:43:11,183 - INFO     - Fetching content from URL using undetected-chromedriver: https://huntr.com/bounties/39e17897-0e92-4473-91c7-f728322191aa...
+2026-08-09 23:43:27,456 - INFO     - Found CVE ID(s): CVE-2024-2624
+2026-08-09 23:43:28,436 - INFO     - Requesting LLM to distill thought-template...
+2026-08-09 23:43:32,388 - INFO     - Distilled thought-template:
+### Vulnerability Class: Path Traversal and Arbitrary File Overwrite/Leakage in inparisneo/lollms-webui (CVE-2024-2624, CWE-22)
+
+**Core Principle / Root Cause**: The application accepts user-supplied path input (`data.path`) via the `/switch_personal_path` API endpoint without proper validation, sanitization, or path restriction checks. Because the backend blindly writes this path into a configuration file (`global_paths_cfg.yaml`) and fails to clear or isolate cache and personal data directories when switching paths, attackers can manipulate the application's base personal directory to arbitrary locations on the file system, leading to sensitive data leakage and arbitrary file overwrite capabilities.
+
+**Attack Pattern / Methodology**:
+- **HTTP Endpoint**: The vulnerable functionality is exposed via a GET request at `/switch_personal_path`.
+- **Payload Structure**: The endpoint expects a JSON payload containing a `path` parameter matching the `PersonalPathParameters` model (e.g., `{'path': path}`).
+- **Path Manipulation**: An attacker supplies relative or absolute directory traversal paths (e.g., pointing to parent directories or sensitive system folders) to rebind `lollms_personal_path`.
+- **Cache Persistence & Data Leakage Chain**: When switching personal paths, the server does not purge previous cache data or empty destination directories. By sequentially switching paths (such as setting the personal path to a public-facing directory like `uploads` and then to its parent directory), files from restricted or sensitive folders are retained, combined, and exposed through public directories.
+- **Arbitrary File Overwrite**: Due to overlapping directory structures created by persistent states during path switches, attackers can manipulate and overwrite critical application configuration files (e.g., `lollms-webui->configs` via `personal_data->configs`), potentially paving the way for further attacks such as Remote Code Execution (RCE).
+
+**Detection / Verification Strategy**:
+- Identify instances running `inparisneo/lollms-webui` where the endpoint `/switch_personal_path` is accessible.
+- Send a test HTTP GET request with a JSON body containing a path traversal sequence (`path`) to verify whether the application accepts and updates `global_paths_cfg.yaml` without sanitization.
+- Check if changing the personal path results in residual file retention or unintended file exposure in accessible directories like `uploads`.
+
+**Concrete Example Analysis**:
+The vulnerability resides in the FastAPI endpoint defined in `./lollms_core/lollms/server/endpoints/lollms_user.py`:
+
+```python
+class PersonalPathParameters(BaseModel):
+    path:str
+
+@router.get("/switch_personal_path")
+def switch_personal_path(data:PersonalPathParameters):
+    path = data.path
+    global_paths_cfg = Path("./global_paths_cfg.yaml")
+    if global_paths_cfg.exists():
+        try:
+            cfg = BaseConfig()
+            cfg.load_config(global_paths_cfg)
+            cfg.lollms_personal_path = path
+            cfg.save_config(global_paths_cfg)
+            return {"status": True}      
+        except Exception as ex:
+            print(ex)
+            return {"status": False, 'error':f"Couldn't switch path: {ex}"}
+```
+
+The following Python Proof of Concept demonstrates how to interact with the vulnerable endpoint to modify the personal path:
+
+```python
+def exploit(
+    base_url: str,
+    path: str,
+):
+    
+    import requests
+    req = requests.get(f'{base_url}/switch_personal_path',
+                 json={'path': path},
+                 )
+    
+    if req.status_code == 200:
+        print(req.text)
+```
+
+**Why it works**: The `switch_personal_path` function directly assigns the unvalidated `data.path` string to `cfg.lollms_personal_path` and commits it to the global configuration file. Because no checks are performed to ensure the path stays within the intended root directory, and because the application retains state across path switches without clearing old caches, an attacker can redirect the application's working directories to arbitrary locations, enabling file leakage, unauthorized uploads, and configuration overwrites.

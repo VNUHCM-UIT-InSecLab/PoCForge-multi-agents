@@ -1,0 +1,16 @@
+2026-08-10 18:30:40,733 - INFO     - Initializing SearchAgent...
+2026-08-10 18:30:52,833 - INFO     - Starting comprehensive search for CVE: CVE-2024-4701
+2026-08-10 18:30:52,833 - INFO     - Searching GitHub for repositories related to: CVE-2024-4701
+2026-08-10 18:30:53,986 - INFO     - Fetching content from high-scored GitHub repo: JoeBeeton/CVE-2024-4701-POC (Score: 2.69)
+2026-08-10 18:30:56,215 - INFO     - LLM filter decision: useful
+2026-08-10 18:30:56,215 - INFO     -   -> Keeping useful code file README.md from JoeBeeton/CVE-2024-4701-POC
+2026-08-10 18:30:56,215 - INFO     - Fetching content from high-scored GitHub repo: JinhyukKo/CVE-2024-4701-POC (Score: 1.96)
+2026-08-10 18:30:58,094 - INFO     - LLM filter decision: useful
+2026-08-10 18:30:58,099 - INFO     -   -> Keeping useful code file README.md from JinhyukKo/CVE-2024-4701-POC
+2026-08-10 18:30:59,609 - INFO     - LLM filter decision: useful
+2026-08-10 18:30:59,610 - INFO     -   -> Keeping useful code file ex.py from JinhyukKo/CVE-2024-4701-POC
+2026-08-10 18:30:59,610 - INFO     - Processing GitHub PoC: JoeBeeton/CVE-2024-4701-POC
+2026-08-10 18:31:02,090 - INFO     - Saved template to results\genie\planning\search_results\CVE-2024-4701\github\repo1_JoeBeeton_CVE-2024-4701-POC_template.md
+2026-08-10 18:31:02,090 - INFO     - Processing GitHub PoC: JinhyukKo/CVE-2024-4701-POC
+2026-08-10 18:31:06,705 - INFO     - Saved template to results\genie\planning\search_results\CVE-2024-4701\github\repo2_JinhyukKo_CVE-2024-4701-POC_template.md
+2026-08-10 18:31:06,705 - INFO     - Search completed. Generated 2 templates.

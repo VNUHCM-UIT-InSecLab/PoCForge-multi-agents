@@ -1,0 +1,14 @@
+2026-08-10 23:33:07,721 - INFO     - Initializing SearchAgent...
+2026-08-10 23:33:18,001 - INFO     - Starting comprehensive search for CVE: CVE-2024-5084
+2026-08-10 23:33:18,001 - INFO     - Searching GitHub for repositories related to: CVE-2024-5084
+2026-08-10 23:33:19,295 - INFO     - Fetching content from high-scored GitHub repo: peiqiF4ck/WebFrameworkTools-5.5-enhance (Score: 20.85)
+2026-08-10 23:33:21,706 - INFO     - LLM filter decision: useless
+2026-08-10 23:33:21,706 - INFO     -   -> README.md judged NOT useful, skipping.
+2026-08-10 23:33:21,706 - INFO     - Fetching content from high-scored GitHub repo: RedTeamBlueTeam/CVE-2024-5084-Red-Team (Score: 1.99)
+2026-08-10 23:33:23,210 - INFO     - LLM filter decision: useful
+2026-08-10 23:33:23,211 - INFO     -   -> Keeping useful code file README.md from RedTeamBlueTeam/CVE-2024-5084-Red-Team
+2026-08-10 23:33:24,463 - INFO     - LLM filter decision: useful
+2026-08-10 23:33:24,463 - INFO     -   -> Keeping useful code file exploit.py from RedTeamBlueTeam/CVE-2024-5084-Red-Team
+2026-08-10 23:33:24,465 - INFO     - Processing GitHub PoC: RedTeamBlueTeam/CVE-2024-5084-Red-Team
+2026-08-10 23:33:30,999 - INFO     - Saved template to results\wp10_hash-form\planning\search_results\CVE-2024-5084\github\repo1_RedTeamBlueTeam_CVE-2024-5084-Red-Team_template.md
+2026-08-10 23:33:31,000 - INFO     - Search completed. Generated 1 templates.

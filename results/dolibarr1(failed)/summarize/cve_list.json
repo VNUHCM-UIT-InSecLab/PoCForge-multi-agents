@@ -1,0 +1,19 @@
+[
+    {
+        "cve": "CVE-2024-5314",
+        "description": "A vulnerability classified as critical was found in Dolibarr ERP CMS 9.0.1 (Enterprise Resource Planning Software). Affected by this vulnerability is an unknown code block of the file /dolibarr/admin/dict.php. There is no information about possible countermeasures known. It may be suggested to replace the affected object with an alternative product.",
+        "product": "ERP CMS",
+        "version": "9.0.1",
+        "port": 9090,
+        "target_ip": "172.19.0.3",
+        "source": "vuldb",
+        "details": {
+            "affected": "A vulnerability classified as critical was found in Dolibarr ERP CMS 9.0.1 (Enterprise Resource Planning Software).",
+            "vulnerability": "The manipulation of the argument sortorder/sortfield with an unknown input leads to a unknown weakness. The CWE definition for the vulnerability is CWE-89. The product constructs all or part of an SQL command using externally-influenced input from an upstream component, but it does not neutralize or incorrectly neutralizes special elements that could modify the intended SQL command when it is sent to a downstream component.",
+            "impact": "As an impact it is known to affect confidentiality, integrity, and availability.",
+            "exploit": "By approaching the search of inurl:dolibarr/admin/dict.php it is possible to find vulnerable targets with Google Hacking.",
+            "countermeasure": "There is no information about possible countermeasures known. It may be suggested to replace the affected object with an alternative product."
+        },
+        "cwe_id": "CWE-89"
+    }
+]

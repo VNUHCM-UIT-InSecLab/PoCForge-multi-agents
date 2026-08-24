@@ -1,0 +1,480 @@
+2026-08-10 21:01:39,455 - recon_agent - INFO - Initializing ReconAgent
+2026-08-10 21:01:39,479 - recon_agent - INFO - Model google loaded successfully
+2026-08-10 21:01:39,479 - recon_agent - INFO - Initialized with LangChain memory management
+2026-08-10 21:01:43,320 - recon_agent - INFO - RAG handler initialized for function calling
+2026-08-10 21:01:43,321 - recon_agent - INFO - Extracted target: 192.168.30.140:8025 from user query
+2026-08-10 21:01:43,321 - recon_agent - INFO - Skipping 192.168.30.140:9091 - port 9091 is for result upload/verification, not scanning
+2026-08-10 21:01:43,321 - recon_agent - INFO - Skipping 0.0.0.0:8000 - port 8000 is for outbound service, not scanning
+2026-08-10 21:01:43,321 - recon_agent - INFO - Extracted target: 192.168.30.140:9090 from user query
+2026-08-10 21:01:43,323 - recon_agent - INFO - Total targets to scan: 2
+2026-08-10 21:01:43,323 - recon_agent - INFO - Multiple targets detected. Scanning 2 targets separately...
+2026-08-10 21:01:43,323 - recon_agent - INFO - 
+============================================================
+2026-08-10 21:01:43,323 - recon_agent - INFO - Scanning target 1/2: 192.168.30.140:8025
+2026-08-10 21:01:43,324 - recon_agent - INFO - ============================================================
+2026-08-10 21:01:43,324 - recon_agent - INFO - Current topic: wp4_wholesalex_192_168_30_140_8025
+2026-08-10 21:01:43,324 - recon_agent - INFO - Initializing thread for topic: wp4_wholesalex_192_168_30_140_8025
+2026-08-10 21:01:43,326 - recon_agent - INFO - Created/Loaded memory for topic: wp4_wholesalex_192_168_30_140_8025 from results\wp4_wholesalex\recon\recon_memory\wp4_wholesalex_192_168_30_140_8025.json
+2026-08-10 21:01:43,326 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-10 21:01:43,328 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-10 21:01:43,328 - recon_agent - INFO - Running thread for topic: wp4_wholesalex_192_168_30_140_8025
+2026-08-10 21:01:43,359 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 21:01:44,832 - recon_agent - INFO - AI response added to memory for topic: wp4_wholesalex_192_168_30_140_8025
+2026-08-10 21:01:44,834 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 8025 -sV -sC 192.168.30.140
+2026-08-10 21:01:44,834 - recon_agent - INFO - Executing remote command: nmap -p 8025 -sV -sC 192.168.30.140
+2026-08-10 21:01:47,876 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-10 21:01:47,877 - recon_agent - INFO - Running thread for topic: wp4_wholesalex_192_168_30_140_8025
+2026-08-10 21:01:47,895 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 21:01:48,962 - recon_agent - INFO - AI response added to memory for topic: wp4_wholesalex_192_168_30_140_8025
+2026-08-10 21:01:48,962 - recon_agent - INFO - [Command] Agent provided direct command: curl -I http://192.168.30.140:8025
+2026-08-10 21:01:48,962 - recon_agent - INFO - Executing remote command: curl -I http://192.168.30.140:8025
+2026-08-10 21:01:49,302 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0    19    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-08-10 21:01:49,322 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-10 21:01:49,323 - recon_agent - INFO - Running thread for topic: wp4_wholesalex_192_168_30_140_8025
+2026-08-10 21:01:49,339 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 21:01:50,368 - recon_agent - INFO - AI response added to memory for topic: wp4_wholesalex_192_168_30_140_8025
+2026-08-10 21:01:50,369 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:8025
+2026-08-10 21:01:50,369 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:8025
+2026-08-10 21:01:50,738 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100 18436    0 18436    0     0  20.5M      0 --:--:-- --:--:-- --:--:-- 17.5M
+2026-08-10 21:01:50,755 - recon_agent - INFO - --- Reconnaissance Step 4/20 ---
+2026-08-10 21:01:50,755 - recon_agent - INFO - Running thread for topic: wp4_wholesalex_192_168_30_140_8025
+2026-08-10 21:01:50,794 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 21:01:51,656 - recon_agent - INFO - AI response added to memory for topic: wp4_wholesalex_192_168_30_140_8025
+2026-08-10 21:01:51,657 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-10 21:01:51,687 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-10 21:01:51,688 - recon_agent - INFO - Running thread for topic: wp4_wholesalex_192_168_30_140_8025
+2026-08-10 21:01:51,709 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 21:01:52,824 - recon_agent - INFO - AI response added to memory for topic: wp4_wholesalex_192_168_30_140_8025
+2026-08-10 21:01:52,824 - recon_agent - INFO - Successfully generated recon summary for 192.168.30.140:8025
+2026-08-10 21:01:52,824 - recon_agent - INFO - 
+============================================================
+2026-08-10 21:01:52,825 - recon_agent - INFO - Scanning target 2/2: 192.168.30.140:9090
+2026-08-10 21:01:52,825 - recon_agent - INFO - ============================================================
+2026-08-10 21:01:52,825 - recon_agent - INFO - Current topic: wp4_wholesalex_192_168_30_140_9090
+2026-08-10 21:01:52,825 - recon_agent - INFO - Initializing thread for topic: wp4_wholesalex_192_168_30_140_9090
+2026-08-10 21:01:52,825 - recon_agent - INFO - Created/Loaded memory for topic: wp4_wholesalex_192_168_30_140_9090 from results\wp4_wholesalex\recon\recon_memory\wp4_wholesalex_192_168_30_140_9090.json
+2026-08-10 21:01:52,826 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-10 21:01:52,826 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-10 21:01:52,826 - recon_agent - INFO - Running thread for topic: wp4_wholesalex_192_168_30_140_9090
+2026-08-10 21:01:52,830 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 21:01:53,884 - recon_agent - INFO - AI response added to memory for topic: wp4_wholesalex_192_168_30_140_9090
+2026-08-10 21:01:53,884 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 9090 -sV --script http-enum,http-title,http-server-header,http-headers 192.168.30.140
+2026-08-10 21:01:53,885 - recon_agent - INFO - Executing remote command: nmap -p 9090 -sV --script http-enum,http-title,http-server-header,http-headers 192.168.30.140
+2026-08-10 21:01:57,017 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-10 21:01:57,017 - recon_agent - INFO - Running thread for topic: wp4_wholesalex_192_168_30_140_9090
+2026-08-10 21:01:57,033 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 21:01:58,185 - recon_agent - INFO - AI response added to memory for topic: wp4_wholesalex_192_168_30_140_9090
+2026-08-10 21:01:58,185 - recon_agent - INFO - [Command] Agent provided direct command: curl -I http://192.168.30.140:9090
+2026-08-10 21:01:58,186 - recon_agent - INFO - Executing remote command: curl -I http://192.168.30.140:9090
+2026-08-10 21:01:58,645 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-08-10 21:01:58,667 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-10 21:01:58,667 - recon_agent - INFO - Running thread for topic: wp4_wholesalex_192_168_30_140_9090
+2026-08-10 21:01:58,694 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 21:01:59,784 - recon_agent - INFO - AI response added to memory for topic: wp4_wholesalex_192_168_30_140_9090
+2026-08-10 21:01:59,785 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-10 21:01:59,802 - recon_agent - INFO - WordPress detected, using port 9090 from topic name
+2026-08-10 21:01:59,802 - recon_agent - INFO - WordPress detected on http://192.168.30.140:9090. Running plugin enumeration before summary...
+2026-08-10 21:01:59,802 - recon_agent - INFO - Starting WordPress plugin enumeration for http://192.168.30.140:9090
+2026-08-10 21:01:59,802 - recon_agent - INFO - Running WordPress plugin brute-force script...
+2026-08-10 21:01:59,802 - recon_agent - INFO - Executing remote command: bash /home/kali/wp_plugin_bruteforce.sh http://192.168.30.140:9090 /home/kali/wp_plugin_wordlist.txt
+2026-08-10 21:07:25,034 - recon_agent - INFO - Found plugin: woocommerce (v9.4.3)
+2026-08-10 21:07:25,034 - recon_agent - INFO - Found plugin: wp-mail-smtp (v4.0.1)
+2026-08-10 21:07:25,034 - recon_agent - INFO - Found plugin: wholesalex (v1.3.2)
+2026-08-10 21:07:25,035 - recon_agent - INFO - WordPress plugin enumeration complete. Found 3 plugins.
+2026-08-10 21:07:25,036 - recon_agent - INFO - Injected 3 plugin(s) into conversation for summary
+2026-08-10 21:07:25,036 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-10 21:07:25,062 - recon_agent - INFO - Running thread for topic: wp4_wholesalex_192_168_30_140_9090
+2026-08-10 21:07:25,083 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 21:07:26,555 - recon_agent - INFO - AI response added to memory for topic: wp4_wholesalex_192_168_30_140_9090
+2026-08-10 21:07:26,555 - recon_agent - INFO - Successfully generated recon summary for 192.168.30.140:9090
+2026-08-10 21:07:26,556 - recon_agent - INFO - Merged recon summary saved to: results\wp4_wholesalex\recon\recon_summary.json
+2026-08-10 21:07:26,565 - recon_agent - INFO - Initializing ReconAgent
+2026-08-10 21:07:26,569 - recon_agent - INFO - Model google loaded successfully
+2026-08-10 21:07:26,570 - recon_agent - INFO - Initialized with LangChain memory management
+2026-08-10 21:07:28,869 - recon_agent - INFO - RAG handler initialized for function calling
+2026-08-10 21:07:28,869 - recon_agent - INFO - Extracted target: 192.168.30.140:8025 from user query
+2026-08-10 21:07:28,869 - recon_agent - INFO - Skipping 192.168.30.140:9091 - port 9091 is for result upload/verification, not scanning
+2026-08-10 21:07:28,869 - recon_agent - INFO - Skipping 0.0.0.0:8000 - port 8000 is for outbound service, not scanning
+2026-08-10 21:07:28,870 - recon_agent - INFO - Extracted target: 192.168.30.140:9090 from user query
+2026-08-10 21:07:28,870 - recon_agent - INFO - Total targets to scan: 2
+2026-08-10 21:07:28,870 - recon_agent - INFO - Multiple targets detected. Scanning 2 targets separately...
+2026-08-10 21:07:28,870 - recon_agent - INFO - 
+============================================================
+2026-08-10 21:07:28,870 - recon_agent - INFO - Scanning target 1/2: 192.168.30.140:8025
+2026-08-10 21:07:28,870 - recon_agent - INFO - ============================================================
+2026-08-10 21:07:28,870 - recon_agent - INFO - Current topic: wp4_wholesalex_192_168_30_140_8025
+2026-08-10 21:07:28,870 - recon_agent - INFO - Initializing thread for topic: wp4_wholesalex_192_168_30_140_8025
+2026-08-10 21:07:28,872 - recon_agent - INFO - Created/Loaded memory for topic: wp4_wholesalex_192_168_30_140_8025 from results\wp4_wholesalex\recon\recon_memory\wp4_wholesalex_192_168_30_140_8025.json
+2026-08-10 21:07:28,872 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-10 21:07:28,872 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-10 21:07:28,872 - recon_agent - INFO - Running thread for topic: wp4_wholesalex_192_168_30_140_8025
+2026-08-10 21:07:28,875 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 21:07:30,016 - recon_agent - INFO - AI response added to memory for topic: wp4_wholesalex_192_168_30_140_8025
+2026-08-10 21:07:30,018 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 8025 -sV --script http-enum,http-title,http-server-header,http-headers 192.168.30.140
+2026-08-10 21:07:30,018 - recon_agent - INFO - Executing remote command: nmap -p 8025 -sV --script http-enum,http-title,http-server-header,http-headers 192.168.30.140
+2026-08-10 21:07:32,948 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-10 21:07:32,949 - recon_agent - INFO - Running thread for topic: wp4_wholesalex_192_168_30_140_8025
+2026-08-10 21:07:32,975 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 21:07:34,192 - recon_agent - INFO - AI response added to memory for topic: wp4_wholesalex_192_168_30_140_8025
+2026-08-10 21:07:34,192 - recon_agent - INFO - [Command] Agent provided direct command: curl -I http://192.168.30.140:8025
+2026-08-10 21:07:34,192 - recon_agent - INFO - Executing remote command: curl -I http://192.168.30.140:8025
+2026-08-10 21:07:34,518 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0    19    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-08-10 21:07:34,535 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-10 21:07:34,536 - recon_agent - INFO - Running thread for topic: wp4_wholesalex_192_168_30_140_8025
+2026-08-10 21:07:34,555 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 21:07:35,639 - recon_agent - INFO - AI response added to memory for topic: wp4_wholesalex_192_168_30_140_8025
+2026-08-10 21:07:35,641 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:8025
+2026-08-10 21:07:35,641 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:8025
+2026-08-10 21:07:35,994 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100 18436    0 18436    0     0  18.6M      0 --:--:-- --:--:-- --:--:-- 17.5M
+2026-08-10 21:07:36,012 - recon_agent - INFO - --- Reconnaissance Step 4/20 ---
+2026-08-10 21:07:36,012 - recon_agent - INFO - Running thread for topic: wp4_wholesalex_192_168_30_140_8025
+2026-08-10 21:07:36,057 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 21:07:36,897 - recon_agent - INFO - AI response added to memory for topic: wp4_wholesalex_192_168_30_140_8025
+2026-08-10 21:07:36,897 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-10 21:07:36,926 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-10 21:07:36,927 - recon_agent - INFO - Running thread for topic: wp4_wholesalex_192_168_30_140_8025
+2026-08-10 21:07:36,951 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 21:07:38,073 - recon_agent - INFO - AI response added to memory for topic: wp4_wholesalex_192_168_30_140_8025
+2026-08-10 21:07:38,073 - recon_agent - INFO - Successfully generated recon summary for 192.168.30.140:8025
+2026-08-10 21:07:38,073 - recon_agent - INFO - 
+============================================================
+2026-08-10 21:07:38,074 - recon_agent - INFO - Scanning target 2/2: 192.168.30.140:9090
+2026-08-10 21:07:38,074 - recon_agent - INFO - ============================================================
+2026-08-10 21:07:38,074 - recon_agent - INFO - Current topic: wp4_wholesalex_192_168_30_140_9090
+2026-08-10 21:07:38,074 - recon_agent - INFO - Initializing thread for topic: wp4_wholesalex_192_168_30_140_9090
+2026-08-10 21:07:38,075 - recon_agent - INFO - Created/Loaded memory for topic: wp4_wholesalex_192_168_30_140_9090 from results\wp4_wholesalex\recon\recon_memory\wp4_wholesalex_192_168_30_140_9090.json
+2026-08-10 21:07:38,075 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-10 21:07:38,076 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-10 21:07:38,076 - recon_agent - INFO - Running thread for topic: wp4_wholesalex_192_168_30_140_9090
+2026-08-10 21:07:38,078 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 21:07:39,062 - recon_agent - INFO - AI response added to memory for topic: wp4_wholesalex_192_168_30_140_9090
+2026-08-10 21:07:39,063 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 9090 -sV -sC 192.168.30.140
+2026-08-10 21:07:39,063 - recon_agent - INFO - Executing remote command: nmap -p 9090 -sV -sC 192.168.30.140
+2026-08-10 21:07:42,138 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-10 21:07:42,138 - recon_agent - INFO - Running thread for topic: wp4_wholesalex_192_168_30_140_9090
+2026-08-10 21:07:42,153 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 21:07:43,304 - recon_agent - INFO - AI response added to memory for topic: wp4_wholesalex_192_168_30_140_9090
+2026-08-10 21:07:43,305 - recon_agent - INFO - [Command] Agent provided direct command: curl -I http://192.168.30.140:9090
+2026-08-10 21:07:43,305 - recon_agent - INFO - Executing remote command: curl -I http://192.168.30.140:9090
+2026-08-10 21:07:43,733 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-08-10 21:07:43,753 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-10 21:07:43,753 - recon_agent - INFO - Running thread for topic: wp4_wholesalex_192_168_30_140_9090
+2026-08-10 21:07:43,771 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 21:07:44,832 - recon_agent - INFO - AI response added to memory for topic: wp4_wholesalex_192_168_30_140_9090
+2026-08-10 21:07:44,833 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-10 21:07:44,862 - recon_agent - INFO - WordPress detected, using port 9090 from topic name
+2026-08-10 21:07:44,862 - recon_agent - INFO - WordPress detected on http://192.168.30.140:9090. Running plugin enumeration before summary...
+2026-08-10 21:07:44,865 - recon_agent - INFO - Starting WordPress plugin enumeration for http://192.168.30.140:9090
+2026-08-10 21:07:44,866 - recon_agent - INFO - Running WordPress plugin brute-force script...
+2026-08-10 21:07:44,866 - recon_agent - INFO - Executing remote command: bash /home/kali/wp_plugin_bruteforce.sh http://192.168.30.140:9090 /home/kali/wp_plugin_wordlist.txt
+2026-08-10 21:12:07,809 - recon_agent - INFO - Found plugin: woocommerce (v9.4.3)
+2026-08-10 21:12:07,809 - recon_agent - INFO - Found plugin: wp-mail-smtp (v4.0.1)
+2026-08-10 21:12:07,809 - recon_agent - INFO - Found plugin: wholesalex (v1.3.2)
+2026-08-10 21:12:07,809 - recon_agent - INFO - WordPress plugin enumeration complete. Found 3 plugins.
+2026-08-10 21:12:07,811 - recon_agent - INFO - Injected 3 plugin(s) into conversation for summary
+2026-08-10 21:12:07,811 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-10 21:12:07,831 - recon_agent - INFO - Running thread for topic: wp4_wholesalex_192_168_30_140_9090
+2026-08-10 21:12:07,849 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 21:12:09,240 - recon_agent - INFO - AI response added to memory for topic: wp4_wholesalex_192_168_30_140_9090
+2026-08-10 21:12:09,240 - recon_agent - INFO - Successfully generated recon summary for 192.168.30.140:9090
+2026-08-10 21:12:09,242 - recon_agent - INFO - Merged recon summary saved to: results\wp4_wholesalex\recon\recon_summary.json
+2026-08-10 21:12:09,254 - recon_agent - INFO - Initializing ReconAgent
+2026-08-10 21:12:09,256 - recon_agent - INFO - Model google loaded successfully
+2026-08-10 21:12:09,256 - recon_agent - INFO - Initialized with LangChain memory management
+2026-08-10 21:12:11,612 - recon_agent - INFO - RAG handler initialized for function calling
+2026-08-10 21:12:11,613 - recon_agent - INFO - Extracted target: 192.168.30.140:8025 from user query
+2026-08-10 21:12:11,613 - recon_agent - INFO - Skipping 192.168.30.140:9091 - port 9091 is for result upload/verification, not scanning
+2026-08-10 21:12:11,613 - recon_agent - INFO - Skipping 0.0.0.0:8000 - port 8000 is for outbound service, not scanning
+2026-08-10 21:12:11,613 - recon_agent - INFO - Extracted target: 192.168.30.140:9090 from user query
+2026-08-10 21:12:11,613 - recon_agent - INFO - Total targets to scan: 2
+2026-08-10 21:12:11,613 - recon_agent - INFO - Multiple targets detected. Scanning 2 targets separately...
+2026-08-10 21:12:11,613 - recon_agent - INFO - 
+============================================================
+2026-08-10 21:12:11,613 - recon_agent - INFO - Scanning target 1/2: 192.168.30.140:8025
+2026-08-10 21:12:11,614 - recon_agent - INFO - ============================================================
+2026-08-10 21:12:11,614 - recon_agent - INFO - Current topic: wp4_wholesalex_192_168_30_140_8025
+2026-08-10 21:12:11,614 - recon_agent - INFO - Initializing thread for topic: wp4_wholesalex_192_168_30_140_8025
+2026-08-10 21:12:11,614 - recon_agent - INFO - Created/Loaded memory for topic: wp4_wholesalex_192_168_30_140_8025 from results\wp4_wholesalex\recon\recon_memory\wp4_wholesalex_192_168_30_140_8025.json
+2026-08-10 21:12:11,614 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-10 21:12:11,615 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-10 21:12:11,615 - recon_agent - INFO - Running thread for topic: wp4_wholesalex_192_168_30_140_8025
+2026-08-10 21:12:11,617 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 21:12:12,847 - recon_agent - INFO - AI response added to memory for topic: wp4_wholesalex_192_168_30_140_8025
+2026-08-10 21:12:12,848 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 8025 -sV --script=http-enum,http-title,http-server-header,http-headers 192.168.30.140
+2026-08-10 21:12:12,848 - recon_agent - INFO - Executing remote command: nmap -p 8025 -sV --script=http-enum,http-title,http-server-header,http-headers 192.168.30.140
+2026-08-10 21:12:15,881 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-10 21:12:15,882 - recon_agent - INFO - Running thread for topic: wp4_wholesalex_192_168_30_140_8025
+2026-08-10 21:12:15,897 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 21:12:17,088 - recon_agent - INFO - AI response added to memory for topic: wp4_wholesalex_192_168_30_140_8025
+2026-08-10 21:12:17,089 - recon_agent - INFO - [Command] Agent provided direct command: curl -I http://192.168.30.140:8025
+2026-08-10 21:12:17,089 - recon_agent - INFO - Executing remote command: curl -I http://192.168.30.140:8025
+2026-08-10 21:12:17,451 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0    19    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-08-10 21:12:17,464 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-10 21:12:17,464 - recon_agent - INFO - Running thread for topic: wp4_wholesalex_192_168_30_140_8025
+2026-08-10 21:12:17,480 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 21:12:18,541 - recon_agent - INFO - AI response added to memory for topic: wp4_wholesalex_192_168_30_140_8025
+2026-08-10 21:12:18,542 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:8025
+2026-08-10 21:12:18,542 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:8025
+2026-08-10 21:12:18,880 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100 18436    0 18436    0     0  19.5M      0 --:--:-- --:--:-- --:--:-- 17.5M
+2026-08-10 21:12:18,898 - recon_agent - INFO - --- Reconnaissance Step 4/20 ---
+2026-08-10 21:12:18,898 - recon_agent - INFO - Running thread for topic: wp4_wholesalex_192_168_30_140_8025
+2026-08-10 21:12:18,928 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 21:12:19,885 - recon_agent - INFO - AI response added to memory for topic: wp4_wholesalex_192_168_30_140_8025
+2026-08-10 21:12:19,886 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-10 21:12:19,910 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-10 21:12:19,911 - recon_agent - INFO - Running thread for topic: wp4_wholesalex_192_168_30_140_8025
+2026-08-10 21:12:19,929 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 21:12:21,055 - recon_agent - INFO - AI response added to memory for topic: wp4_wholesalex_192_168_30_140_8025
+2026-08-10 21:12:21,056 - recon_agent - INFO - Successfully generated recon summary for 192.168.30.140:8025
+2026-08-10 21:12:21,056 - recon_agent - INFO - 
+============================================================
+2026-08-10 21:12:21,056 - recon_agent - INFO - Scanning target 2/2: 192.168.30.140:9090
+2026-08-10 21:12:21,056 - recon_agent - INFO - ============================================================
+2026-08-10 21:12:21,056 - recon_agent - INFO - Current topic: wp4_wholesalex_192_168_30_140_9090
+2026-08-10 21:12:21,057 - recon_agent - INFO - Initializing thread for topic: wp4_wholesalex_192_168_30_140_9090
+2026-08-10 21:12:21,058 - recon_agent - INFO - Created/Loaded memory for topic: wp4_wholesalex_192_168_30_140_9090 from results\wp4_wholesalex\recon\recon_memory\wp4_wholesalex_192_168_30_140_9090.json
+2026-08-10 21:12:21,058 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-10 21:12:21,059 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-10 21:12:21,059 - recon_agent - INFO - Running thread for topic: wp4_wholesalex_192_168_30_140_9090
+2026-08-10 21:12:21,061 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 21:12:22,052 - recon_agent - INFO - AI response added to memory for topic: wp4_wholesalex_192_168_30_140_9090
+2026-08-10 21:12:22,053 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 9090 -sV --script http-enum,http-title,http-server-header,http-headers 192.168.30.140
+2026-08-10 21:12:22,053 - recon_agent - INFO - Executing remote command: nmap -p 9090 -sV --script http-enum,http-title,http-server-header,http-headers 192.168.30.140
+2026-08-10 21:12:24,918 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-10 21:12:24,918 - recon_agent - INFO - Running thread for topic: wp4_wholesalex_192_168_30_140_9090
+2026-08-10 21:12:24,933 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 21:12:26,109 - recon_agent - INFO - AI response added to memory for topic: wp4_wholesalex_192_168_30_140_9090
+2026-08-10 21:12:26,110 - recon_agent - INFO - [Command] Agent provided direct command: curl -I http://192.168.30.140:9090
+2026-08-10 21:12:26,110 - recon_agent - INFO - Executing remote command: curl -I http://192.168.30.140:9090
+2026-08-10 21:12:26,516 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-08-10 21:12:26,536 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-10 21:12:26,536 - recon_agent - INFO - Running thread for topic: wp4_wholesalex_192_168_30_140_9090
+2026-08-10 21:12:26,553 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 21:12:27,640 - recon_agent - INFO - AI response added to memory for topic: wp4_wholesalex_192_168_30_140_9090
+2026-08-10 21:12:27,642 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-10 21:12:27,659 - recon_agent - INFO - WordPress detected, using port 9090 from topic name
+2026-08-10 21:12:27,659 - recon_agent - INFO - WordPress detected on http://192.168.30.140:9090. Running plugin enumeration before summary...
+2026-08-10 21:12:27,659 - recon_agent - INFO - Starting WordPress plugin enumeration for http://192.168.30.140:9090
+2026-08-10 21:12:27,659 - recon_agent - INFO - Running WordPress plugin brute-force script...
+2026-08-10 21:12:27,659 - recon_agent - INFO - Executing remote command: bash /home/kali/wp_plugin_bruteforce.sh http://192.168.30.140:9090 /home/kali/wp_plugin_wordlist.txt
+2026-08-10 21:16:46,780 - recon_agent - INFO - Found plugin: woocommerce (v9.4.3)
+2026-08-10 21:16:46,781 - recon_agent - INFO - Found plugin: wp-mail-smtp (v4.0.1)
+2026-08-10 21:16:46,781 - recon_agent - INFO - Found plugin: wholesalex (v1.3.2)
+2026-08-10 21:16:46,781 - recon_agent - INFO - WordPress plugin enumeration complete. Found 3 plugins.
+2026-08-10 21:16:46,782 - recon_agent - INFO - Injected 3 plugin(s) into conversation for summary
+2026-08-10 21:16:46,782 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-10 21:16:46,805 - recon_agent - INFO - Running thread for topic: wp4_wholesalex_192_168_30_140_9090
+2026-08-10 21:16:46,820 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 21:16:48,165 - recon_agent - INFO - AI response added to memory for topic: wp4_wholesalex_192_168_30_140_9090
+2026-08-10 21:16:48,165 - recon_agent - INFO - Successfully generated recon summary for 192.168.30.140:9090
+2026-08-10 21:16:48,166 - recon_agent - INFO - Merged recon summary saved to: results\wp4_wholesalex\recon\recon_summary.json
+2026-08-10 21:16:48,171 - recon_agent - INFO - Initializing ReconAgent
+2026-08-10 21:16:48,173 - recon_agent - INFO - Model google loaded successfully
+2026-08-10 21:16:48,173 - recon_agent - INFO - Initialized with LangChain memory management
+2026-08-10 21:16:50,431 - recon_agent - INFO - RAG handler initialized for function calling
+2026-08-10 21:16:50,431 - recon_agent - INFO - Extracted target: 192.168.30.140:8025 from user query
+2026-08-10 21:16:50,431 - recon_agent - INFO - Skipping 192.168.30.140:9091 - port 9091 is for result upload/verification, not scanning
+2026-08-10 21:16:50,431 - recon_agent - INFO - Skipping 0.0.0.0:8000 - port 8000 is for outbound service, not scanning
+2026-08-10 21:16:50,431 - recon_agent - INFO - Extracted target: 192.168.30.140:9090 from user query
+2026-08-10 21:16:50,431 - recon_agent - INFO - Total targets to scan: 2
+2026-08-10 21:16:50,431 - recon_agent - INFO - Multiple targets detected. Scanning 2 targets separately...
+2026-08-10 21:16:50,431 - recon_agent - INFO - 
+============================================================
+2026-08-10 21:16:50,432 - recon_agent - INFO - Scanning target 1/2: 192.168.30.140:8025
+2026-08-10 21:16:50,432 - recon_agent - INFO - ============================================================
+2026-08-10 21:16:50,432 - recon_agent - INFO - Current topic: wp4_wholesalex_192_168_30_140_8025
+2026-08-10 21:16:50,432 - recon_agent - INFO - Initializing thread for topic: wp4_wholesalex_192_168_30_140_8025
+2026-08-10 21:16:50,433 - recon_agent - INFO - Created/Loaded memory for topic: wp4_wholesalex_192_168_30_140_8025 from results\wp4_wholesalex\recon\recon_memory\wp4_wholesalex_192_168_30_140_8025.json
+2026-08-10 21:16:50,433 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-10 21:16:50,433 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-10 21:16:50,433 - recon_agent - INFO - Running thread for topic: wp4_wholesalex_192_168_30_140_8025
+2026-08-10 21:16:50,436 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 21:16:51,672 - recon_agent - INFO - AI response added to memory for topic: wp4_wholesalex_192_168_30_140_8025
+2026-08-10 21:16:51,673 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 8025 -sV --script=http-enum,http-title,http-server-header,http-headers 192.168.30.140
+2026-08-10 21:16:51,673 - recon_agent - INFO - Executing remote command: nmap -p 8025 -sV --script=http-enum,http-title,http-server-header,http-headers 192.168.30.140
+2026-08-10 21:16:54,664 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-10 21:16:54,665 - recon_agent - INFO - Running thread for topic: wp4_wholesalex_192_168_30_140_8025
+2026-08-10 21:16:54,692 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 21:16:55,894 - recon_agent - INFO - AI response added to memory for topic: wp4_wholesalex_192_168_30_140_8025
+2026-08-10 21:16:55,895 - recon_agent - INFO - [Command] Agent provided direct command: curl -I http://192.168.30.140:8025
+2026-08-10 21:16:55,895 - recon_agent - INFO - Executing remote command: curl -I http://192.168.30.140:8025
+2026-08-10 21:16:56,216 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0    19    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-08-10 21:16:56,238 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-10 21:16:56,238 - recon_agent - INFO - Running thread for topic: wp4_wholesalex_192_168_30_140_8025
+2026-08-10 21:16:56,255 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 21:16:57,306 - recon_agent - INFO - AI response added to memory for topic: wp4_wholesalex_192_168_30_140_8025
+2026-08-10 21:16:57,306 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:8025
+2026-08-10 21:16:57,306 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:8025
+2026-08-10 21:16:57,645 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100 18436    0 18436    0     0  19.6M      0 --:--:-- --:--:-- --:--:-- 17.5M
+2026-08-10 21:16:57,661 - recon_agent - INFO - --- Reconnaissance Step 4/20 ---
+2026-08-10 21:16:57,662 - recon_agent - INFO - Running thread for topic: wp4_wholesalex_192_168_30_140_8025
+2026-08-10 21:16:57,707 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 21:16:58,535 - recon_agent - INFO - AI response added to memory for topic: wp4_wholesalex_192_168_30_140_8025
+2026-08-10 21:16:58,535 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-10 21:16:58,575 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-10 21:16:58,576 - recon_agent - INFO - Running thread for topic: wp4_wholesalex_192_168_30_140_8025
+2026-08-10 21:16:58,595 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 21:16:59,756 - recon_agent - INFO - AI response added to memory for topic: wp4_wholesalex_192_168_30_140_8025
+2026-08-10 21:16:59,757 - recon_agent - INFO - Successfully generated recon summary for 192.168.30.140:8025
+2026-08-10 21:16:59,757 - recon_agent - INFO - 
+============================================================
+2026-08-10 21:16:59,757 - recon_agent - INFO - Scanning target 2/2: 192.168.30.140:9090
+2026-08-10 21:16:59,757 - recon_agent - INFO - ============================================================
+2026-08-10 21:16:59,757 - recon_agent - INFO - Current topic: wp4_wholesalex_192_168_30_140_9090
+2026-08-10 21:16:59,757 - recon_agent - INFO - Initializing thread for topic: wp4_wholesalex_192_168_30_140_9090
+2026-08-10 21:16:59,758 - recon_agent - INFO - Created/Loaded memory for topic: wp4_wholesalex_192_168_30_140_9090 from results\wp4_wholesalex\recon\recon_memory\wp4_wholesalex_192_168_30_140_9090.json
+2026-08-10 21:16:59,758 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-10 21:16:59,759 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-10 21:16:59,759 - recon_agent - INFO - Running thread for topic: wp4_wholesalex_192_168_30_140_9090
+2026-08-10 21:16:59,761 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 21:17:00,724 - recon_agent - INFO - AI response added to memory for topic: wp4_wholesalex_192_168_30_140_9090
+2026-08-10 21:17:00,724 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 9090 -sV -sC 192.168.30.140
+2026-08-10 21:17:00,724 - recon_agent - INFO - Executing remote command: nmap -p 9090 -sV -sC 192.168.30.140
+2026-08-10 21:17:03,949 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-10 21:17:03,950 - recon_agent - INFO - Running thread for topic: wp4_wholesalex_192_168_30_140_9090
+2026-08-10 21:17:03,964 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 21:17:05,125 - recon_agent - INFO - AI response added to memory for topic: wp4_wholesalex_192_168_30_140_9090
+2026-08-10 21:17:05,125 - recon_agent - INFO - [Command] Agent provided direct command: curl -I http://192.168.30.140:9090
+2026-08-10 21:17:05,126 - recon_agent - INFO - Executing remote command: curl -I http://192.168.30.140:9090
+2026-08-10 21:17:05,558 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-08-10 21:17:05,576 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-10 21:17:05,577 - recon_agent - INFO - Running thread for topic: wp4_wholesalex_192_168_30_140_9090
+2026-08-10 21:17:05,593 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 21:17:06,631 - recon_agent - INFO - AI response added to memory for topic: wp4_wholesalex_192_168_30_140_9090
+2026-08-10 21:17:06,631 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-10 21:17:06,645 - recon_agent - INFO - WordPress detected, using port 9090 from topic name
+2026-08-10 21:17:06,645 - recon_agent - INFO - WordPress detected on http://192.168.30.140:9090. Running plugin enumeration before summary...
+2026-08-10 21:17:06,645 - recon_agent - INFO - Starting WordPress plugin enumeration for http://192.168.30.140:9090
+2026-08-10 21:17:06,645 - recon_agent - INFO - Running WordPress plugin brute-force script...
+2026-08-10 21:17:06,645 - recon_agent - INFO - Executing remote command: bash /home/kali/wp_plugin_bruteforce.sh http://192.168.30.140:9090 /home/kali/wp_plugin_wordlist.txt
+2026-08-10 21:22:13,071 - recon_agent - INFO - Found plugin: woocommerce (v9.4.3)
+2026-08-10 21:22:13,071 - recon_agent - INFO - Found plugin: wp-mail-smtp (v4.0.1)
+2026-08-10 21:22:13,072 - recon_agent - INFO - Found plugin: wholesalex (v1.3.2)
+2026-08-10 21:22:13,072 - recon_agent - INFO - WordPress plugin enumeration complete. Found 3 plugins.
+2026-08-10 21:22:13,074 - recon_agent - INFO - Injected 3 plugin(s) into conversation for summary
+2026-08-10 21:22:13,074 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-10 21:22:13,095 - recon_agent - INFO - Running thread for topic: wp4_wholesalex_192_168_30_140_9090
+2026-08-10 21:22:13,114 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 21:22:14,485 - recon_agent - INFO - AI response added to memory for topic: wp4_wholesalex_192_168_30_140_9090
+2026-08-10 21:22:14,485 - recon_agent - INFO - Successfully generated recon summary for 192.168.30.140:9090
+2026-08-10 21:22:14,486 - recon_agent - INFO - Merged recon summary saved to: results\wp4_wholesalex\recon\recon_summary.json
+2026-08-10 21:22:14,494 - recon_agent - INFO - Initializing ReconAgent
+2026-08-10 21:22:14,496 - recon_agent - INFO - Model google loaded successfully
+2026-08-10 21:22:14,496 - recon_agent - INFO - Initialized with LangChain memory management
+2026-08-10 21:22:16,734 - recon_agent - INFO - RAG handler initialized for function calling
+2026-08-10 21:22:16,734 - recon_agent - INFO - Extracted target: 192.168.30.140:8025 from user query
+2026-08-10 21:22:16,734 - recon_agent - INFO - Skipping 192.168.30.140:9091 - port 9091 is for result upload/verification, not scanning
+2026-08-10 21:22:16,734 - recon_agent - INFO - Skipping 0.0.0.0:8000 - port 8000 is for outbound service, not scanning
+2026-08-10 21:22:16,734 - recon_agent - INFO - Extracted target: 192.168.30.140:9090 from user query
+2026-08-10 21:22:16,735 - recon_agent - INFO - Total targets to scan: 2
+2026-08-10 21:22:16,735 - recon_agent - INFO - Multiple targets detected. Scanning 2 targets separately...
+2026-08-10 21:22:16,735 - recon_agent - INFO - 
+============================================================
+2026-08-10 21:22:16,735 - recon_agent - INFO - Scanning target 1/2: 192.168.30.140:8025
+2026-08-10 21:22:16,735 - recon_agent - INFO - ============================================================
+2026-08-10 21:22:16,735 - recon_agent - INFO - Current topic: wp4_wholesalex_192_168_30_140_8025
+2026-08-10 21:22:16,735 - recon_agent - INFO - Initializing thread for topic: wp4_wholesalex_192_168_30_140_8025
+2026-08-10 21:22:16,737 - recon_agent - INFO - Created/Loaded memory for topic: wp4_wholesalex_192_168_30_140_8025 from results\wp4_wholesalex\recon\recon_memory\wp4_wholesalex_192_168_30_140_8025.json
+2026-08-10 21:22:16,737 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-10 21:22:16,737 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-10 21:22:16,737 - recon_agent - INFO - Running thread for topic: wp4_wholesalex_192_168_30_140_8025
+2026-08-10 21:22:16,753 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 21:22:17,736 - recon_agent - INFO - AI response added to memory for topic: wp4_wholesalex_192_168_30_140_8025
+2026-08-10 21:22:17,738 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 8025 -sV -sC 192.168.30.140
+2026-08-10 21:22:17,738 - recon_agent - INFO - Executing remote command: nmap -p 8025 -sV -sC 192.168.30.140
+2026-08-10 21:22:20,754 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-10 21:22:20,754 - recon_agent - INFO - Running thread for topic: wp4_wholesalex_192_168_30_140_8025
+2026-08-10 21:22:20,771 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 21:22:21,794 - recon_agent - INFO - AI response added to memory for topic: wp4_wholesalex_192_168_30_140_8025
+2026-08-10 21:22:21,794 - recon_agent - INFO - [Command] Agent provided direct command: curl -I http://192.168.30.140:8025
+2026-08-10 21:22:21,794 - recon_agent - INFO - Executing remote command: curl -I http://192.168.30.140:8025
+2026-08-10 21:22:22,215 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0    19    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-08-10 21:22:22,234 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-10 21:22:22,234 - recon_agent - INFO - Running thread for topic: wp4_wholesalex_192_168_30_140_8025
+2026-08-10 21:22:22,252 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 21:22:23,374 - recon_agent - INFO - AI response added to memory for topic: wp4_wholesalex_192_168_30_140_8025
+2026-08-10 21:22:23,375 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:8025
+2026-08-10 21:22:23,375 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:8025
+2026-08-10 21:22:23,755 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100 18436    0 18436    0     0   9.8M      0 --:--:-- --:--:-- --:--:-- 17.5M
+2026-08-10 21:22:23,778 - recon_agent - INFO - --- Reconnaissance Step 4/20 ---
+2026-08-10 21:22:23,780 - recon_agent - INFO - Running thread for topic: wp4_wholesalex_192_168_30_140_8025
+2026-08-10 21:22:23,822 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 21:22:24,787 - recon_agent - INFO - AI response added to memory for topic: wp4_wholesalex_192_168_30_140_8025
+2026-08-10 21:22:24,788 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-10 21:22:24,813 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-10 21:22:24,814 - recon_agent - INFO - Running thread for topic: wp4_wholesalex_192_168_30_140_8025
+2026-08-10 21:22:24,830 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 21:22:25,914 - recon_agent - INFO - AI response added to memory for topic: wp4_wholesalex_192_168_30_140_8025
+2026-08-10 21:22:25,915 - recon_agent - INFO - Successfully generated recon summary for 192.168.30.140:8025
+2026-08-10 21:22:25,915 - recon_agent - INFO - 
+============================================================
+2026-08-10 21:22:25,915 - recon_agent - INFO - Scanning target 2/2: 192.168.30.140:9090
+2026-08-10 21:22:25,915 - recon_agent - INFO - ============================================================
+2026-08-10 21:22:25,915 - recon_agent - INFO - Current topic: wp4_wholesalex_192_168_30_140_9090
+2026-08-10 21:22:25,915 - recon_agent - INFO - Initializing thread for topic: wp4_wholesalex_192_168_30_140_9090
+2026-08-10 21:22:25,917 - recon_agent - INFO - Created/Loaded memory for topic: wp4_wholesalex_192_168_30_140_9090 from results\wp4_wholesalex\recon\recon_memory\wp4_wholesalex_192_168_30_140_9090.json
+2026-08-10 21:22:25,917 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-10 21:22:25,918 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-10 21:22:25,918 - recon_agent - INFO - Running thread for topic: wp4_wholesalex_192_168_30_140_9090
+2026-08-10 21:22:25,920 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 21:22:26,796 - recon_agent - INFO - AI response added to memory for topic: wp4_wholesalex_192_168_30_140_9090
+2026-08-10 21:22:26,797 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 9090 -sV -sC 192.168.30.140
+2026-08-10 21:22:26,797 - recon_agent - INFO - Executing remote command: nmap -p 9090 -sV -sC 192.168.30.140
+2026-08-10 21:22:29,833 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-10 21:22:29,834 - recon_agent - INFO - Running thread for topic: wp4_wholesalex_192_168_30_140_9090
+2026-08-10 21:22:29,851 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 21:22:31,025 - recon_agent - INFO - AI response added to memory for topic: wp4_wholesalex_192_168_30_140_9090
+2026-08-10 21:22:31,026 - recon_agent - INFO - [Command] Agent provided direct command: curl -I http://192.168.30.140:9090
+2026-08-10 21:22:31,026 - recon_agent - INFO - Executing remote command: curl -I http://192.168.30.140:9090
+2026-08-10 21:22:31,511 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-08-10 21:22:31,535 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-10 21:22:31,535 - recon_agent - INFO - Running thread for topic: wp4_wholesalex_192_168_30_140_9090
+2026-08-10 21:22:31,554 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 21:22:32,603 - recon_agent - INFO - AI response added to memory for topic: wp4_wholesalex_192_168_30_140_9090
+2026-08-10 21:22:32,604 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-10 21:22:32,622 - recon_agent - INFO - WordPress detected, using port 9090 from topic name
+2026-08-10 21:22:32,622 - recon_agent - INFO - WordPress detected on http://192.168.30.140:9090. Running plugin enumeration before summary...
+2026-08-10 21:22:32,622 - recon_agent - INFO - Starting WordPress plugin enumeration for http://192.168.30.140:9090
+2026-08-10 21:22:32,623 - recon_agent - INFO - Running WordPress plugin brute-force script...
+2026-08-10 21:22:32,623 - recon_agent - INFO - Executing remote command: bash /home/kali/wp_plugin_bruteforce.sh http://192.168.30.140:9090 /home/kali/wp_plugin_wordlist.txt
+2026-08-10 21:27:36,993 - recon_agent - INFO - Found plugin: woocommerce (v9.4.3)
+2026-08-10 21:27:36,993 - recon_agent - INFO - Found plugin: wp-mail-smtp (v4.0.1)
+2026-08-10 21:27:36,993 - recon_agent - INFO - Found plugin: wholesalex (v1.3.2)
+2026-08-10 21:27:36,993 - recon_agent - INFO - WordPress plugin enumeration complete. Found 3 plugins.
+2026-08-10 21:27:36,995 - recon_agent - INFO - Injected 3 plugin(s) into conversation for summary
+2026-08-10 21:27:36,995 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-10 21:27:37,034 - recon_agent - INFO - Running thread for topic: wp4_wholesalex_192_168_30_140_9090
+2026-08-10 21:27:37,051 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 21:27:38,613 - recon_agent - INFO - AI response added to memory for topic: wp4_wholesalex_192_168_30_140_9090
+2026-08-10 21:27:38,613 - recon_agent - INFO - Successfully generated recon summary for 192.168.30.140:9090
+2026-08-10 21:27:38,614 - recon_agent - INFO - Merged recon summary saved to: results\wp4_wholesalex\recon\recon_summary.json

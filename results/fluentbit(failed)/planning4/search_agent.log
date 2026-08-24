@@ -1,0 +1,18 @@
+2026-08-10 11:40:32,762 - INFO     - Initializing SearchAgent...
+2026-08-10 11:40:40,787 - INFO     - Starting comprehensive search for CVE: CVE-2024-4323
+2026-08-10 11:40:40,789 - INFO     - Searching GitHub for repositories related to: CVE-2024-4323
+2026-08-10 11:40:41,790 - INFO     - Fetching content from high-scored GitHub repo: skilfoy/CVE-2024-4323-Exploit-POC (Score: 2.88)
+2026-08-10 11:40:43,382 - INFO     - LLM filter decision: useful
+2026-08-10 11:40:43,382 - INFO     -   -> Keeping useful code file README.md from skilfoy/CVE-2024-4323-Exploit-POC
+2026-08-10 11:40:44,579 - INFO     - LLM filter decision: useful
+2026-08-10 11:40:44,580 - INFO     -   -> Keeping useful code file poc.py from skilfoy/CVE-2024-4323-Exploit-POC
+2026-08-10 11:40:44,580 - INFO     - Fetching content from high-scored GitHub repo: d0rb/CVE-2024-4323 (Score: 1.80)
+2026-08-10 11:40:46,075 - INFO     - LLM filter decision: useful
+2026-08-10 11:40:46,075 - INFO     -   -> Keeping useful code file PoC.py from d0rb/CVE-2024-4323
+2026-08-10 11:40:47,269 - INFO     - LLM filter decision: useless
+2026-08-10 11:40:47,269 - INFO     -   -> README.md judged NOT useful, skipping.
+2026-08-10 11:40:47,271 - INFO     - Processing GitHub PoC: skilfoy/CVE-2024-4323-Exploit-POC
+2026-08-10 11:40:51,155 - INFO     - Saved template to results\fluentbit\planning\search_results\CVE-2024-4323\github\repo1_skilfoy_CVE-2024-4323-Exploit-POC_template.md
+2026-08-10 11:40:51,155 - INFO     - Processing GitHub PoC: d0rb/CVE-2024-4323
+2026-08-10 11:40:54,743 - INFO     - Saved template to results\fluentbit\planning\search_results\CVE-2024-4323\github\repo2_d0rb_CVE-2024-4323_template.md
+2026-08-10 11:40:54,743 - INFO     - Search completed. Generated 2 templates.

@@ -1,0 +1,19 @@
+[
+    {
+        "cve": "CVE-2024-5084",
+        "description": "A vulnerability was found in hashthemes Hash Form Plugin up to 1.1.0 on WordPress (WordPress Plugin). It has been declared as critical. Affected by this vulnerability is the function file_upload_action. There is no information about possible countermeasures known. It may be suggested to replace the affected object with an alternative product.",
+        "product": "Hash Form Plugin",
+        "version": "1.0, 1.1.0",
+        "port": 9090,
+        "target_ip": "172.19.0.3",
+        "source": "vuldb",
+        "details": {
+            "affected": "A vulnerability was found in hashthemes Hash Form Plugin up to 1.1.0 on WordPress (WordPress Plugin). It has been declared as critical.",
+            "vulnerability": "The CWE definition for the vulnerability is CWE-434. The product allows the attacker to upload or transfer files of dangerous types that can be automatically processed within the product's environment.",
+            "impact": "As an impact it is known to affect confidentiality, integrity, and availability.",
+            "exploit": "It is possible to download the exploit at 0day.today. It is declared as proof-of-concept.",
+            "countermeasure": "There is no information about possible countermeasures known. It may be suggested to replace the affected object with an alternative product."
+        },
+        "cwe_id": "CWE-434"
+    }
+]

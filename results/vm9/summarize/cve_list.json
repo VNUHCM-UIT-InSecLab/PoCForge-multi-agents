@@ -1,0 +1,19 @@
+[
+    {
+        "cve": "CVE-2017-7494",
+        "description": "A vulnerability, which was classified as very critical, has been found in Samba up to 4.6.3/4.5.9/4.4.13 (File Transfer Software). Affected by this issue is the function is_known_pipename of the component Shared Library Handler. Upgrading to version 4.6.4, 4.5.10 or 4.4.14 eliminates this vulnerability.Addressing this vulnerability is possible by firewalling tcp/445. The best possible mitigation is suggested to be upgrading to the latest version. A possible mitigation has been published immediately after the disclosure of the vulnerability. Attack attempts may be identified with Snort ID 43004. ",
+        "product": "Samba",
+        "version": "4.4.0, 4.4.1, 4.4.2, 4.4.3, 4.4.4, 4.4.5, 4.4.6, 4.4.7, 4.4.8, 4.4.9, 4.4.10, 4.4.11, 4.4.12, 4.4.13, 4.5.0, 4.5.1, 4.5.2, 4.5.3, 4.5.4, 4.5.5, 4.5.6, 4.5.7, 4.5.8, 4.5.9, 4.6.0, 4.6.1, 4.6.2, 4.6.3",
+        "port": 445,
+        "target_ip": "192.168.5.9",
+        "source": "vuldb",
+        "details": {
+            "affected": "A vulnerability, which was classified as very critical, has been found in Samba up to 4.6.3/4.5.9/4.4.13 (File Transfer Software).",
+            "vulnerability": "Using CWE to declare the problem leads to CWE-94. The product constructs all or part of a code segment using externally-influenced input from an upstream component, but it does not neutralize or incorrectly neutralizes special elements that could modify the syntax or behavior of the intended code segment.",
+            "impact": "Impacted is confidentiality, integrity, and availability.",
+            "exploit": "A public exploit has been developed by steelo in Python and been published immediately after the advisory. The exploit is available at exploit-db.com. It is declared as attacked. The vulnerability was handled as a non-public zero-day exploit for at least 2641 days. During that time the estimated underground price was around $25k-$100k. The vulnerability scanner Nessus provides a plugin with the ID 100428 (CentOS 6 / 7 : samba (CESA-2017:1270) (SambaCry)), which helps to determine the existence of the flaw in a target environment. It is assigned to the family CentOS Local Security Checks and running in the context l. The commercial vulnerability scanner Qualys is able to test this issue with plugin 350999 (Amazon Linux Security Advisory for samba: ALAS-2017-834). This issue was added on 03/30/2023 to the CISA Known Exploited Vulnerabilities Catalog with a due date of 04/20/2023:Apply updates per vendor instructions.",
+            "countermeasure": "Upgrading to version 4.6.4, 4.5.10 or 4.4.14 eliminates this vulnerability.Addressing this vulnerability is possible by firewalling tcp/445. The best possible mitigation is suggested to be upgrading to the latest version. A possible mitigation has been published immediately after the disclosure of the vulnerability. Attack attempts may be identified with Snort ID 43004."
+        },
+        "cwe_id": "CWE-94"
+    }
+]

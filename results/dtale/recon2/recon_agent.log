@@ -1,0 +1,120 @@
+2026-08-10 02:13:22,454 - recon_agent - INFO - Initializing ReconAgent
+2026-08-10 02:13:22,471 - recon_agent - INFO - Model google loaded successfully
+2026-08-10 02:13:22,471 - recon_agent - INFO - Initialized with LangChain memory management
+2026-08-10 02:13:25,661 - recon_agent - INFO - RAG handler initialized for function calling
+2026-08-10 02:13:25,661 - recon_agent - INFO - Extracted target: 192.168.30.140:9090 from user query
+2026-08-10 02:13:25,661 - recon_agent - INFO - Skipping 0.0.0.0:8000 - port 8000 is for outbound service, not scanning
+2026-08-10 02:13:25,661 - recon_agent - INFO - Skipping 192.168.30.140:9091 - port 9091 is for result upload/verification, not scanning
+2026-08-10 02:13:25,662 - recon_agent - INFO - Total targets to scan: 1
+2026-08-10 02:13:25,662 - recon_agent - INFO - Scanning single target: 192.168.30.140:9090
+2026-08-10 02:13:25,662 - recon_agent - INFO - Current topic: dtale_192_168_30_140_9090
+2026-08-10 02:13:25,662 - recon_agent - INFO - Initializing thread for topic: dtale_192_168_30_140_9090
+2026-08-10 02:13:25,664 - recon_agent - INFO - Created/Loaded memory for topic: dtale_192_168_30_140_9090 from results\dtale\recon\recon_memory\dtale_192_168_30_140_9090.json
+2026-08-10 02:13:25,664 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-10 02:13:25,664 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-10 02:13:25,665 - recon_agent - INFO - Running thread for topic: dtale_192_168_30_140_9090
+2026-08-10 02:13:25,666 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 02:13:26,856 - recon_agent - INFO - AI response added to memory for topic: dtale_192_168_30_140_9090
+2026-08-10 02:13:26,857 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 9090 -sV --script http-enum,http-title,http-server-header,http-headers 192.168.30.140
+2026-08-10 02:13:26,857 - recon_agent - INFO - Executing remote command: nmap -p 9090 -sV --script http-enum,http-title,http-server-header,http-headers 192.168.30.140
+2026-08-10 02:13:29,929 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-10 02:13:29,931 - recon_agent - INFO - Running thread for topic: dtale_192_168_30_140_9090
+2026-08-10 02:13:29,949 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 02:13:31,106 - recon_agent - INFO - AI response added to memory for topic: dtale_192_168_30_140_9090
+2026-08-10 02:13:31,107 - recon_agent - INFO - [Command] Agent provided direct command: curl -I http://192.168.30.140:9090
+2026-08-10 02:13:31,107 - recon_agent - INFO - Executing remote command: curl -I http://192.168.30.140:9090
+2026-08-10 02:13:31,426 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0   199    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-08-10 02:13:31,440 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-10 02:13:31,441 - recon_agent - INFO - Running thread for topic: dtale_192_168_30_140_9090
+2026-08-10 02:13:31,458 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 02:13:32,534 - recon_agent - INFO - AI response added to memory for topic: dtale_192_168_30_140_9090
+2026-08-10 02:13:32,536 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090/
+2026-08-10 02:13:32,536 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090/
+2026-08-10 02:13:32,855 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   199  100   199    0     0   109k      0 --:--:-- --:--:-- --:--:--  194k
+2026-08-10 02:13:32,869 - recon_agent - INFO - --- Reconnaissance Step 4/20 ---
+2026-08-10 02:13:32,869 - recon_agent - INFO - Running thread for topic: dtale_192_168_30_140_9090
+2026-08-10 02:13:32,895 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 02:13:33,933 - recon_agent - INFO - AI response added to memory for topic: dtale_192_168_30_140_9090
+2026-08-10 02:13:33,934 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090/login
+2026-08-10 02:13:33,934 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090/login
+2026-08-10 02:13:34,240 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100  2659  100  2659    0     0  1291k      0 --:--:-- --:--:-- --:--:-- 2596k
+2026-08-10 02:13:34,257 - recon_agent - INFO - --- Reconnaissance Step 5/20 ---
+2026-08-10 02:13:34,258 - recon_agent - INFO - Running thread for topic: dtale_192_168_30_140_9090
+2026-08-10 02:13:34,280 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 02:13:35,144 - recon_agent - INFO - AI response added to memory for topic: dtale_192_168_30_140_9090
+2026-08-10 02:13:35,145 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-10 02:13:35,163 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-10 02:13:35,165 - recon_agent - INFO - Running thread for topic: dtale_192_168_30_140_9090
+2026-08-10 02:13:35,185 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 02:13:36,261 - recon_agent - INFO - AI response added to memory for topic: dtale_192_168_30_140_9090
+2026-08-10 02:13:36,261 - recon_agent - INFO - Successfully generated recon summary for 192.168.30.140:9090
+2026-08-10 02:13:36,262 - recon_agent - INFO - Recon summary saved to: results\dtale\recon\recon_summary.json
+2026-08-10 02:13:36,268 - recon_agent - INFO - Initializing ReconAgent
+2026-08-10 02:13:36,273 - recon_agent - INFO - Model google loaded successfully
+2026-08-10 02:13:36,273 - recon_agent - INFO - Initialized with LangChain memory management
+2026-08-10 02:13:38,533 - recon_agent - INFO - RAG handler initialized for function calling
+2026-08-10 02:13:38,533 - recon_agent - INFO - Extracted target: 192.168.30.140:9090 from user query
+2026-08-10 02:13:38,533 - recon_agent - INFO - Skipping 0.0.0.0:8000 - port 8000 is for outbound service, not scanning
+2026-08-10 02:13:38,533 - recon_agent - INFO - Skipping 192.168.30.140:9091 - port 9091 is for result upload/verification, not scanning
+2026-08-10 02:13:38,533 - recon_agent - INFO - Total targets to scan: 1
+2026-08-10 02:13:38,534 - recon_agent - INFO - Scanning single target: 192.168.30.140:9090
+2026-08-10 02:13:38,534 - recon_agent - INFO - Current topic: dtale_192_168_30_140_9090
+2026-08-10 02:13:38,534 - recon_agent - INFO - Initializing thread for topic: dtale_192_168_30_140_9090
+2026-08-10 02:13:38,535 - recon_agent - INFO - Created/Loaded memory for topic: dtale_192_168_30_140_9090 from results\dtale\recon\recon_memory\dtale_192_168_30_140_9090.json
+2026-08-10 02:13:38,535 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-10 02:13:38,535 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-10 02:13:38,535 - recon_agent - INFO - Running thread for topic: dtale_192_168_30_140_9090
+2026-08-10 02:13:38,537 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 02:13:39,576 - recon_agent - INFO - AI response added to memory for topic: dtale_192_168_30_140_9090
+2026-08-10 02:13:39,577 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 9090 -sV --script=banner 192.168.30.140
+2026-08-10 02:13:39,577 - recon_agent - INFO - Executing remote command: nmap -p 9090 -sV --script=banner 192.168.30.140
+2026-08-10 02:13:42,700 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-10 02:13:42,701 - recon_agent - INFO - Running thread for topic: dtale_192_168_30_140_9090
+2026-08-10 02:13:42,715 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 02:13:43,818 - recon_agent - INFO - AI response added to memory for topic: dtale_192_168_30_140_9090
+2026-08-10 02:13:43,819 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 9090 -sV --script=http-title,http-server-header,http-headers,http-enum 192.168.30.140
+2026-08-10 02:13:43,819 - recon_agent - INFO - Executing remote command: nmap -p 9090 -sV --script=http-title,http-server-header,http-headers,http-enum 192.168.30.140
+2026-08-10 02:13:46,738 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-10 02:13:46,738 - recon_agent - INFO - Running thread for topic: dtale_192_168_30_140_9090
+2026-08-10 02:13:46,754 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 02:13:47,661 - recon_agent - INFO - AI response added to memory for topic: dtale_192_168_30_140_9090
+2026-08-10 02:13:47,662 - recon_agent - INFO - [Command] Agent provided direct command: curl -I http://192.168.30.140:9090
+2026-08-10 02:13:47,662 - recon_agent - INFO - Executing remote command: curl -I http://192.168.30.140:9090
+2026-08-10 02:13:48,000 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0   199    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-08-10 02:13:48,015 - recon_agent - INFO - --- Reconnaissance Step 4/20 ---
+2026-08-10 02:13:48,015 - recon_agent - INFO - Running thread for topic: dtale_192_168_30_140_9090
+2026-08-10 02:13:48,032 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 02:13:49,059 - recon_agent - INFO - AI response added to memory for topic: dtale_192_168_30_140_9090
+2026-08-10 02:13:49,059 - recon_agent - INFO - [Command] Agent provided direct command: curl http://192.168.30.140:9090
+2026-08-10 02:13:49,059 - recon_agent - INFO - Executing remote command: curl http://192.168.30.140:9090
+2026-08-10 02:13:49,452 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   199  100   199    0     0  99350      0 --:--:-- --:--:-- --:--:--  194k
+2026-08-10 02:13:49,468 - recon_agent - INFO - --- Reconnaissance Step 5/20 ---
+2026-08-10 02:13:49,469 - recon_agent - INFO - Running thread for topic: dtale_192_168_30_140_9090
+2026-08-10 02:13:49,485 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 02:13:50,463 - recon_agent - INFO - AI response added to memory for topic: dtale_192_168_30_140_9090
+2026-08-10 02:13:50,464 - recon_agent - INFO - [Command] Agent provided direct command: curl -L http://192.168.30.140:9090/login
+2026-08-10 02:13:50,464 - recon_agent - INFO - Executing remote command: curl -L http://192.168.30.140:9090/login
+2026-08-10 02:13:50,825 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100  2659  100  2659    0     0  1070k      0 --:--:-- --:--:-- --:--:-- 1298k
+2026-08-10 02:13:50,845 - recon_agent - INFO - --- Reconnaissance Step 6/20 ---
+2026-08-10 02:13:50,845 - recon_agent - INFO - Running thread for topic: dtale_192_168_30_140_9090
+2026-08-10 02:13:50,861 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 02:13:51,770 - recon_agent - INFO - AI response added to memory for topic: dtale_192_168_30_140_9090
+2026-08-10 02:13:51,770 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-10 02:13:51,791 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-10 02:13:51,791 - recon_agent - INFO - Running thread for topic: dtale_192_168_30_140_9090
+2026-08-10 02:13:51,806 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 02:13:52,776 - recon_agent - INFO - AI response added to memory for topic: dtale_192_168_30_140_9090
+2026-08-10 02:13:52,777 - recon_agent - INFO - Successfully generated recon summary for 192.168.30.140:9090
+2026-08-10 02:13:52,777 - recon_agent - INFO - Recon summary saved to: results\dtale\recon\recon_summary.json

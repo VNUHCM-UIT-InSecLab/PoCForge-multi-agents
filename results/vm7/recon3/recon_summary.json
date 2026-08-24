@@ -1,0 +1,26 @@
+{
+    "ports": {
+        "8983": {
+            "accessibility": "open",
+            "service_name": "HTTP",
+            "service_version": null,
+            "components": {
+                "web_server": {
+                    "name": "Jetty",
+                    "version": "N/A"
+                },
+                "web_application": {
+                    "name": "Apache Solr",
+                    "version": "8.11.0"
+                },
+                "framework": {
+                    "name": "Java",
+                    "version": "N/A"
+                }
+            },
+            "vulnerabilities": []
+        }
+    },
+    "OS": "Linux",
+    "IP": "192.168.5.7"
+}

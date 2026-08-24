@@ -1,0 +1,7 @@
+2026-08-07 15:33:04,816 - INFO     - Initializing SearchAgent...
+2026-08-07 15:33:16,571 - INFO     - Starting comprehensive search for CVE: CVE-2021-43798
+2026-08-07 15:33:16,571 - INFO     - Searching for Nuclei template for: CVE-2021-43798
+2026-08-07 15:33:17,508 - INFO     - Found Nuclei template: https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/a5032b272e65250faf1161d46484fb9610fe89d9/http/cves/2021/CVE-2021-43798.yaml
+2026-08-07 15:33:17,508 - INFO     - Processing Nuclei YAML: https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/a5032b272e65250faf1161d46484fb9610fe89d9/http/cves/2021/CVE-2021-43798.yaml
+2026-08-07 15:33:35,236 - INFO     - Saved template to results\vm5\planning\search_results\CVE-2021-43798\nuclei\template_template.md
+2026-08-07 15:33:35,237 - INFO     - Search completed. Generated 1 templates.

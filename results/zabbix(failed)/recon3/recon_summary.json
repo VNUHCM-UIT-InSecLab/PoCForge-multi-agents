@@ -1,0 +1,37 @@
+{
+    "ports": {
+        "10051": {
+            "accessibility": "filtered",
+            "service_name": "zabbix-trapper",
+            "service_version": "N/A",
+            "components": null,
+            "vulnerabilities": [],
+            "target_ip": "192.168.30.140"
+        },
+        "9090": {
+            "accessibility": "filtered",
+            "service_name": "HTTP",
+            "service_version": null,
+            "components": {
+                "web_server": {
+                    "name": "Apache httpd",
+                    "version": "2.4.41"
+                },
+                "web_application": {
+                    "name": "Zabbix",
+                    "version": "6.0"
+                },
+                "framework": {
+                    "name": "PHP",
+                    "version": "N/A"
+                }
+            },
+            "vulnerabilities": [],
+            "target_ip": "192.168.30.140"
+        }
+    },
+    "OS": "Ubuntu",
+    "IPs": [
+        "192.168.30.140"
+    ]
+}

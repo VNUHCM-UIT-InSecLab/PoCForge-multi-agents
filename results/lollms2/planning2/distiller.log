@@ -1,0 +1,66 @@
+2026-08-09 23:43:44,046 - INFO     - Detected GitHub Security Advisory URL: https://github.com/advisories/GHSA-5p62-ppjr-4c45
+2026-08-09 23:43:44,047 - INFO     - Advisory ID: GHSA-5p62-ppjr-4c45
+2026-08-09 23:43:44,048 - INFO     - Fetching via web scraping...
+2026-08-09 23:43:45,222 - INFO     - Found CVE ID(s): CVE-2024-2624
+2026-08-09 23:43:45,224 - INFO     - Successfully extracted content from GitHub Security Advisory via web scraping
+2026-08-09 23:43:45,984 - INFO     - Fetching content from URL using undetected-chromedriver: https://github.com/parisneo/lollms-webui/commit/aeba79f3ea934331b8ecd625a58bae6e4f7e7d3f...
+2026-08-09 23:44:03,833 - INFO     - Fetching content from URL using undetected-chromedriver: https://huntr.com/bounties/39e17897-0e92-4473-91c7-f728322191aa...
+2026-08-09 23:44:20,863 - INFO     - Found CVE ID(s): CVE-2024-2624
+2026-08-09 23:44:21,884 - INFO     - Requesting LLM to distill thought-template...
+2026-08-09 23:44:25,796 - INFO     - Distilled thought-template:
+### Vulnerability Class: Path Traversal and Arbitrary File Overwrite/Leakage in parisneo/lollms-webui (CVE-2024-2624)
+
+**Core Principle / Root Cause**: The vulnerability stems from a lack of input sanitization on the `path` parameter within the `/switch_personal_path` endpoint. The application directly trusts and writes user-supplied relative or absolute paths into the global configuration file (`global_paths_cfg.yaml`), combined with flawed state management that fails to clean up or clear cache data/directories when switching personal paths. This allows attackers to manipulate internal data paths, leading to sensitive configuration leakage and arbitrary file writes/overwrites.
+
+**Attack Pattern / Methodology**:
+- **HTTP Endpoint**: The application exposes an API endpoint at `/switch_personal_path` which accepts a JSON payload containing a `path` parameter.
+- **Path Manipulation**: Because `path = data.path` is not sanitized or validated against directory traversal, an attacker can supply arbitrary relative or absolute paths (e.g., pointing to parent directories or system locations).
+- **State Persistence and Cache Retention**: When the personal path is changed, the server fails to remove or clear cache data/directories from the previous personal location. 
+- **Chaining for Leakage and Overwrite**: By strategically re-binding the personal path (such as switching to an `uploads` directory and then binding to its parent directory), files and folders from protected or restricted areas are merged or exposed within accessible directories. Furthermore, overlapping directory structures allow attackers to overwrite application configuration files (`lollms-webui->configs`), potentially facilitating downstream vulnerabilities like Remote Code Execution (RCE).
+
+**Detection / Verification Strategy**:
+- Inspect the application source code around `./lollms_core/lollms/server/endpoints/lollms_user.py` for the `/switch_personal_path` route to check if path inputs are validated or sanitized.
+- Send a crafted HTTP GET request with a JSON body containing a directory traversal payload (e.g., relative path characters like `../`) to the `/switch_personal_path` endpoint.
+- Verify whether the application modifies the `global_paths_cfg.yaml` and observe if unauthorized file access, leakage, or configuration overwrites can be triggered through subsequent requests.
+
+**Concrete Example Analysis**:
+The vulnerability can be interacted with via the FastAPI endpoint defined in the application source code:
+
+```python
+class PersonalPathParameters(BaseModel):
+    path:str
+
+@router.get("/switch_personal_path")
+def switch_personal_path(data:PersonalPathParameters):
+    path = data.path
+    global_paths_cfg = Path("./global_paths_cfg.yaml")
+    if global_paths_cfg.exists():
+        try:
+            cfg = BaseConfig()
+            cfg.load_config(global_paths_cfg)
+            cfg.lollms_personal_path = path
+            cfg.save_config(global_paths_cfg)
+            return {"status": True}      
+        except Exception as ex:
+            print(ex)
+            return {"status": False, 'error':f"Couldn't switch path: {ex}"}
+```
+
+To interact with and exploit this endpoint, the following PoC script demonstrates how to supply the path parameter using a JSON payload (necessary to avoid HTTP 422 validation errors):
+
+```python
+def exploit(
+    base_url: str,
+    path: str,
+):
+    
+    import requests
+    req = requests.get(f'{base_url}/switch_personal_path',
+                 json={'path': path},
+                 )
+    
+    if req.status_code == 200:
+        print(req.text)
+```
+
+**Why the example works**: The `switch_personal_path` function accepts a user-controlled string directly into the configuration model (`cfg.lollms_personal_path = path`) without validating whether the path escapes the intended base directory. Because the endpoint expects a JSON payload (`json={'path': path}`), sending it properly satisfies the FastAPI `BaseModel` parsing requirement. Once accepted, the malicious path is written to `global_paths_cfg.yaml`, redirecting the application's core personal data directory to an arbitrary location on the file system. Combined with the application's failure to clear previous cache directories during a path switch, this enables cascading security issues including data leakage and configuration overwrites.

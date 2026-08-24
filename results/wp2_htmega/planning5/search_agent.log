@@ -1,0 +1,14 @@
+2026-08-10 11:13:01,555 - INFO     - Initializing SearchAgent...
+2026-08-10 11:13:09,126 - INFO     - Starting comprehensive search for CVE: CVE-2023-37999
+2026-08-10 11:13:09,126 - INFO     - Searching GitHub for repositories related to: CVE-2023-37999
+2026-08-10 11:13:12,254 - INFO     - LLM filter decision: useless
+2026-08-10 11:13:12,254 - INFO     -   -> Advisory body judged NOT useful: GHSA-x43h-289c-p8r5
+2026-08-10 11:13:12,254 - INFO     - Found 1 advisory reference candidate(s) for CVE-2023-37999
+2026-08-10 11:13:27,887 - INFO     - LLM filter decision: useless
+2026-08-10 11:13:27,887 - INFO     -   -> Advisory reference judged NOT useful: https://patchstack.com/database/vulnerability/ht-mega-for-elementor/wordpress-ht-mega-absolute-addons-for-elementor-plugin-2-2-0-unauthenticated-privilege-escalation-vulnerability?_s_id=cve
+2026-08-10 11:13:27,887 - INFO     - Searching GitHub Issues with context query: 'HT Mega Plugin v2.0, 2.1, 2.2.0'
+2026-08-10 11:13:28,400 - INFO     - Searching for Nuclei template for: CVE-2023-37999
+2026-08-10 11:13:28,884 - INFO     - Found Nuclei template: https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/479c6e96948197ba15aaf3f676067538cf3d47ea/http/cves/2023/CVE-2023-37999.yaml
+2026-08-10 11:13:28,884 - INFO     - Processing Nuclei YAML: https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/479c6e96948197ba15aaf3f676067538cf3d47ea/http/cves/2023/CVE-2023-37999.yaml
+2026-08-10 11:13:48,018 - INFO     - Saved template to results\htmega\planning\search_results\CVE-2023-37999\nuclei\template_template.md
+2026-08-10 11:13:48,018 - INFO     - Search completed. Generated 1 templates.

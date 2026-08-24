@@ -1,0 +1,34 @@
+2026-08-10 02:03:40,337 - INFO     - Detected GitHub Security Advisory URL: https://github.com/advisories/GHSA-8q7w-vr6v-q7r2
+2026-08-10 02:03:40,337 - INFO     - Advisory ID: GHSA-8q7w-vr6v-q7r2
+2026-08-10 02:03:40,337 - INFO     - Fetching via web scraping...
+2026-08-10 02:03:41,422 - INFO     - Found CVE ID(s): CVE-2024-3234, CVE-2023-51449
+2026-08-10 02:03:41,424 - INFO     - Successfully extracted content from GitHub Security Advisory via web scraping
+2026-08-10 02:03:42,247 - INFO     - Fetching content from URL using undetected-chromedriver: https://github.com/gaizhenbiao/chuanhuchatgpt/commit/6b8f7db347b390f6f8bd07ea2a4ef01a47382f00...
+2026-08-10 02:04:00,306 - INFO     - Fetching content from URL using undetected-chromedriver: https://huntr.com/bounties/277e3ff0-5878-4809-a4b9-73cdbb70dc9f...
+2026-08-10 02:04:15,702 - INFO     - Found CVE ID(s): CVE-2023-51449, CVE-2024-3234
+2026-08-10 02:04:16,656 - INFO     - Requesting LLM to distill thought-template...
+2026-08-10 02:04:19,390 - INFO     - Distilled thought-template:
+### Vulnerability Class: Path Traversal in ChuanhuChatGPT (using outdated Gradio component) (CVE-2023-51449, CWE-22)
+
+**Core Principle / Root Cause**: The fundamental weakness lies in the integration and retention of an outdated, vulnerable third-party component (Gradio) that suffers from a known path traversal flaw. The application fails to properly sanitize user-supplied file requests or enforce strict boundary constraints outside the designated `web_assets` folder, allowing directory traversal sequences to access sensitive files on the underlying filesystem.
+
+**Attack Pattern / Methodology**:
+- **HTTP Endpoint**: The application exposes a file retrieval mechanism or routing endpoint (e.g., `/file=`) intended to serve static resources from a specific directory (`web_assets`).
+- **Payload Structure**: Attackers leverage directory traversal sequences (such as `../`) combined with path normalization bypass flags (like `--path-as-is` in curl) to break out of the intended web root context.
+- **Target Resource Identification**: The traversal targets known sensitive configuration files or application secrets (e.g., `config.json`) stored within the project structure, which may contain sensitive credentials such as API keys.
+
+**Detection / Verification Strategy**:
+1. Identify applications utilizing vulnerable/outdated versions of the Gradio framework or similar wrapper applications like ChuanhuChatGPT.
+2. Send a crafted HTTP GET request containing directory traversal sequences directed at the file-serving endpoint (e.g., `/file=web_assets/../config.json`).
+3. Ensure the request tool preserves dot-dot-slash sequences without premature client-side normalization (e.g., using `--path-as-is`).
+4. Verify vulnerability presence based on whether the server responds with the contents of sensitive files (such as configuration files containing API keys) rather than a 403 Forbidden or 404 Not Found error.
+
+**Concrete Example Analysis**:
+The following command demonstrates the proof of concept used to exploit the path traversal vulnerability in the target application:
+
+```bash
+curl 'http://127.0.0.1:7860/file=web_assets/../config.json' --path-as-is
+```
+
+- **Why it works**: The `/file=` endpoint processes the requested path relative to the `web_assets` directory. By appending `../` to the path, the traversal sequence navigates upward out of the `web_assets` folder and into the parent directory, directly reaching the application's configuration file (`config.json`). The `--path-as-is` flag ensures that the HTTP client does not resolve and strip the `../` sequences before transmitting the request to the server.
+- **Exploit Outcome**: Successful execution of this request permits unauthorized retrieval of the `config.json` file, exposing sensitive data such as hardcoded or stored API keys utilized within the deployment.

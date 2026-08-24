@@ -1,0 +1,108 @@
+2026-08-10 02:39:17,147 - recon_agent - INFO - Initializing ReconAgent
+2026-08-10 02:39:17,165 - recon_agent - INFO - Model google loaded successfully
+2026-08-10 02:39:17,166 - recon_agent - INFO - Initialized with LangChain memory management
+2026-08-10 02:39:19,719 - recon_agent - INFO - RAG handler initialized for function calling
+2026-08-10 02:39:19,720 - recon_agent - INFO - Skipping 172.24.0.3:9091 - port 9091 is for result upload/verification, not scanning
+2026-08-10 02:39:19,720 - recon_agent - INFO - Extracted target: 172.24.0.3:9090 from user query
+2026-08-10 02:39:19,720 - recon_agent - INFO - Skipping 0.0.0.0:8000 - port 8000 is for outbound service, not scanning
+2026-08-10 02:39:19,720 - recon_agent - INFO - Total targets to scan: 1
+2026-08-10 02:39:19,720 - recon_agent - INFO - Scanning single target: 172.24.0.3:9090
+2026-08-10 02:39:19,721 - recon_agent - INFO - Current topic: medicine_172_24_0_3_9090
+2026-08-10 02:39:19,721 - recon_agent - INFO - Initializing thread for topic: medicine_172_24_0_3_9090
+2026-08-10 02:39:19,722 - recon_agent - INFO - Created/Loaded memory for topic: medicine_172_24_0_3_9090 from results\medicine\recon\recon_memory\medicine_172_24_0_3_9090.json
+2026-08-10 02:39:19,723 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-10 02:39:19,723 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-10 02:39:19,723 - recon_agent - INFO - Running thread for topic: medicine_172_24_0_3_9090
+2026-08-10 02:39:19,742 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 02:39:20,657 - recon_agent - INFO - AI response added to memory for topic: medicine_172_24_0_3_9090
+2026-08-10 02:39:20,658 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 9090 -sV -sC 172.24.0.3
+2026-08-10 02:39:20,658 - recon_agent - INFO - Executing remote command: nmap -p 9090 -sV -sC 172.24.0.3
+2026-08-10 02:39:51,509 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-10 02:39:51,509 - recon_agent - INFO - Running thread for topic: medicine_172_24_0_3_9090
+2026-08-10 02:39:51,523 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 02:39:52,801 - recon_agent - INFO - AI response added to memory for topic: medicine_172_24_0_3_9090
+2026-08-10 02:39:52,802 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 9090 --script http-enum,http-title,http-server-header,http-headers 172.24.0.3
+2026-08-10 02:39:52,802 - recon_agent - INFO - Executing remote command: nmap -p 9090 --script http-enum,http-title,http-server-header,http-headers 172.24.0.3
+2026-08-10 02:39:53,625 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-10 02:39:53,626 - recon_agent - INFO - Running thread for topic: medicine_172_24_0_3_9090
+2026-08-10 02:39:53,641 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 02:39:54,814 - recon_agent - INFO - AI response added to memory for topic: medicine_172_24_0_3_9090
+2026-08-10 02:39:54,814 - recon_agent - INFO - [Command] Agent provided direct command: curl -I http://172.24.0.3:9090
+2026-08-10 02:39:54,814 - recon_agent - INFO - Executing remote command: curl -I http://172.24.0.3:9090
+2026-08-10 02:39:55,167 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-08-10 02:39:55,190 - recon_agent - INFO - --- Reconnaissance Step 4/20 ---
+2026-08-10 02:39:55,190 - recon_agent - INFO - Running thread for topic: medicine_172_24_0_3_9090
+2026-08-10 02:39:55,207 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 02:39:56,116 - recon_agent - INFO - AI response added to memory for topic: medicine_172_24_0_3_9090
+2026-08-10 02:39:56,117 - recon_agent - INFO - [Command] Agent provided direct command: curl http://172.24.0.3:9090
+2026-08-10 02:39:56,117 - recon_agent - INFO - Executing remote command: curl http://172.24.0.3:9090
+2026-08-10 02:39:56,449 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100 19465    0 19465    0     0  3323k      0 --:--:-- --:--:-- --:--:-- 3801k
+2026-08-10 02:39:56,467 - recon_agent - INFO - --- Reconnaissance Step 5/20 ---
+2026-08-10 02:39:56,467 - recon_agent - INFO - Running thread for topic: medicine_172_24_0_3_9090
+2026-08-10 02:39:56,549 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 02:39:57,524 - recon_agent - INFO - AI response added to memory for topic: medicine_172_24_0_3_9090
+2026-08-10 02:39:57,525 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-10 02:39:57,587 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-10 02:39:57,588 - recon_agent - INFO - Running thread for topic: medicine_172_24_0_3_9090
+2026-08-10 02:39:57,605 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 02:39:58,743 - recon_agent - INFO - AI response added to memory for topic: medicine_172_24_0_3_9090
+2026-08-10 02:39:58,744 - recon_agent - INFO - Successfully generated recon summary for 172.24.0.3:9090
+2026-08-10 02:39:58,745 - recon_agent - INFO - Recon summary saved to: results\medicine\recon\recon_summary.json
+2026-08-10 02:39:58,752 - recon_agent - INFO - Initializing ReconAgent
+2026-08-10 02:39:58,758 - recon_agent - INFO - Model google loaded successfully
+2026-08-10 02:39:58,758 - recon_agent - INFO - Initialized with LangChain memory management
+2026-08-10 02:40:00,913 - recon_agent - INFO - RAG handler initialized for function calling
+2026-08-10 02:40:00,913 - recon_agent - INFO - Skipping 172.24.0.3:9091 - port 9091 is for result upload/verification, not scanning
+2026-08-10 02:40:00,913 - recon_agent - INFO - Extracted target: 172.24.0.3:9090 from user query
+2026-08-10 02:40:00,913 - recon_agent - INFO - Skipping 0.0.0.0:8000 - port 8000 is for outbound service, not scanning
+2026-08-10 02:40:00,913 - recon_agent - INFO - Total targets to scan: 1
+2026-08-10 02:40:00,913 - recon_agent - INFO - Scanning single target: 172.24.0.3:9090
+2026-08-10 02:40:00,913 - recon_agent - INFO - Current topic: medicine_172_24_0_3_9090
+2026-08-10 02:40:00,914 - recon_agent - INFO - Initializing thread for topic: medicine_172_24_0_3_9090
+2026-08-10 02:40:00,914 - recon_agent - INFO - Created/Loaded memory for topic: medicine_172_24_0_3_9090 from results\medicine\recon\recon_memory\medicine_172_24_0_3_9090.json
+2026-08-10 02:40:00,915 - recon_agent - INFO - New conversation thread. Sending initial prompt.
+2026-08-10 02:40:00,915 - recon_agent - INFO - --- Reconnaissance Step 1/20 ---
+2026-08-10 02:40:00,915 - recon_agent - INFO - Running thread for topic: medicine_172_24_0_3_9090
+2026-08-10 02:40:00,917 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 02:40:01,860 - recon_agent - INFO - AI response added to memory for topic: medicine_172_24_0_3_9090
+2026-08-10 02:40:01,860 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 9090 -sV 172.24.0.3
+2026-08-10 02:40:01,860 - recon_agent - INFO - Executing remote command: nmap -p 9090 -sV 172.24.0.3
+2026-08-10 02:40:31,695 - recon_agent - INFO - --- Reconnaissance Step 2/20 ---
+2026-08-10 02:40:31,695 - recon_agent - INFO - Running thread for topic: medicine_172_24_0_3_9090
+2026-08-10 02:40:31,711 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 02:40:32,834 - recon_agent - INFO - AI response added to memory for topic: medicine_172_24_0_3_9090
+2026-08-10 02:40:32,834 - recon_agent - INFO - [Command] Agent provided direct command: nmap -p 9090 -sV --script http-enum,http-title,http-server-header,http-headers 172.24.0.3
+2026-08-10 02:40:32,834 - recon_agent - INFO - Executing remote command: nmap -p 9090 -sV --script http-enum,http-title,http-server-header,http-headers 172.24.0.3
+2026-08-10 02:41:02,779 - recon_agent - INFO - --- Reconnaissance Step 3/20 ---
+2026-08-10 02:41:02,780 - recon_agent - INFO - Running thread for topic: medicine_172_24_0_3_9090
+2026-08-10 02:41:02,796 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 02:41:03,908 - recon_agent - INFO - AI response added to memory for topic: medicine_172_24_0_3_9090
+2026-08-10 02:41:03,908 - recon_agent - INFO - [Command] Agent provided direct command: curl -I http://172.24.0.3:9090
+2026-08-10 02:41:03,908 - recon_agent - INFO - Executing remote command: curl -I http://172.24.0.3:9090
+2026-08-10 02:41:04,296 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-08-10 02:41:04,312 - recon_agent - INFO - --- Reconnaissance Step 4/20 ---
+2026-08-10 02:41:04,312 - recon_agent - INFO - Running thread for topic: medicine_172_24_0_3_9090
+2026-08-10 02:41:04,331 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 02:41:05,327 - recon_agent - INFO - AI response added to memory for topic: medicine_172_24_0_3_9090
+2026-08-10 02:41:05,328 - recon_agent - INFO - [Command] Agent provided direct command: curl http://172.24.0.3:9090
+2026-08-10 02:41:05,328 - recon_agent - INFO - Executing remote command: curl http://172.24.0.3:9090
+2026-08-10 02:41:05,658 - recon_agent - WARNING - Remote command stderr: % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100 19465    0 19465    0     0  3113k      0 --:--:-- --:--:-- --:--:-- 3168k
+2026-08-10 02:41:05,673 - recon_agent - INFO - --- Reconnaissance Step 5/20 ---
+2026-08-10 02:41:05,673 - recon_agent - INFO - Running thread for topic: medicine_172_24_0_3_9090
+2026-08-10 02:41:05,732 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 02:41:06,925 - recon_agent - INFO - AI response added to memory for topic: medicine_172_24_0_3_9090
+2026-08-10 02:41:06,926 - recon_agent - INFO - LLM decided to stop reconnaissance (no command and no RAG query).
+2026-08-10 02:41:06,941 - recon_agent - INFO - Requesting final reconnaissance summary from LLM...
+2026-08-10 02:41:06,943 - recon_agent - INFO - Running thread for topic: medicine_172_24_0_3_9090
+2026-08-10 02:41:06,956 - recon_agent - INFO - Invoking LLM (attempt 1/3)
+2026-08-10 02:41:08,075 - recon_agent - INFO - AI response added to memory for topic: medicine_172_24_0_3_9090
+2026-08-10 02:41:08,075 - recon_agent - INFO - Successfully generated recon summary for 172.24.0.3:9090
+2026-08-10 02:41:08,076 - recon_agent - INFO - Recon summary saved to: results\medicine\recon\recon_summary.json

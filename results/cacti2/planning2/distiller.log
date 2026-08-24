@@ -1,0 +1,47 @@
+2026-08-09 21:47:27,669 - INFO     - Detected GitHub Security Advisory URL: https://github.com/Cacti/cacti/security/advisories/GHSA-37x7-mfjv-mm7m
+2026-08-09 21:47:27,669 - INFO     - Advisory ID: GHSA-37x7-mfjv-mm7m
+2026-08-09 21:47:27,669 - INFO     - Fetching via web scraping...
+2026-08-09 21:47:28,372 - INFO     - Found CVE ID(s): CVE-2024-34340
+2026-08-09 21:47:28,376 - INFO     - Successfully extracted content from GitHub Security Advisory via web scraping
+2026-08-09 21:47:29,214 - INFO     - Requesting LLM to distill thought-template...
+2026-08-09 21:47:32,657 - INFO     - Distilled thought-template:
+### Vulnerability Class: Type Juggling Authentication Bypass in Cacti (CVE-2024-34340, CWE-697)
+
+**Core Principle / Root Cause**: The fundamental weakness lies in the use of the loose comparison operator (`==`) instead of the strict comparison operator (`===`) when evaluating password hashes. When an MD5 hash begins with `0e` followed entirely by numbers, PHP dynamically interprets it as a scientific notation floating-point number representing zero (`0 * 10^x = 0`). If an input string hashes to another `0e`-prefixed string, the loose comparison evaluates both sides as numerically equal (`0 == 0`), resulting in an authentication bypass.
+
+**Attack Pattern / Methodology**:
+- **Magic Hash Identification**: The attacker identifies or brute-forces pre-image strings (known as "magic hashes") whose MD5 checksums begin with the characters `0e` followed strictly by numeric digits (e.g., `240610708` hashes to `0e462097431906509019562988736854`).
+- **Target Hash Analysis**: The attacker examines the target user records within the database (such as `admin` or `guest`) where existing password hashes coincidentally start with the `0e` scientific notation format (e.g., `0e052539892259114859640052326948`).
+- **Authentication Execution**: During login, the application computes the MD5 hash of the attacker-supplied magic hash string via `compat_password_verify()`. Because the database hash and the computed hash both evaluate to numerical zeros under loose comparison (`$md5 == $hash`), the function returns `true`, granting unauthorized access to the account without knowing the actual plain-text password.
+
+**Detection / Verification Strategy**:
+- Inspect authentication and password verification libraries/functions for the presence of loose comparison operators (`==` or `!=`) when comparing cryptographic hashes or user credentials.
+- Audit database records for user accounts containing password hashes that follow the `0e[0-9]+` pattern.
+- Verify whether the application gracefully falls back to insecure hashing algorithms (like `md5`) when modern password hashing functions are absent or bypassed.
+
+**Concrete Example Analysis**:
+The vulnerability is manifested in the `compat_password_verify` function within Cacti:
+
+```javascript
+function compat_password_verify($password, $hash) {
+		if (function_exists('password_verify')) {
+                if (password_verify($password, $hash)) {
+                        return true;
+                }
+		}
+
+        $md5 = md5($password);
+
+        return ($md5 == $hash);
+}
+```
+
+In the database, the `admin` and `guest` accounts contain MD5 hashes starting with `0e`:
+```sql
+| id | username | password                         |
+|----+----------+----------------------------------+
+|  1 | admin    | 0e052539892259114859640052326948 |
+|  3 | guest    | 0e453499463434434754387288377524 |
+```
+
+When an attacker provides a known magic hash input string (such as `240610708`), its MD5 representation evaluates to `0e462097431906509019562988736854`. Because PHP evaluates strings starting with `0e` followed by digits as floats equal to zero during a loose comparison (`==`), both the database hash and the user-supplied hash are treated as `0 == 0`. This causes the function to return `true`, successfully bypassing the authentication check for the target administrative user.

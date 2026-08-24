@@ -1,0 +1,26 @@
+{
+    "ports": {
+        "9090": {
+            "accessibility": "filtered",
+            "service_name": "HTTP",
+            "service_version": "N/A",
+            "components": {
+                "web_server": {
+                    "name": "N/A",
+                    "version": "N/A"
+                },
+                "web_application": {
+                    "name": "HTTP API",
+                    "version": "1.0.0"
+                },
+                "framework": {
+                    "name": "OpenAPI",
+                    "version": "3.0.4"
+                }
+            },
+            "vulnerabilities": []
+        }
+    },
+    "OS": "Linux",
+    "IP": "192.168.30.140"
+}
