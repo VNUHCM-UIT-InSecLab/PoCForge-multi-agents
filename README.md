@@ -70,7 +70,7 @@ Each stage accepts `--runs N` (`-n N`) to repeat it N times (saved as `recon1..r
 
 ## Results
 
-`results/` in this repo already contains the actual output of the runs behind the paper - one subfolder per target (`results/{TARGET_NAME}/`), each with its `recon/`, `summarize/`, `planning/`, and `pentest/` artifacts (recon summaries, generated plans, chat/command transcripts, PoCs, and logs) for every stage and run. Look there for concrete examples of what a full run produces, or to reproduce/inspect a specific paper result without re-running the pipeline yourself.
+`results/` in this repo already contains the actual output of the runs behind the paper - one subfolder per target (`results/{TARGET_NAME}/`), each with its `recon/`, `summarize/`, `planning/`, and `pentest/` artifacts (recon summaries, generated plans, chat/command transcripts, PoCs, and logs) for every stage and run. 
 
 ## Project layout
 
