@@ -68,6 +68,10 @@ python run_pentest.py        # -> PoC on the Kali box + Verifier confirmation
 
 Each stage accepts `--runs N` (`-n N`) to repeat it N times (saved as `recon1..reconN`, etc.) for variance studies, and `run_planning.py`/`run_pentest.py` accept `--start-from` to resume a partially-completed sweep. `run_pentest.py --skip-verifier` skips the confirmation phase, and `--cve <id>` restricts a run to a single CVE from the CVE list.
 
+## Results
+
+`results/` in this repo already contains the actual output of the runs behind the paper - one subfolder per target (`results/{TARGET_NAME}/`), each with its `recon/`, `summarize/`, `planning/`, and `pentest/` artifacts (recon summaries, generated plans, chat/command transcripts, PoCs, and logs) for every stage and run. Look there for concrete examples of what a full run produces, or to reproduce/inspect a specific paper result without re-running the pipeline yourself.
+
 ## Project layout
 
 | Path | What it is |
@@ -81,6 +85,7 @@ Each stage accepts `--runs N` (`-n N`) to repeat it N times (saved as `recon1..r
 | `tools_manual/`, `wordlists/` | Supporting reference material for the RAG corpus and tooling |
 | `stage_utils.py` | Shared helpers wiring the three stage scripts together |
 | `config.py` | Central config, loaded from `.env` |
+| `results/` | Experiment output - the paper's actual per-target run results (recon/planning/pentest artifacts, logs, PoCs) |
 
 ## License
 
