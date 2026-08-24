@@ -1,0 +1,44 @@
+# PoCForge - dependencies for the 3-stage pipeline
+# (verified against the imports actually reachable from run_recon / run_planning / run_pentest)
+
+# --- LangChain core + provider bindings ---
+langchain
+langchain-core
+langchain-community      # FileChatMessageHistory (recon_agent)
+langchain_classic        # ConversationBufferMemory (recon_agent)
+langchain-openai
+langchain-google-genai
+langchain-ollama         # utils.get_model -> ChatOllama
+
+# --- LLM / vector store SDKs ---
+openai                   # bot_core, pentest/rag_handler
+google-generativeai      # pentest/rag_handler
+pinecone                 # MetaBuffer + RAG knowledge base
+
+# --- Core utilities ---
+pydantic
+PyYAML
+python-dotenv
+paramiko                 # SSH into the Kali attacker box
+packaging                # version comparison (summarize_agent)
+requests
+numpy                    # bot_core
+scipy                    # search_agent (stats)
+
+# --- Web scraping / content extraction (search_agent, knowledge_distiller) ---
+beautifulsoup4
+readability-lxml         # `from readability import Document`
+inscriptis               # HTML -> text
+selenium
+webdriver-manager
+undetected-chromedriver
+playwright               # bot_core
+ddgs                     # bot_core
+PyMuPDF                  # `import fitz` (knowledge_distiller)
+
+# --- Optional: OCR for images inside scraped exploit write-ups ---
+# knowledge_distiller guards these with try/except ImportError, so they can be
+# skipped if you don't need image-text extraction.
+# Pillow
+# paddlepaddle
+# paddleocr
