@@ -9,19 +9,17 @@ PoCForge is a multi-agent pipeline that takes a target's network address, reconn
 The pipeline runs in three sequential stages, each a standalone script that hands off state to the next via `results/{TARGET_NAME}/`:
 
 ```
-run_recon.py            run_planning.py                          run_pentest.py
-     │                        │                                        │
-     ▼                        ▼                                        ▼
-Reconnaissance   →   Summarize (VulDB CVE lookup)   →   Verifier
-(ports/services/          → Buffer of Thoughts retrieval           (refine/confirm
- versions)                   (Tier 1 template buffer                the PoC)
-                              → Tier 2 live search agent
-                              → Tier 3 manual-knowledge RAG)
-                             → Reasoner Instantiation
-                               (structured exploitation plan)   →   Pentest execution
-                                                                     (ReAct loop over SSH,
-                                                                      RAG tool-calling,
-                                                                      PoC generation)
+run_recon.py                run_planning.py                     run_pentest.py
+─────────────               ─────────────────                   ─────────────
+1. Reconnaissance     →     2. Summarize (VulDB CVE lookup)  →   4. Pentest execution
+   (ports/services/            → recon_summary.json                 (ReAct loop over SSH,
+    versions, OS)                                                    RAG tool-calling,
+                            3. Buffer of Thoughts retrieval           PoC generation)
+                               → Tier 1: template buffer
+                               → Tier 2: live search agent       5. Verifier
+                               → Tier 3: manual-knowledge RAG        (confirms the PoC
+                               → Reasoner Instantiation               actually works)
+                                 (structured exploitation plan)
 ```
 
 - **Recon** (`recon_agent.py`) — an LLM-driven agent that scans the target through an allow-listed toolset (`nmap`, `whatweb`, `nikto`, `gobuster`, ...) run over SSH on the attacker box, and produces a structured `recon_summary.json` (open ports, services, versions, OS).
